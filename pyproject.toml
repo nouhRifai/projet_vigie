@@ -1,0 +1,18 @@
+[project]
+name = "vigie"
+version = "1.0.0"
+description = "Moteur de contrôle sur pièces en Python — projet de formation, données fictives"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.2", "numpy", "scikit-learn>=1.4", "requests", "xlsxwriter", "openpyxl", "pdfplumber",
+                "streamlit>=1.40", "plotly"]
+
+[project.optional-dependencies]
+dev = ["pytest", "jupyterlab", "matplotlib", "reportlab"]
+dl = ["torch", "transformers", "sentencepiece"]          # facultatif : missions 11 et 12 hors Colab
+
+[tool.setuptools.packages.find]
+include = ["vigie*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

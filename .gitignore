@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+resultats/*
+!resultats/.gitkeep
+donnees/publications/provenance.json
+.venv-dl/
+*.zip

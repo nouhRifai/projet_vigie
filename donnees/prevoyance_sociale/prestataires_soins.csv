@@ -1,0 +1,401 @@
+id_prestataire,type_prestataire,ville
+PR0001,Clinique,Kénitra
+PR0002,Médecin généraliste,Marrakech
+PR0003,Laboratoire,Tétouan
+PR0004,Médecin généraliste,Oujda
+PR0005,Médecin généraliste,Fès
+PR0006,Centre de radiologie,Meknès
+PR0007,Médecin généraliste,Tétouan
+PR0008,Laboratoire,Casablanca
+PR0009,Centre de radiologie,Rabat
+PR0010,Laboratoire,Casablanca
+PR0011,Pharmacie,Tanger
+PR0012,Pharmacie,Tanger
+PR0013,Pharmacie,Tétouan
+PR0014,Pharmacie,Kénitra
+PR0015,Médecin spécialiste,Oujda
+PR0016,Cabinet dentaire,Kénitra
+PR0017,Médecin spécialiste,Rabat
+PR0018,Pharmacie,Oujda
+PR0019,Médecin spécialiste,Fès
+PR0020,Médecin généraliste,Kénitra
+PR0021,Pharmacie,Kénitra
+PR0022,Médecin spécialiste,Meknès
+PR0023,Médecin généraliste,Rabat
+PR0024,Médecin généraliste,Marrakech
+PR0025,Clinique,Casablanca
+PR0026,Médecin spécialiste,Marrakech
+PR0027,Pharmacie,Kénitra
+PR0028,Médecin généraliste,Tanger
+PR0029,Cabinet dentaire,Tétouan
+PR0030,Laboratoire,Marrakech
+PR0031,Pharmacie,Kénitra
+PR0032,Cabinet dentaire,Marrakech
+PR0033,Cabinet dentaire,Rabat
+PR0034,Médecin spécialiste,Casablanca
+PR0035,Centre de radiologie,Rabat
+PR0036,Opticien,Meknès
+PR0037,Laboratoire,Fès
+PR0038,Clinique,Oujda
+PR0039,Cabinet dentaire,Fès
+PR0040,Laboratoire,Tanger
+PR0041,Médecin généraliste,Kénitra
+PR0042,Pharmacie,Agadir
+PR0043,Médecin spécialiste,Marrakech
+PR0044,Centre de radiologie,Rabat
+PR0045,Opticien,Rabat
+PR0046,Centre de radiologie,Casablanca
+PR0047,Médecin généraliste,Meknès
+PR0048,Pharmacie,Tanger
+PR0049,Médecin généraliste,Tanger
+PR0050,Médecin spécialiste,Meknès
+PR0051,Médecin généraliste,Casablanca
+PR0052,Médecin spécialiste,Kénitra
+PR0053,Pharmacie,Agadir
+PR0054,Clinique,Fès
+PR0055,Opticien,Oujda
+PR0056,Pharmacie,Fès
+PR0057,Clinique,Meknès
+PR0058,Laboratoire,Rabat
+PR0059,Pharmacie,Tétouan
+PR0060,Clinique,Tanger
+PR0061,Médecin spécialiste,Meknès
+PR0062,Pharmacie,Agadir
+PR0063,Médecin généraliste,Marrakech
+PR0064,Médecin spécialiste,Meknès
+PR0065,Clinique,Oujda
+PR0066,Cabinet dentaire,Casablanca
+PR0067,Médecin généraliste,Tanger
+PR0068,Pharmacie,Tétouan
+PR0069,Cabinet dentaire,Meknès
+PR0070,Médecin généraliste,Rabat
+PR0071,Médecin généraliste,Casablanca
+PR0072,Médecin généraliste,Fès
+PR0073,Laboratoire,Tétouan
+PR0074,Pharmacie,Tétouan
+PR0075,Médecin généraliste,Rabat
+PR0076,Pharmacie,Oujda
+PR0077,Médecin spécialiste,Kénitra
+PR0078,Médecin généraliste,Agadir
+PR0079,Médecin spécialiste,Tétouan
+PR0080,Cabinet dentaire,Tétouan
+PR0081,Laboratoire,Tétouan
+PR0082,Pharmacie,Agadir
+PR0083,Médecin généraliste,Tétouan
+PR0084,Médecin spécialiste,Fès
+PR0085,Opticien,Casablanca
+PR0086,Médecin généraliste,Fès
+PR0087,Médecin généraliste,Oujda
+PR0088,Pharmacie,Rabat
+PR0089,Cabinet dentaire,Marrakech
+PR0090,Laboratoire,Tanger
+PR0091,Cabinet dentaire,Kénitra
+PR0092,Pharmacie,Casablanca
+PR0093,Médecin spécialiste,Kénitra
+PR0094,Médecin généraliste,Rabat
+PR0095,Centre de radiologie,Fès
+PR0096,Médecin généraliste,Tétouan
+PR0097,Pharmacie,Kénitra
+PR0098,Pharmacie,Casablanca
+PR0099,Pharmacie,Kénitra
+PR0100,Pharmacie,Tanger
+PR0101,Médecin généraliste,Meknès
+PR0102,Pharmacie,Kénitra
+PR0103,Pharmacie,Oujda
+PR0104,Pharmacie,Tétouan
+PR0105,Médecin spécialiste,Fès
+PR0106,Cabinet dentaire,Oujda
+PR0107,Pharmacie,Tétouan
+PR0108,Médecin spécialiste,Oujda
+PR0109,Médecin généraliste,Rabat
+PR0110,Médecin spécialiste,Tétouan
+PR0111,Médecin spécialiste,Kénitra
+PR0112,Clinique,Kénitra
+PR0113,Pharmacie,Rabat
+PR0114,Médecin généraliste,Marrakech
+PR0115,Médecin généraliste,Agadir
+PR0116,Médecin généraliste,Casablanca
+PR0117,Médecin généraliste,Oujda
+PR0118,Médecin généraliste,Kénitra
+PR0119,Cabinet dentaire,Casablanca
+PR0120,Médecin généraliste,Casablanca
+PR0121,Clinique,Marrakech
+PR0122,Clinique,Oujda
+PR0123,Cabinet dentaire,Oujda
+PR0124,Laboratoire,Marrakech
+PR0125,Centre de radiologie,Tanger
+PR0126,Opticien,Agadir
+PR0127,Médecin spécialiste,Tanger
+PR0128,Laboratoire,Rabat
+PR0129,Clinique,Marrakech
+PR0130,Cabinet dentaire,Tétouan
+PR0131,Médecin spécialiste,Agadir
+PR0132,Médecin généraliste,Tanger
+PR0133,Médecin spécialiste,Marrakech
+PR0134,Médecin spécialiste,Agadir
+PR0135,Centre de radiologie,Rabat
+PR0136,Médecin spécialiste,Tanger
+PR0137,Médecin spécialiste,Kénitra
+PR0138,Clinique,Casablanca
+PR0139,Pharmacie,Agadir
+PR0140,Pharmacie,Agadir
+PR0141,Pharmacie,Casablanca
+PR0142,Cabinet dentaire,Kénitra
+PR0143,Médecin généraliste,Tétouan
+PR0144,Pharmacie,Kénitra
+PR0145,Pharmacie,Rabat
+PR0146,Pharmacie,Rabat
+PR0147,Clinique,Rabat
+PR0148,Médecin spécialiste,Rabat
+PR0149,Médecin spécialiste,Kénitra
+PR0150,Clinique,Kénitra
+PR0151,Médecin généraliste,Tanger
+PR0152,Médecin généraliste,Agadir
+PR0153,Clinique,Tanger
+PR0154,Cabinet dentaire,Meknès
+PR0155,Cabinet dentaire,Tétouan
+PR0156,Laboratoire,Rabat
+PR0157,Pharmacie,Tétouan
+PR0158,Clinique,Tétouan
+PR0159,Médecin spécialiste,Meknès
+PR0160,Médecin généraliste,Fès
+PR0161,Médecin spécialiste,Tétouan
+PR0162,Opticien,Agadir
+PR0163,Médecin spécialiste,Tétouan
+PR0164,Médecin généraliste,Tétouan
+PR0165,Centre de radiologie,Casablanca
+PR0166,Opticien,Rabat
+PR0167,Pharmacie,Rabat
+PR0168,Médecin généraliste,Tétouan
+PR0169,Médecin spécialiste,Rabat
+PR0170,Centre de radiologie,Kénitra
+PR0171,Pharmacie,Kénitra
+PR0172,Centre de radiologie,Kénitra
+PR0173,Clinique,Tanger
+PR0174,Médecin spécialiste,Tétouan
+PR0175,Centre de radiologie,Casablanca
+PR0176,Médecin spécialiste,Tétouan
+PR0177,Pharmacie,Meknès
+PR0178,Médecin généraliste,Agadir
+PR0179,Médecin généraliste,Oujda
+PR0180,Médecin spécialiste,Tétouan
+PR0181,Laboratoire,Tétouan
+PR0182,Clinique,Marrakech
+PR0183,Cabinet dentaire,Tanger
+PR0184,Médecin généraliste,Agadir
+PR0185,Médecin spécialiste,Tétouan
+PR0186,Pharmacie,Meknès
+PR0187,Opticien,Tanger
+PR0188,Médecin généraliste,Marrakech
+PR0189,Médecin généraliste,Agadir
+PR0190,Laboratoire,Oujda
+PR0191,Cabinet dentaire,Agadir
+PR0192,Clinique,Oujda
+PR0193,Pharmacie,Agadir
+PR0194,Laboratoire,Tanger
+PR0195,Médecin généraliste,Casablanca
+PR0196,Médecin spécialiste,Casablanca
+PR0197,Médecin spécialiste,Casablanca
+PR0198,Laboratoire,Meknès
+PR0199,Médecin généraliste,Rabat
+PR0200,Médecin spécialiste,Fès
+PR0201,Médecin généraliste,Kénitra
+PR0202,Médecin spécialiste,Casablanca
+PR0203,Opticien,Meknès
+PR0204,Pharmacie,Rabat
+PR0205,Médecin spécialiste,Casablanca
+PR0206,Médecin spécialiste,Marrakech
+PR0207,Médecin généraliste,Fès
+PR0208,Laboratoire,Tétouan
+PR0209,Médecin spécialiste,Meknès
+PR0210,Pharmacie,Tanger
+PR0211,Médecin généraliste,Oujda
+PR0212,Pharmacie,Oujda
+PR0213,Opticien,Kénitra
+PR0214,Clinique,Rabat
+PR0215,Médecin généraliste,Marrakech
+PR0216,Cabinet dentaire,Marrakech
+PR0217,Médecin généraliste,Tétouan
+PR0218,Médecin spécialiste,Meknès
+PR0219,Opticien,Oujda
+PR0220,Pharmacie,Oujda
+PR0221,Médecin généraliste,Meknès
+PR0222,Cabinet dentaire,Rabat
+PR0223,Médecin généraliste,Tanger
+PR0224,Médecin spécialiste,Rabat
+PR0225,Pharmacie,Kénitra
+PR0226,Médecin spécialiste,Fès
+PR0227,Médecin spécialiste,Agadir
+PR0228,Opticien,Casablanca
+PR0229,Médecin spécialiste,Marrakech
+PR0230,Médecin spécialiste,Fès
+PR0231,Centre de radiologie,Fès
+PR0232,Médecin généraliste,Casablanca
+PR0233,Médecin généraliste,Kénitra
+PR0234,Pharmacie,Fès
+PR0235,Laboratoire,Kénitra
+PR0236,Opticien,Rabat
+PR0237,Pharmacie,Tanger
+PR0238,Laboratoire,Agadir
+PR0239,Médecin généraliste,Marrakech
+PR0240,Médecin généraliste,Oujda
+PR0241,Pharmacie,Oujda
+PR0242,Pharmacie,Kénitra
+PR0243,Médecin généraliste,Tanger
+PR0244,Médecin généraliste,Kénitra
+PR0245,Pharmacie,Agadir
+PR0246,Médecin généraliste,Tétouan
+PR0247,Pharmacie,Meknès
+PR0248,Médecin généraliste,Tétouan
+PR0249,Cabinet dentaire,Rabat
+PR0250,Pharmacie,Marrakech
+PR0251,Médecin spécialiste,Kénitra
+PR0252,Médecin généraliste,Fès
+PR0253,Médecin spécialiste,Fès
+PR0254,Pharmacie,Rabat
+PR0255,Médecin généraliste,Agadir
+PR0256,Pharmacie,Fès
+PR0257,Pharmacie,Kénitra
+PR0258,Opticien,Rabat
+PR0259,Opticien,Kénitra
+PR0260,Clinique,Fès
+PR0261,Pharmacie,Tanger
+PR0262,Médecin généraliste,Rabat
+PR0263,Cabinet dentaire,Casablanca
+PR0264,Pharmacie,Tétouan
+PR0265,Médecin généraliste,Casablanca
+PR0266,Cabinet dentaire,Meknès
+PR0267,Pharmacie,Oujda
+PR0268,Médecin généraliste,Meknès
+PR0269,Pharmacie,Tanger
+PR0270,Médecin généraliste,Marrakech
+PR0271,Médecin spécialiste,Marrakech
+PR0272,Médecin spécialiste,Tétouan
+PR0273,Clinique,Meknès
+PR0274,Médecin généraliste,Fès
+PR0275,Médecin spécialiste,Meknès
+PR0276,Laboratoire,Tétouan
+PR0277,Médecin généraliste,Oujda
+PR0278,Centre de radiologie,Oujda
+PR0279,Pharmacie,Tanger
+PR0280,Laboratoire,Tétouan
+PR0281,Médecin généraliste,Rabat
+PR0282,Médecin spécialiste,Meknès
+PR0283,Laboratoire,Kénitra
+PR0284,Médecin généraliste,Marrakech
+PR0285,Laboratoire,Tétouan
+PR0286,Cabinet dentaire,Agadir
+PR0287,Clinique,Tanger
+PR0288,Médecin spécialiste,Fès
+PR0289,Médecin spécialiste,Tanger
+PR0290,Centre de radiologie,Casablanca
+PR0291,Pharmacie,Meknès
+PR0292,Pharmacie,Fès
+PR0293,Pharmacie,Oujda
+PR0294,Médecin spécialiste,Tétouan
+PR0295,Cabinet dentaire,Marrakech
+PR0296,Médecin spécialiste,Casablanca
+PR0297,Médecin spécialiste,Agadir
+PR0298,Laboratoire,Tétouan
+PR0299,Cabinet dentaire,Meknès
+PR0300,Laboratoire,Tanger
+PR0301,Pharmacie,Kénitra
+PR0302,Médecin généraliste,Marrakech
+PR0303,Médecin généraliste,Tanger
+PR0304,Médecin généraliste,Kénitra
+PR0305,Centre de radiologie,Marrakech
+PR0306,Médecin généraliste,Rabat
+PR0307,Opticien,Rabat
+PR0308,Médecin généraliste,Kénitra
+PR0309,Médecin spécialiste,Casablanca
+PR0310,Pharmacie,Tanger
+PR0311,Pharmacie,Rabat
+PR0312,Centre de radiologie,Kénitra
+PR0313,Pharmacie,Oujda
+PR0314,Médecin généraliste,Meknès
+PR0315,Opticien,Tétouan
+PR0316,Médecin spécialiste,Agadir
+PR0317,Médecin spécialiste,Rabat
+PR0318,Pharmacie,Rabat
+PR0319,Médecin spécialiste,Fès
+PR0320,Laboratoire,Agadir
+PR0321,Laboratoire,Meknès
+PR0322,Médecin spécialiste,Kénitra
+PR0323,Opticien,Tétouan
+PR0324,Laboratoire,Kénitra
+PR0325,Médecin généraliste,Fès
+PR0326,Médecin généraliste,Oujda
+PR0327,Médecin spécialiste,Fès
+PR0328,Opticien,Kénitra
+PR0329,Clinique,Marrakech
+PR0330,Médecin spécialiste,Fès
+PR0331,Médecin spécialiste,Kénitra
+PR0332,Pharmacie,Agadir
+PR0333,Laboratoire,Oujda
+PR0334,Médecin généraliste,Kénitra
+PR0335,Clinique,Marrakech
+PR0336,Centre de radiologie,Oujda
+PR0337,Médecin généraliste,Agadir
+PR0338,Laboratoire,Kénitra
+PR0339,Médecin généraliste,Fès
+PR0340,Pharmacie,Tanger
+PR0341,Médecin spécialiste,Meknès
+PR0342,Médecin spécialiste,Marrakech
+PR0343,Médecin généraliste,Tétouan
+PR0344,Opticien,Marrakech
+PR0345,Médecin généraliste,Rabat
+PR0346,Médecin spécialiste,Tétouan
+PR0347,Cabinet dentaire,Casablanca
+PR0348,Pharmacie,Agadir
+PR0349,Centre de radiologie,Oujda
+PR0350,Médecin généraliste,Fès
+PR0351,Opticien,Kénitra
+PR0352,Opticien,Tétouan
+PR0353,Cabinet dentaire,Tétouan
+PR0354,Centre de radiologie,Tétouan
+PR0355,Cabinet dentaire,Rabat
+PR0356,Pharmacie,Agadir
+PR0357,Médecin généraliste,Fès
+PR0358,Pharmacie,Fès
+PR0359,Médecin généraliste,Meknès
+PR0360,Médecin généraliste,Casablanca
+PR0361,Pharmacie,Tanger
+PR0362,Pharmacie,Rabat
+PR0363,Opticien,Oujda
+PR0364,Médecin généraliste,Agadir
+PR0365,Laboratoire,Oujda
+PR0366,Pharmacie,Rabat
+PR0367,Médecin généraliste,Meknès
+PR0368,Laboratoire,Rabat
+PR0369,Médecin généraliste,Tétouan
+PR0370,Pharmacie,Tanger
+PR0371,Cabinet dentaire,Casablanca
+PR0372,Médecin généraliste,Rabat
+PR0373,Médecin généraliste,Kénitra
+PR0374,Centre de radiologie,Kénitra
+PR0375,Laboratoire,Kénitra
+PR0376,Pharmacie,Tétouan
+PR0377,Médecin généraliste,Agadir
+PR0378,Médecin spécialiste,Marrakech
+PR0379,Clinique,Tétouan
+PR0380,Pharmacie,Kénitra
+PR0381,Médecin généraliste,Rabat
+PR0382,Médecin généraliste,Tétouan
+PR0383,Centre de radiologie,Tétouan
+PR0384,Laboratoire,Tanger
+PR0385,Médecin généraliste,Marrakech
+PR0386,Médecin généraliste,Oujda
+PR0387,Laboratoire,Marrakech
+PR0388,Médecin généraliste,Rabat
+PR0389,Médecin spécialiste,Fès
+PR0390,Médecin spécialiste,Oujda
+PR0391,Médecin généraliste,Casablanca
+PR0392,Médecin spécialiste,Fès
+PR0393,Médecin généraliste,Tétouan
+PR0394,Cabinet dentaire,Tétouan
+PR0395,Pharmacie,Kénitra
+PR0396,Pharmacie,Marrakech
+PR0397,Médecin généraliste,Rabat
+PR0398,Clinique,Rabat
+PR0399,Clinique,Oujda
+PR0400,Cabinet dentaire,Kénitra

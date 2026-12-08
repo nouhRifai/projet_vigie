@@ -1,0 +1,901 @@
+id_reclamation,date_reception,code_organisme,texte,categorie,urgence
+RT0001,2025-12-14,CAR,Bonjour. Toujours sans pension 6 mois après mon départ à la retraite. Je n'ai plus de revenu.,Retard de liquidation de pension,Normale
+RT0002,2025-10-09,M05,"A qui de droit, Aucune nouvelle de mon dossier maladie depuis 8 mois, malgré 3 relances au guichet. Merci.",Délai de remboursement,Haute
+RT0003,2025-11-03,M01,URGENT. Cela fait 8 mois que j'attends le remboursement de mes frais de chirurgie. Personne ne me répond. J'attends une réponse rapide.,Délai de remboursement,Haute
+RT0004,2025-10-24,M09,"A qui de droit, Erreur sur le montant versé : il manque une partie du rembst de ma facture de hospitalisation. J'ai dû emprunter pour payer. J'attends une réponse rapide.",Montant remboursé contesté,Haute
+RT0005,2026-05-13,M05,Cela fait 4 mois que j'attends le rembst de mes frais de chirurgie. Personne ne me répond. Je me réserve le droit de saisir qui de droit.,Délai de remboursement,Normale
+RT0006,2026-09-22,CAR,bonjour !! pension bloquée depuis juin : la banque dit n'avoir rien reçu de la caisse !! j'attends une réponse rapide !!,Pension suspendue,Normale
+RT0007,2025-12-01,M09,"A qui de droit, Remboursement de 4500 DH seulement sur une facture de 15000 DH : je demande le detail du calcul. Je suis une personne âgee et malade. Je vous prie d'intervenir.",Montant remboursé contesté,Haute
+RT0008,2026-06-06,CAR,J'ai déposé ma demande de pension de retraite il y a 10 mois et elle n'est toujours pas liquidée. Je suis hospitalisé et je ne peux plus payer mes soins. Cordialement.,Retard de liquidation de pension,Haute
+RT0009,2026-08-27,M09,"madame, monsieur, impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier n°38262. cordialement.",Défaut d'information,Normale
+RT0010,2026-07-16,CAR,"a qui de droit, ma pension n'a pas été versée ce mois-ci, sans aucun préavis.",Pension suspendue,Normale
+RT0011,2025-11-07,CAR,"Bonjour, Pension bloquee depuis mars : la banque dit n'avoir rien recu de la caisse. Merci de faire le necessaire.",Pension suspendue,Haute
+RT0012,2026-06-27,M10,"Madame, Monsieur, Erreur sur le montant versé : il manque une partie du remboursement de ma facture de optique. Cordialement.",Montant remboursé contesté,Normale
+RT0013,2026-01-19,CAR,"bonjour, des périodes de travail n'ont pas été prises en compte dans ma pension : il manque plusieurs années validées.",Montant de pension contesté,Normale
+RT0014,2026-06-14,CAR,"A qui de droit, Ma demande de pension de réversion après le décès de mon époux est en instance depuis 4 mois.",Retard de liquidation de pension,Normale
+RT0015,2026-09-10,M05,"A qui de droit, Le montant rembourse pour ma analyses de laboratoire est tres inferieur a ce que prevoit le bareme. Merci.",Montant remboursé contesté,Normale
+RT0016,2026-04-05,M02,URGENT. Le montant rembourse pour ma consultation est tres inferieur a ce que prevoit le bareme. Je suis une personne âgee et malade. Je vous prie d'intervenir.,Montant remboursé contesté,Haute
+RT0017,2026-09-16,M08,"Bonjour, Mon remboursement traîne depuis 6 mois. J'ai avancé les frais de optique et j'en ai besoin. Merci de faire le nécessaire.",Délai de remboursement,Normale
+RT0018,2025-10-07,CAR,"A qui de droit, La pension qu'on me verse est inférieure à l'estimation que la caisse m'avait remise !! Merci de faire le nécessaire !!",Montant de pension contesté,Normale
+RT0019,2026-03-29,M09,"Madame, Monsieur, J'ai déposé mon dossier n°47343 de chirurgie il y a 4 semaines et je n'ai toujours rien reçu. Par ailleurs, refus d'accord préalable pour chirurgie : je ne comprends pas cette décision. Merci.",Délai de remboursement,Normale
+RT0020,2026-08-28,M02,urgent. j'ai déposé mon dossier de hospitalisation il y a 3 mois et je n'ai toujours rien reçu. merci de faire le nécessaire.,Délai de remboursement,Normale
+RT0021,2025-10-07,M01,on m'a applique un taux de remboursement plus bas que celui de mon contrat pour analyses de laboratoire. j'attends une reponse rapide.,Montant remboursé contesté,Normale
+RT0022,2026-03-18,M08,urgent. on m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour optique. je suis sans ressources.,Montant remboursé contesté,Haute
+RT0023,2026-02-02,CAR,"Madame, Monsieur, Le montant de ma pension ne correspond pas a mes 34 annees de cotisation. J'ai dû emprunter pour payer. Cordialement.",Montant de pension contesté,Haute
+RT0024,2025-10-19,CAR,je conteste le salaire de référence retenu pour le calcul de ma pension de retraite. cordialement.,Montant de pension contesté,Normale
+RT0025,2026-08-13,M05,URGENT. J'ai déposé mon dossier n°12923 de pharmacie il y a 10 mois et je n'ai toujours rien reçu. Merci de faire le nécessaire.,Délai de remboursement,Haute
+RT0026,2026-01-09,M08,Erreur sur le montant versé : il manque une partie du remboursement de ma facture de consultation. Je me réserve le droit de saisir qui de droit.,Montant remboursé contesté,Normale
+RT0027,2025-10-19,M01,"A qui de droit, Aucune nouvelle de mon dossier maladie depuis 6 mois, malgré 3 relances au guichet. Merci.",Délai de remboursement,Normale
+RT0028,2025-11-24,CAR,urgent. le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. je me réserve le droit de saisir qui de droit.,Défaut d'information,Normale
+RT0029,2025-11-30,M06,"Bonjour, Refus d'accord préalable pour soins dentaires : je ne comprends pas cette décision !! Cordialement !!",Refus de prise en charge,Normale
+RT0030,2026-08-20,M04,Bonjour. Cela fait 3 mois que j'attends le remboursement de mes frais de consultation. Personne ne me répond. Je me réserve le droit de saisir qui de droit.,Délai de remboursement,Normale
+RT0031,2026-09-25,CAR,"Bonjour. Ma pension n'a pas été versée ce mois-ci, sans aucun préavis. Je suis hospitalisé et je ne peux plus payer mes soins. Je vous prie d'intervenir.",Pension suspendue,Haute
+RT0032,2026-07-08,CAR,"Bonjour, Pension bloquée depuis janvier : la banque dit n'avoir rien reçu de la caisse. Je suis sans ressources. Cordialement.",Pension suspendue,Haute
+RT0033,2026-06-10,M05,"madame, monsieur, je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle. je vous prie d'intervenir.",Défaut d'information,Normale
+RT0034,2025-11-29,M09,"Bonjour, J'ai payé 6000 DH pour optique et on ne m'a remboursé que 1800 DH. Le taux appliqué n'est pas le bon. J'attends une réponse rapide.",Montant remboursé contesté,Normale
+RT0035,2026-04-11,M05,"Madame, Monsieur, Refus d'accord préalable pour radiologie : je ne comprends pas cette décision. Cordialement.",Refus de prise en charge,Normale
+RT0036,2026-01-20,M03,Bonjour. On m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour hospitalisation. Merci.,Montant remboursé contesté,Normale
+RT0037,2026-04-05,M07,"A qui de droit, Remboursement de 360 DH seulement sur une facture de 800 DH : je demande le detail du calcul. Je suis une personne âgee et malade.",Montant remboursé contesté,Haute
+RT0038,2025-12-18,CAR,"A qui de droit, Je conteste le salaire de référence retenu pour le calcul de ma pension de retraite.",Montant de pension contesté,Normale
+RT0039,2026-01-02,M08,"Madame, Monsieur, Dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. Je demande le réexamen de ma demande. Merci.",Refus de prise en charge,Normale
+RT0040,2026-09-13,M09,"Bonjour, Dossier de consultation déposé le mois de novembre, toujours pas de virement. Combien de temps faut-il encore attendre ?",Délai de remboursement,Normale
+RT0041,2026-07-01,CAR,Toujours sans pension 3 mois apres mon depart a la retraite. Je n'ai plus de revenu. J'attends une reponse rapide.,Retard de liquidation de pension,Normale
+RT0042,2025-12-09,M09,"bonjour. mon rembst traîne depuis 3 semaines. j'ai avancé les frais de analyses de laboratoire et j'en ai besoin. par ailleurs, refus d'accord préalable pour analyses de laboratoire : je ne comprends pas cette décision. cordialement.",Délai de remboursement,Normale
+RT0043,2026-06-04,CAR,"Bonjour, Pension bloquée depuis mars : la banque dit n'avoir rien reçu de la caisse. Merci.",Pension suspendue,Normale
+RT0044,2026-01-06,M09,"Bonjour, Je n'ai jamais recu ma carte d'adherent ni le reglement de la mutuelle.",Défaut d'information,Normale
+RT0045,2026-07-07,M03,"Bonjour, Dossier de radiologie depose le mois de mai, toujours pas de virement. Combien de temps faut-il encore attendre ? Je vous prie d'intervenir.",Délai de remboursement,Normale
+RT0046,2026-03-06,M09,"Madame, Monsieur, Aucune nouvelle de mon dossier maladie depuis 4 mois, malgré 2 relances au guichet. Je suis une personne âgée et malade. J'attends une réponse rapide.",Délai de remboursement,Haute
+RT0047,2026-06-21,M05,"Madame, Monsieur, Dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. Je demande le réexamen de ma demande. Par ailleurs, aucune nouvelle de mon dossier n°51969 maladie depuis 14 mois, malgré 5 relances au guichet. Merci de faire le nécessaire.",Refus de prise en charge,Normale
+RT0048,2026-08-02,M07,Le montant remboursé pour ma consultation est très inférieur à ce que prévoit le barème.,Montant remboursé contesté,Normale
+RT0049,2026-09-15,M04,"bonjour, cela fait 10 mois que j'attends le remboursement de mes frais de hospitalisation. personne ne me répond. par ailleurs, le montant remboursé pour ma hospitalisation est très inférieur à ce que prévoit le barème. cordialement.",Délai de remboursement,Haute
+RT0050,2025-11-01,M10,bonjour !! mon remboursement traîne depuis 6 mois !! j'ai avance les frais de radiologie et j'en ai besoin !! je vous prie d'intervenir !!,Délai de remboursement,Normale
+RT0051,2026-08-13,CAR,"A qui de droit, Ma pension a été calculée sur 31 années alors que j'ai cotisé plus longtemps. Je demande un recalcul. Par ailleurs, ma mère, âgée, ne reçoit plus sa pension depuis 4 mois. elle ne peut pas se déplacer pour le contrôle de vie.",Montant de pension contesté,Normale
+RT0052,2025-12-02,M07,"Madame, Monsieur, Mon remboursement traîne depuis 10 mois. J'ai avancé les frais de hospitalisation et j'en ai besoin. J'attends une réponse rapide.",Délai de remboursement,Haute
+RT0053,2026-09-10,CAR,Le montant de ma pension ne correspond pas a mes 19 annees de cotisation. J'attends une reponse rapide.,Montant de pension contesté,Normale
+RT0054,2026-02-14,M10,"A qui de droit, Dossier rejete pour piece manquante alors que l'ordonnance etait jointe. Je demande le reexamen de ma demande. Par ailleurs, personne n'a su m'expliquer quelles pieces fournir. on m'a fait revenir 5 fois. Je vous prie d'intervenir.",Refus de prise en charge,Normale
+RT0055,2026-03-24,M06,urgent. cela fait 8 mois que j'attends le remboursement de mes frais de analyses de laboratoire. personne ne me répond. cordialement.,Délai de remboursement,Haute
+RT0056,2026-03-09,CAR,J'ai déposé ma demande de pension de retraite il y a 4 semaines et elle n'est toujours pas liquidée.,Retard de liquidation de pension,Normale
+RT0057,2025-11-02,M09,URGENT. Remboursement de 6750 DH seulement sur une facture de 15000 DH : je demande le detail du calcul. Je suis sans ressources.,Montant remboursé contesté,Haute
+RT0058,2026-04-22,M03,"madame, monsieur, le montant remboursé pour ma chirurgie est très inférieur à ce que prévoit le barème. je vous prie d'intervenir.",Montant remboursé contesté,Normale
+RT0059,2026-05-22,CAR,"madame, monsieur, je suis à la retraite depuis septembre et je n'ai encore touché aucune pension. mon dossier est complet. cordialement.",Retard de liquidation de pension,Haute
+RT0060,2025-12-22,M06,"Bonjour, Dossier de hospitalisation déposé le mois de janvier, toujours pas de virement. Combien de temps faut-il encore attendre ? Merci de faire le nécessaire.",Délai de remboursement,Normale
+RT0061,2026-04-19,CAR,"Madame, Monsieur, Pension bloquée depuis mai : la banque dit n'avoir rien reçu de la caisse. Je vous prie d'intervenir.",Pension suspendue,Normale
+RT0062,2026-06-13,CAR,La pension qu'on me verse est inférieure à l'estimation que la caisse m'avait remise. J'ai dû emprunter pour payer.,Montant de pension contesté,Haute
+RT0063,2025-11-08,M05,"madame, monsieur, on m'a notifié un rejet de mon dossier de consultation sans aucune explication valable. merci de faire le nécessaire.",Refus de prise en charge,Normale
+RT0064,2025-10-11,CAR,"Bonjour, Pension bloquée depuis mai : la banque dit n'avoir rien reçu de la caisse. Je suis sans ressources. Cordialement.",Pension suspendue,Haute
+RT0065,2026-03-06,M08,"Bonjour, Mon remboursement traîne depuis 4 mois. J'ai avancé les frais de soins dentaires et j'en ai besoin. Merci.",Délai de remboursement,Normale
+RT0066,2026-09-10,M05,J'ai paye 1200 DH pour chirurgie et on ne m'a rembourse que 360 DH !! Le taux applique n'est pas le bon !! Merci de faire le necessaire !!,Montant remboursé contesté,Normale
+RT0067,2026-04-28,M10,J'ai paye 6000 DH pour chirurgie et on ne m'a rembourse que 1800 DH. Le taux applique n'est pas le bon. Merci de faire le necessaire.,Montant remboursé contesté,Normale
+RT0068,2025-11-21,M04,Bonjour. Impossible de joindre qui que ce soit au telephone pour connaître l'etat de mon dossier n°96095. Merci.,Défaut d'information,Normale
+RT0069,2026-01-30,M02,"bonjour, dossier de soins dentaires déposé le mois de mai, toujours pas de virement. combien de temps faut-il encore attendre ? par ailleurs, j'ai payé 1200 dh pour soins dentaires et on ne m'a remboursé que 540 dh. le taux appliqué n'est pas le bon. je suis hospitalisé et je ne peux plus payer mes soins. je vous prie d'intervenir.",Délai de remboursement,Haute
+RT0070,2026-08-29,CAR,"Madame, Monsieur, J'ai déposé ma demande de pension de retraite il y a 10 mois et elle n'est toujours pas liquidée. Merci de faire le nécessaire.",Retard de liquidation de pension,Haute
+RT0071,2026-03-06,M07,URGENT. Aucune réponse à mes 4 courriers. Je demande simplement un relevé de mes droits. Merci.,Défaut d'information,Normale
+RT0072,2025-10-09,M02,"Madame, Monsieur, Dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. Je demande le réexamen de ma demande. Je suis hospitalisé et je ne peux plus payer mes soins.",Refus de prise en charge,Haute
+RT0073,2025-12-16,CAR,Le montant de ma pension ne correspond pas à mes 30 années de cotisation.,Montant de pension contesté,Normale
+RT0074,2025-11-19,CAR,"A qui de droit, Ma pension a ete calculee sur 29 annees alors que j'ai cotise plus longtemps !! Je demande un recalcul !! Je me reserve le droit de saisir qui de droit !!",Montant de pension contesté,Normale
+RT0075,2026-06-02,M05,le montant remboursé pour ma chirurgie est très inférieur à ce que prévoit le barème. je suis hospitalisé et je ne peux plus payer mes soins. merci de faire le nécessaire.,Montant remboursé contesté,Haute
+RT0076,2026-03-06,M07,Bonjour. On m'a applique un taux de remboursement plus bas que celui de mon contrat pour pharmacie. J'ai dû emprunter pour payer. Merci.,Montant remboursé contesté,Haute
+RT0077,2026-02-19,M09,"Bonjour, Aucune nouvelle de mon dossier maladie depuis 8 mois, malgré 5 relances au guichet.",Délai de remboursement,Haute
+RT0078,2026-05-19,M01,"A qui de droit, Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Merci de faire le nécessaire.",Défaut d'information,Normale
+RT0079,2026-03-27,CAR,"A qui de droit, Ma demande de pension de réversion après le décès de mon époux est en instance depuis 10 mois.",Retard de liquidation de pension,Haute
+RT0080,2026-03-29,M04,bonjour. dossier n°19474 rejeté pour pièce manquante alors que l'ordonnance était jointe. je demande le réexamen de ma demande. cordialement.,Refus de prise en charge,Normale
+RT0081,2026-06-15,M03,"urgent. aucune nouvelle de mon dossier maladie depuis 10 mois, malgre 4 relances au guichet. je me reserve le droit de saisir qui de droit.",Délai de remboursement,Haute
+RT0082,2026-06-05,CAR,"A qui de droit, Ma demande de pension de réversion après le décès de mon époux est en instance depuis 5 mois.",Retard de liquidation de pension,Normale
+RT0083,2026-01-22,M09,urgent. personne n'a su m'expliquer quelles pièces fournir. on m'a fait revenir 2 fois. merci.,Défaut d'information,Normale
+RT0084,2026-01-15,M05,"Bonjour, J'ai déposé mon dossier de hospitalisation il y a 14 mois et je n'ai toujours rien reçu. Merci.",Délai de remboursement,Haute
+RT0085,2026-02-18,CAR,"Madame, Monsieur, Le paiement de ma pension est suspendu depuis 6 semaines alors que j'ai envoyé mon certificat de vie. Je me réserve le droit de saisir qui de droit.",Pension suspendue,Normale
+RT0086,2026-01-18,M09,"URGENT. Aucune reponse a mes 5 courriers. Je demande simplement un releve de mes droits. Par ailleurs, mon remboursement traîne depuis 8 semaines. j'ai avance les frais de radiologie et j'en ai besoin. Merci.",Défaut d'information,Normale
+RT0087,2025-11-10,M01,"A qui de droit, Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Je vous prie d'intervenir.",Défaut d'information,Normale
+RT0088,2026-09-08,M09,"La mutuelle refuse de prendre en charge mon soins dentaires alors que j'ai fourni toutes les pieces. Par ailleurs, aucune nouvelle de mon dossier maladie depuis 5 semaines, malgre 3 relances au guichet. Je me reserve le droit de saisir qui de droit.",Refus de prise en charge,Normale
+RT0089,2026-04-17,M03,"A qui de droit, Erreur sur le montant versé : il manque une partie du remboursement de ma facture de soins dentaires. Je vous prie d'intervenir.",Montant remboursé contesté,Normale
+RT0090,2026-01-16,M09,Bonjour. Aucune réponse à mes 5 courriers. Je demande simplement un relevé de mes droits. J'ai dû emprunter pour payer.,Défaut d'information,Haute
+RT0091,2025-12-24,M07,Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Je me réserve le droit de saisir qui de droit.,Défaut d'information,Normale
+RT0092,2026-06-14,CAR,"dossier de retraite déposé depuis 8 mois, on me dit toujours qu'il est en cours de traitement. merci de faire le nécessaire.",Retard de liquidation de pension,Haute
+RT0093,2026-01-21,M06,"Madame, Monsieur, J'ai payé 1200 DH pour analyses de laboratoire et on ne m'a remboursé que 540 DH. Le taux appliqué n'est pas le bon. J'attends une réponse rapide.",Montant remboursé contesté,Normale
+RT0094,2026-05-16,M07,Bonjour. J'ai déposé mon dossier de soins dentaires il y a 5 mois et je n'ai toujours rien reçu. Merci.,Délai de remboursement,Normale
+RT0095,2026-09-13,M04,URGENT. Le montant remboursé pour ma soins dentaires est très inférieur à ce que prévoit le barème. Je me réserve le droit de saisir qui de droit.,Montant remboursé contesté,Normale
+RT0096,2025-12-22,M04,"Bonjour, Mon remboursement traîne depuis 5 semaines. J'ai avancé les frais de analyses de laboratoire et j'en ai besoin. Merci.",Délai de remboursement,Normale
+RT0097,2026-03-20,M08,Bonjour. Le montant remboursé pour ma consultation est très inférieur à ce que prévoit le barème. Je me réserve le droit de saisir qui de droit.,Montant remboursé contesté,Normale
+RT0098,2026-01-01,M06,"madame, monsieur, ma demande de prise en charge pour une soins dentaires a été refusée au motif que l'acte ne serait pas couvert. je conteste. merci de faire le nécessaire.",Refus de prise en charge,Normale
+RT0099,2026-05-17,CAR,"Madame, Monsieur, Ma demande de pension de réversion après le décès de mon époux est en instance depuis 3 mois. Je me réserve le droit de saisir qui de droit.",Retard de liquidation de pension,Normale
+RT0100,2026-07-14,M01,j'ai payé 2500 dh pour soins dentaires et on ne m'a remboursé que 500 dh. le taux appliqué n'est pas le bon. j'attends une réponse rapide.,Montant remboursé contesté,Normale
+RT0101,2026-02-11,M03,bonjour. on m'a notifié un rejet de mon dossier n°68832 de analyses de laboratoire sans aucune explication valable. cordialement.,Refus de prise en charge,Normale
+RT0102,2026-08-06,CAR,urgent. la pension qu'on me verse est inférieure à l'estimation que la caisse m'avait remise. merci.,Montant de pension contesté,Normale
+RT0103,2026-01-01,M05,bonjour. remboursement de 202 dh seulement sur une facture de 450 dh : je demande le detail du calcul. je vous prie d'intervenir.,Montant remboursé contesté,Normale
+RT0104,2025-12-20,M01,URGENT !! Dossier rejeté pour pièce manquante alors que l'ordonnance était jointe !! Je demande le réexamen de ma demande !! Merci !!,Refus de prise en charge,Normale
+RT0105,2026-09-01,CAR,"Bonjour, J'ai déposé ma demande de pension de retraite il y a 6 mois et elle n'est toujours pas liquidée.",Retard de liquidation de pension,Normale
+RT0106,2026-01-06,M10,URGENT. Mon remboursement traîne depuis 10 mois. J'ai avancé les frais de hospitalisation et j'en ai besoin.,Délai de remboursement,Haute
+RT0107,2026-03-06,M10,Aucune reponse a mes 5 courriers. Je demande simplement un releve de mes droits. Cordialement.,Défaut d'information,Normale
+RT0108,2026-01-03,M05,Erreur sur le montant versé : il manque une partie du remboursement de ma facture de soins dentaires. Merci de faire le nécessaire.,Montant remboursé contesté,Normale
+RT0109,2025-12-15,CAR,Bonjour !! Toujours sans pension 4 mois apres mon depart a la retraite !! Je n'ai plus de revenu !!,Retard de liquidation de pension,Normale
+RT0110,2026-04-22,CAR,"Madame, Monsieur, Toujours sans pension 8 semaines après mon départ à la retraite. Je n'ai plus de revenu. Merci de faire le nécessaire.",Retard de liquidation de pension,Normale
+RT0111,2026-09-25,M03,"Madame, Monsieur, Remboursement de 90 DH seulement sur une facture de 450 DH : je demande le détail du calcul. Je me réserve le droit de saisir qui de droit.",Montant remboursé contesté,Normale
+RT0112,2026-06-30,CAR,"A qui de droit, Des periodes de travail n'ont pas ete prises en compte dans ma pension : il manque plusieurs annees validees. J'attends une reponse rapide.",Montant de pension contesté,Normale
+RT0113,2026-07-17,CAR,"Dossier de retraite depose depuis 14 mois, on me dit toujours qu'il est en cours de traitement. Je vous prie d'intervenir.",Retard de liquidation de pension,Haute
+RT0114,2026-06-07,M07,urgent. le montant remboursé pour ma optique est très inférieur à ce que prévoit le barème. j'attends une réponse rapide.,Montant remboursé contesté,Normale
+RT0115,2025-11-12,M03,Personne n'a su m'expliquer quelles pièces fournir. On m'a fait revenir 2 fois.,Défaut d'information,Normale
+RT0116,2026-07-31,M07,"bonjour, impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier. j'ai dû emprunter pour payer.",Défaut d'information,Haute
+RT0117,2026-01-09,M05,"Bonjour. Aucune nouvelle de mon dossier maladie depuis 14 mois, malgré 2 relances au guichet. Merci de faire le nécessaire.",Délai de remboursement,Haute
+RT0118,2025-12-06,M07,Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations !!,Défaut d'information,Normale
+RT0119,2026-03-01,CAR,"A qui de droit, Le paiement de ma pension est suspendu depuis 5 mois alors que j'ai envoyé mon certificat de vie. Je suis une personne âgée et malade.",Pension suspendue,Haute
+RT0120,2026-01-08,M06,le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. je me reserve le droit de saisir qui de droit.,Défaut d'information,Normale
+RT0121,2026-05-18,M04,Remboursement de 540 DH seulement sur une facture de 1200 DH : je demande le détail du calcul. Je vous prie d'intervenir.,Montant remboursé contesté,Normale
+RT0122,2025-11-11,M04,Erreur sur le montant versé : il manque une partie du remboursement de ma facture de radiologie. Je me réserve le droit de saisir qui de droit.,Montant remboursé contesté,Normale
+RT0123,2025-10-18,M02,URGENT. Mon remboursement traîne depuis 14 mois. J'ai avance les frais de chirurgie et j'en ai besoin.,Délai de remboursement,Haute
+RT0124,2026-06-22,CAR,Ma demande de pension de réversion après le décès de mon époux est en instance depuis 10 mois. Merci.,Retard de liquidation de pension,Haute
+RT0125,2026-03-30,M01,"madame, monsieur, dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. je demande le réexamen de ma demande. je me réserve le droit de saisir qui de droit.",Refus de prise en charge,Normale
+RT0126,2026-03-30,M07,"bonjour, mon remboursement traîne depuis 6 mois. j'ai avancé les frais de chirurgie et j'en ai besoin. j'attends une réponse rapide.",Délai de remboursement,Normale
+RT0127,2026-09-09,CAR,bonjour. je suis à la retraite depuis janvier et je n'ai encore touché aucune pension. mon dossier est complet. je vous prie d'intervenir.,Retard de liquidation de pension,Haute
+RT0128,2025-11-05,M01,"Bonjour, Erreur sur le montant versé : il manque une partie du remboursement de ma facture de pharmacie. Je suis sans ressources.",Montant remboursé contesté,Haute
+RT0129,2026-01-11,M01,"A qui de droit, Remboursement de 135 DH seulement sur une facture de 450 DH : je demande le detail du calcul. Par ailleurs, j'ai depose mon dossier de chirurgie il y a 6 mois et je n'ai toujours rien recu. Je suis sans ressources. Cordialement.",Montant remboursé contesté,Haute
+RT0130,2026-09-23,CAR,"a qui de droit, je suis à la retraite depuis septembre et je n'ai encore touché aucune pension. mon dossier n°78113 est complet.",Retard de liquidation de pension,Normale
+RT0131,2025-11-28,M03,Remboursement de 1800 DH seulement sur une facture de 6000 DH : je demande le détail du calcul. Merci de faire le nécessaire.,Montant remboursé contesté,Normale
+RT0132,2026-01-08,M03,"URGENT. Dossier de optique déposé le mois de mars, toujours pas de virement. Combien de temps faut-il encore attendre ? J'ai dû emprunter pour payer. Merci de faire le nécessaire.",Délai de remboursement,Haute
+RT0133,2026-01-02,CAR,J'ai depose ma demande de pension de retraite il y a 4 mois et elle n'est toujours pas liquidee. Je me reserve le droit de saisir qui de droit.,Retard de liquidation de pension,Normale
+RT0134,2026-08-17,M09,"aucune nouvelle de mon dossier maladie depuis 4 mois, malgré 4 relances au guichet. merci.",Délai de remboursement,Normale
+RT0135,2025-11-18,CAR,"Bonjour, Dossier de retraite depose depuis 8 semaines, on me dit toujours qu'il est en cours de traitement. J'attends une reponse rapide.",Retard de liquidation de pension,Normale
+RT0136,2026-03-10,CAR,Le paiement de ma pension est suspendu depuis 6 mois alors que j'ai envoyé mon certificat de vie. J'attends une réponse rapide.,Pension suspendue,Normale
+RT0137,2025-12-05,M01,Je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle. Je vous prie d'intervenir.,Défaut d'information,Normale
+RT0138,2026-08-30,CAR,"Bonjour, Ma demande de pension de réversion après le décès de mon époux est en instance depuis 4 mois !!",Retard de liquidation de pension,Normale
+RT0139,2025-10-15,M04,Dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. Je demande le réexamen de ma demande.,Refus de prise en charge,Normale
+RT0140,2026-03-10,M06,"Dossier de consultation depose le mois de mai, toujours pas de virement. Combien de temps faut-il encore attendre ? J'ai dû emprunter pour payer. Je vous prie d'intervenir.",Délai de remboursement,Haute
+RT0141,2026-05-01,M09,"Madame, Monsieur, Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations.",Défaut d'information,Normale
+RT0142,2026-07-06,CAR,"urgent. ma pension n'a pas été versée ce mois-ci, sans aucun préavis. merci de faire le nécessaire.",Pension suspendue,Haute
+RT0143,2026-09-10,M06,personne n'a su m'expliquer quelles pièces fournir. on m'a fait revenir 3 fois.,Défaut d'information,Normale
+RT0144,2026-07-01,CAR,je conteste le salaire de référence retenu pour le calcul de ma pension de retraite !! je vous prie d'intervenir !!,Montant de pension contesté,Normale
+RT0145,2026-07-02,M05,personne n'a su m'expliquer quelles pièces fournir. on m'a fait revenir 4 fois. je me réserve le droit de saisir qui de droit.,Défaut d'information,Normale
+RT0146,2026-05-09,CAR,"Madame, Monsieur, Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Par ailleurs, la mutuelle refuse de prendre en charge mon soins dentaires alors que j'ai fourni toutes les pièces. Merci.",Défaut d'information,Normale
+RT0147,2025-10-23,CAR,La pension qu'on me verse est inférieure à l'estimation que la caisse m'avait remise. Merci de faire le nécessaire.,Montant de pension contesté,Normale
+RT0148,2026-01-16,CAR,"Bonjour, Toujours sans pension 14 mois après mon départ à la retraite !! Je n'ai plus de revenu !!",Retard de liquidation de pension,Haute
+RT0149,2026-09-18,M03,Bonjour. Impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier. Merci de faire le nécessaire.,Défaut d'information,Normale
+RT0150,2026-04-13,M09,On m'a notifié un rejet de mon dossier de consultation sans aucune explication valable !! J'attends une réponse rapide !!,Refus de prise en charge,Normale
+RT0151,2026-03-24,M02,"Remboursement de 360 DH seulement sur une facture de 800 DH : je demande le détail du calcul. Par ailleurs, dossier de hospitalisation déposé le mois de mars, toujours pas de virement. combien de temps faut-il encore attendre ? J'attends une réponse rapide.",Montant remboursé contesté,Normale
+RT0152,2026-06-02,CAR,"dossier de retraite déposé depuis 8 mois, on me dit toujours qu'il est en cours de traitement. merci de faire le nécessaire.",Retard de liquidation de pension,Haute
+RT0153,2025-10-21,M02,"Bonjour, J'ai payé 800 DH pour soins dentaires et on ne m'a remboursé que 360 DH. Le taux appliqué n'est pas le bon. Merci de faire le nécessaire.",Montant remboursé contesté,Normale
+RT0154,2026-04-16,CAR,"Madame, Monsieur, Des périodes de travail n'ont pas été prises en compte dans ma pension : il manque plusieurs années validées. Cordialement.",Montant de pension contesté,Normale
+RT0155,2026-01-26,CAR,Ma demande de pension de réversion après le décès de mon époux est en instance depuis 14 mois. Cordialement.,Retard de liquidation de pension,Haute
+RT0156,2026-09-20,CAR,URGENT !! Pension bloquée depuis mars : la banque dit n'avoir rien reçu de la caisse !! Merci !!,Pension suspendue,Normale
+RT0157,2026-06-21,CAR,"Bonjour. On a arrêté de me verser ma retraite. On me réclame un certificat de vie que j'ai déjà déposé. Par ailleurs, toujours sans pension 4 mois après mon départ à la retraite. je n'ai plus de revenu. Cordialement.",Pension suspendue,Normale
+RT0158,2026-08-30,M08,"a qui de droit, impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier.",Défaut d'information,Normale
+RT0159,2026-01-06,M02,URGENT. J'ai payé 1200 DH pour consultation et on ne m'a remboursé que 540 DH. Le taux appliqué n'est pas le bon.,Montant remboursé contesté,Normale
+RT0160,2025-12-24,M05,bonjour !! j'ai déposé mon dossier de chirurgie il y a 5 semaines et je n'ai toujours rien reçu !!,Délai de remboursement,Normale
+RT0161,2026-03-20,M06,mon remboursement traîne depuis 14 mois. j'ai avancé les frais de hospitalisation et j'en ai besoin. merci.,Délai de remboursement,Haute
+RT0162,2025-11-10,M05,Bonjour. J'ai depose mon dossier n°30861 de radiologie il y a 10 semaines et je n'ai toujours rien recu. Je suis sans ressources.,Délai de remboursement,Haute
+RT0163,2026-06-13,M06,"URGENT. Dossier de consultation déposé le mois de mai, toujours pas de virement. Combien de temps faut-il encore attendre ? Je me réserve le droit de saisir qui de droit.",Délai de remboursement,Haute
+RT0164,2026-07-19,CAR,"Madame, Monsieur, Pension bloquee depuis janvier : la banque dit n'avoir rien recu de la caisse.",Pension suspendue,Haute
+RT0165,2026-09-12,M02,"A qui de droit, Cela fait 3 mois que j'attends le rembst de mes frais de consultation. Personne ne me répond. Merci.",Délai de remboursement,Normale
+RT0166,2026-09-15,M07,Bonjour. La mutuelle refuse de prendre en charge mon chirurgie alors que j'ai fourni toutes les pièces. Merci.,Refus de prise en charge,Normale
+RT0167,2026-03-22,CAR,URGENT. Toujours sans pension 4 semaines apres mon depart a la retraite. Je n'ai plus de revenu. Merci de faire le necessaire.,Retard de liquidation de pension,Normale
+RT0168,2026-02-22,M02,"a qui de droit, aucune nouvelle de mon dossier maladie depuis 8 mois, malgré 3 relances au guichet. merci.",Délai de remboursement,Haute
+RT0169,2025-12-28,M01,cela fait 4 semaines que j'attends le remboursement de mes frais de soins dentaires. personne ne me repond. je me reserve le droit de saisir qui de droit.,Délai de remboursement,Normale
+RT0170,2026-04-07,CAR,URGENT. Je suis à la retraite depuis mai et je n'ai encore touché aucune pension. Mon dossier est complet. Merci de faire le nécessaire.,Retard de liquidation de pension,Normale
+RT0171,2026-06-09,M07,On m'a notifie un rejet de mon dossier n°48251 de hospitalisation sans aucune explication valable. Merci.,Refus de prise en charge,Normale
+RT0172,2026-06-28,CAR,"URGENT. Le paiement de ma pension est suspendu depuis 8 semaines alors que j'ai envoyé mon certificat de vie. Par ailleurs, toujours sans pension 8 semaines après mon départ à la retraite. je n'ai plus de revenu. Je suis hospitalisé et je ne peux plus payer mes soins. Je me réserve le droit de saisir qui de droit.",Pension suspendue,Haute
+RT0173,2026-06-01,M07,Bonjour. Remboursement de 135 DH seulement sur une facture de 450 DH : je demande le detail du calcul. J'attends une reponse rapide.,Montant remboursé contesté,Normale
+RT0174,2026-05-17,CAR,"a qui de droit, impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier !!",Défaut d'information,Normale
+RT0175,2025-12-26,CAR,URGENT. Le montant de ma pension ne correspond pas à mes 30 années de cotisation. Je vous prie d'intervenir.,Montant de pension contesté,Normale
+RT0176,2026-03-26,CAR,"madame, monsieur, ma pension n'a pas été versée ce mois-ci, sans aucun préavis. merci.",Pension suspendue,Normale
+RT0177,2026-04-09,M01,"bonjour. dossier de optique déposé le mois de novembre, toujours pas de virement. combien de temps faut-il encore attendre ? je vous prie d'intervenir.",Délai de remboursement,Haute
+RT0178,2026-09-24,M06,"Dossier de pharmacie déposé le mois de mars, toujours pas de virement. Combien de temps faut-il encore attendre ? Je me réserve le droit de saisir qui de droit.",Délai de remboursement,Haute
+RT0179,2026-04-27,M03,"Bonjour, J'ai payé 450 DH pour soins dentaires et on ne m'a remboursé que 202 DH. Le taux appliqué n'est pas le bon. Par ailleurs, impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier.",Montant remboursé contesté,Normale
+RT0180,2026-03-21,M07,je n'ai jamais recu ma carte d'adherent ni le reglement de la mutuelle. merci.,Défaut d'information,Normale
+RT0181,2025-12-02,M03,ma demande de prise en charge pour une hospitalisation a été refusée au motif que l'acte ne serait pas couvert. je conteste. je vous prie d'intervenir.,Refus de prise en charge,Normale
+RT0182,2026-05-01,CAR,"Madame, Monsieur, Ma pension n'a pas été versée ce mois-ci, sans aucun préavis.",Pension suspendue,Haute
+RT0183,2025-11-04,M06,Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Je vous prie d'intervenir.,Défaut d'information,Normale
+RT0184,2026-07-26,M07,"madame, monsieur, j'ai payé 1200 dh pour soins dentaires et on ne m'a remboursé que 360 dh. le taux appliqué n'est pas le bon.",Montant remboursé contesté,Normale
+RT0185,2026-06-05,CAR,"URGENT !! Ma mère, âgée, ne reçoit plus sa pension depuis 5 mois !! Elle ne peut pas se déplacer pour le contrôle de vie !! Je me réserve le droit de saisir qui de droit !!",Pension suspendue,Normale
+RT0186,2026-01-10,M01,"a qui de droit, dossier de pharmacie déposé le mois de novembre, toujours pas de virement. combien de temps faut-il encore attendre ?",Délai de remboursement,Normale
+RT0187,2026-05-18,CAR,"Madame, Monsieur, Ma pension a été calculée sur 18 années alors que j'ai cotisé plus longtemps. Je demande un recalcul. Par ailleurs, dossier de retraite déposé depuis 10 mois, on me dit toujours qu'il est en cours de traitement. Je suis hospitalisé et je ne peux plus payer mes soins. J'attends une réponse rapide.",Montant de pension contesté,Haute
+RT0188,2026-06-27,M04,urgent !! j'ai payé 6000 dh pour chirurgie et on ne m'a remboursé que 1200 dh !! le taux appliqué n'est pas le bon !!,Montant remboursé contesté,Normale
+RT0189,2026-04-17,M04,Mon remboursement traîne depuis 5 mois. J'ai avancé les frais de optique et j'en ai besoin. J'attends une réponse rapide.,Délai de remboursement,Normale
+RT0190,2025-11-19,M05,urgent. aucune reponse a mes 3 courriers. je demande simplement un releve de mes droits. j'attends une reponse rapide.,Défaut d'information,Normale
+RT0191,2026-05-07,M04,"Madame, Monsieur, Cela fait 10 mois que j'attends le remboursement de mes frais de optique. Personne ne me repond. Je me reserve le droit de saisir qui de droit.",Délai de remboursement,Haute
+RT0192,2026-08-05,M08,URGENT. Ma demande de prise en charge pour une optique a été refusée au motif que l'acte ne serait pas couvert. Je conteste.,Refus de prise en charge,Normale
+RT0193,2025-10-13,M10,Bonjour. Remboursement de 240 DH seulement sur une facture de 800 DH : je demande le detail du calcul.,Montant remboursé contesté,Normale
+RT0194,2026-06-08,CAR,"Ma pension n'a pas été versée ce mois-ci, sans aucun préavis. Par ailleurs, la pension qu'on me verse est inférieure à l'estimation que la caisse m'avait remise. Je me réserve le droit de saisir qui de droit.",Pension suspendue,Normale
+RT0195,2026-09-09,CAR,Bonjour. J'ai depose ma demande de pension de retraite il y a 8 semaines et elle n'est toujours pas liquidee. Merci de faire le necessaire.,Retard de liquidation de pension,Normale
+RT0196,2026-05-29,M06,Ma demande de prise en charge pour une analyses de laboratoire a été refusée au motif que l'acte ne serait pas couvert. Je conteste. Je me réserve le droit de saisir qui de droit.,Refus de prise en charge,Normale
+RT0197,2026-04-10,CAR,"Madame, Monsieur, On a arrete de me verser ma retraite. On me reclame un certificat de vie que j'ai deja depose. Je vous prie d'intervenir.",Pension suspendue,Normale
+RT0198,2025-11-14,M06,"Bonjour, J'ai payé 450 DH pour chirurgie et on ne m'a remboursé que 202 DH. Le taux appliqué n'est pas le bon. Cordialement.",Montant remboursé contesté,Normale
+RT0199,2026-02-07,M01,"Bonjour, Erreur sur le montant versé : il manque une partie du remboursement de ma facture de pharmacie. Je suis hospitalisé et je ne peux plus payer mes soins.",Montant remboursé contesté,Haute
+RT0200,2026-08-08,M04,Remboursement de 4500 DH seulement sur une facture de 15000 DH : je demande le detail du calcul.,Montant remboursé contesté,Normale
+RT0201,2025-11-13,M05,"A qui de droit, Cela fait 4 semaines que j'attends le remboursement de mes frais de consultation. Personne ne me répond. J'ai dû emprunter pour payer. Je vous prie d'intervenir.",Délai de remboursement,Haute
+RT0202,2026-07-19,CAR,"Bonjour, J'ai déposé ma demande de pension de retraite il y a 8 semaines et elle n'est toujours pas liquidée. Merci.",Retard de liquidation de pension,Normale
+RT0203,2026-08-03,M08,"Dossier de hospitalisation déposé le mois de janvier, toujours pas de virement. Combien de temps faut-il encore attendre ?",Délai de remboursement,Haute
+RT0204,2026-06-29,M05,"Madame, Monsieur, Aucune nouvelle de mon dossier maladie depuis 10 mois, malgre 2 relances au guichet. J'attends une reponse rapide.",Délai de remboursement,Haute
+RT0205,2026-05-29,M10,Erreur sur le montant versé : il manque une partie du remboursement de ma facture de optique !! J'attends une réponse rapide !!,Montant remboursé contesté,Normale
+RT0206,2026-09-21,M07,On m'a notifié un rejet de mon dossier de hospitalisation sans aucune explication valable. Merci.,Refus de prise en charge,Normale
+RT0207,2026-03-28,M01,Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Merci de faire le nécessaire.,Défaut d'information,Normale
+RT0208,2026-06-04,M01,"Madame, Monsieur, J'ai déposé mon dossier de analyses de laboratoire il y a 3 semaines et je n'ai toujours rien reçu. Je suis hospitalisé et je ne peux plus payer mes soins. Merci.",Délai de remboursement,Haute
+RT0209,2026-08-05,M09,URGENT. Remboursement de 1800 DH seulement sur une facture de 6000 DH : je demande le détail du calcul. Je me réserve le droit de saisir qui de droit.,Montant remboursé contesté,Normale
+RT0210,2025-10-01,CAR,"bonjour, dossier de retraite depose depuis 4 mois, on me dit toujours qu'il est en cours de traitement. merci de faire le necessaire.",Retard de liquidation de pension,Normale
+RT0211,2026-02-11,CAR,j'ai depose ma demande de pension de retraite il y a 10 mois et elle n'est toujours pas liquidee. cordialement.,Retard de liquidation de pension,Haute
+RT0212,2026-09-07,CAR,"Bonjour, Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Cordialement.",Défaut d'information,Normale
+RT0213,2026-07-25,M04,"bonjour, dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. je demande le réexamen de ma demande.",Refus de prise en charge,Normale
+RT0214,2025-10-05,CAR,"Bonjour, Le paiement de ma pension est suspendu depuis 4 mois alors que j'ai envoye mon certificat de vie. Merci.",Pension suspendue,Normale
+RT0215,2026-03-30,CAR,"madame, monsieur, je suis à la retraite depuis juin et je n'ai encore touché aucune pension. mon dossier est complet.",Retard de liquidation de pension,Normale
+RT0216,2025-10-18,M10,"Bonjour, J'ai payé 1200 DH pour optique et on ne m'a remboursé que 540 DH !! Le taux appliqué n'est pas le bon !! Par ailleurs, impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier n°13731 !!",Montant remboursé contesté,Normale
+RT0217,2026-09-12,CAR,"a qui de droit, je conteste le salaire de référence retenu pour le calcul de ma pension de retraite !! par ailleurs, pension bloquée depuis mars : la banque dit n'avoir rien reçu de la caisse !! merci !!",Montant de pension contesté,Normale
+RT0218,2026-08-19,CAR,le paiement de ma pension est suspendu depuis 14 semaines alors que j'ai envoyé mon certificat de vie. merci.,Pension suspendue,Normale
+RT0219,2026-07-09,M10,"Madame, Monsieur, Ma demande de prise en charge pour une consultation a été refusée au motif que l'acte ne serait pas couvert. Je conteste.",Refus de prise en charge,Normale
+RT0220,2026-03-02,M03,"Bonjour. Erreur sur le montant versé : il manque une partie du remboursement de ma facture de soins dentaires. Par ailleurs, je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle. Je vous prie d'intervenir.",Montant remboursé contesté,Normale
+RT0221,2025-11-16,M09,"Dossier de hospitalisation depose le mois de novembre, toujours pas de virement. Combien de temps faut-il encore attendre ? Je vous prie d'intervenir.",Délai de remboursement,Haute
+RT0222,2026-09-13,M08,Le montant remboursé pour ma pharmacie est très inférieur à ce que prévoit le barème. J'attends une réponse rapide.,Montant remboursé contesté,Normale
+RT0223,2026-03-21,CAR,"madame, monsieur, la pension qu'on me verse est inferieure a l'estimation que la caisse m'avait remise. cordialement.",Montant de pension contesté,Normale
+RT0224,2026-06-18,M04,"A qui de droit, Refus d'accord prealable pour soins dentaires : je ne comprends pas cette decision !!",Refus de prise en charge,Normale
+RT0225,2026-08-16,M05,"Madame, Monsieur, Mon remboursement traîne depuis 6 mois. J'ai avance les frais de optique et j'en ai besoin. Par ailleurs, remboursement de 90 dh seulement sur une facture de 450 dh : je demande le detail du calcul. Merci de faire le necessaire.",Délai de remboursement,Normale
+RT0226,2026-01-14,M07,"bonjour, dossier de pharmacie déposé le mois de mai, toujours pas de virement. combien de temps faut-il encore attendre ? je vous prie d'intervenir.",Délai de remboursement,Normale
+RT0227,2026-01-04,CAR,"Madame, Monsieur, Je conteste le salaire de reference retenu pour le calcul de ma pension de retraite. J'attends une reponse rapide.",Montant de pension contesté,Normale
+RT0228,2026-01-22,M09,"Madame, Monsieur, J'ai payé 800 DH pour analyses de laboratoire et on ne m'a remboursé que 360 DH. Le taux appliqué n'est pas le bon. Cordialement.",Montant remboursé contesté,Normale
+RT0229,2026-09-06,M07,bonjour. refus d'accord préalable pour optique : je ne comprends pas cette décision. j'attends une réponse rapide.,Refus de prise en charge,Normale
+RT0230,2026-08-29,CAR,"urgent. ma mère, âgée, ne reçoit plus sa pension depuis 6 semaines. elle ne peut pas se déplacer pour le contrôle de vie.",Pension suspendue,Normale
+RT0231,2026-07-19,M10,"Madame, Monsieur, J'ai déposé mon dossier de pharmacie il y a 14 semaines et je n'ai toujours rien reçu.",Délai de remboursement,Normale
+RT0232,2025-12-06,CAR,Des périodes de travail n'ont pas été prises en compte dans ma pension : il manque plusieurs années validées. Je me réserve le droit de saisir qui de droit.,Montant de pension contesté,Normale
+RT0233,2026-02-22,M07,"Madame, Monsieur, J'ai déposé mon dossier de chirurgie il y a 3 mois et je n'ai toujours rien reçu. Cordialement.",Délai de remboursement,Normale
+RT0234,2026-08-02,M01,"madame, monsieur, dossier n°42541 de optique déposé le mois de juin, toujours pas de virement. combien de temps faut-il encore attendre ? je me réserve le droit de saisir qui de droit.",Délai de remboursement,Normale
+RT0235,2026-07-21,M08,Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Merci.,Défaut d'information,Normale
+RT0236,2026-03-20,M10,"bonjour, dossier de pharmacie depose le mois de mai, toujours pas de virement. combien de temps faut-il encore attendre ? cordialement.",Délai de remboursement,Normale
+RT0237,2026-07-24,CAR,Bonjour. J'ai déposé ma demande de pension de retraite il y a 6 mois et elle n'est toujours pas liquidée.,Retard de liquidation de pension,Normale
+RT0238,2026-02-04,M04,"Madame, Monsieur, Erreur sur le montant versé : il manque une partie du remboursement de ma facture de analyses de laboratoire.",Montant remboursé contesté,Normale
+RT0239,2026-08-27,CAR,Je conteste le salaire de référence retenu pour le calcul de ma pension de retraite. Merci de faire le nécessaire.,Montant de pension contesté,Normale
+RT0240,2026-04-15,M05,Mon remboursement traîne depuis 4 mois. J'ai avancé les frais de analyses de laboratoire et j'en ai besoin. Cordialement.,Délai de remboursement,Normale
+RT0241,2026-03-29,M07,Bonjour. Cela fait 4 semaines que j'attends le remboursement de mes frais de chirurgie. Personne ne me répond. J'attends une réponse rapide.,Délai de remboursement,Normale
+RT0242,2026-07-10,M02,"Madame, Monsieur, Je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle.",Défaut d'information,Normale
+RT0243,2026-07-31,M09,"Bonjour, Dossier rejeté pour pièce manquante alors que l'ordonnance était jointe !! Je demande le réexamen de ma demande !! Par ailleurs, aucune nouvelle de mon dossier maladie depuis 14 mois, malgré 3 relances au guichet !! Merci !!",Refus de prise en charge,Normale
+RT0244,2026-02-19,CAR,"Ma pension n'a pas été versée ce mois-ci, sans aucun préavis. Merci de faire le nécessaire.",Pension suspendue,Normale
+RT0245,2026-03-29,CAR,"URGENT. Dossier de retraite déposé depuis 6 semaines, on me dit toujours qu'il est en cours de traitement. J'attends une réponse rapide.",Retard de liquidation de pension,Normale
+RT0246,2026-01-30,M09,Refus d'accord préalable pour radiologie : je ne comprends pas cette décision. Je suis hospitalisé et je ne peux plus payer mes soins. Je me réserve le droit de saisir qui de droit.,Refus de prise en charge,Haute
+RT0247,2025-10-05,CAR,"Madame, Monsieur, Le montant de ma pension ne correspond pas à mes 34 années de cotisation. J'attends une réponse rapide.",Montant de pension contesté,Normale
+RT0248,2025-11-24,M02,"Madame, Monsieur, Personne n'a su m'expliquer quelles pièces fournir. On m'a fait revenir 4 fois.",Défaut d'information,Normale
+RT0249,2026-02-20,CAR,Bonjour. La pension qu'on me verse est inferieure a l'estimation que la caisse m'avait remise. Je suis sans ressources. Je vous prie d'intervenir.,Montant de pension contesté,Haute
+RT0250,2026-09-24,CAR,Le montant de ma pension ne correspond pas à mes 30 années de cotisation. Je me réserve le droit de saisir qui de droit.,Montant de pension contesté,Normale
+RT0251,2026-05-26,CAR,Je suis à la retraite depuis juin et je n'ai encore touché aucune pension. Mon dossier n°54775 est complet. Merci de faire le nécessaire.,Retard de liquidation de pension,Normale
+RT0252,2026-04-09,CAR,URGENT. Ma demande de pension de réversion après le décès de mon époux est en instance depuis 8 mois. J'attends une réponse rapide.,Retard de liquidation de pension,Haute
+RT0253,2026-07-22,M03,la mutuelle refuse de prendre en charge mon radiologie alors que j'ai fourni toutes les pièces. je me réserve le droit de saisir qui de droit.,Refus de prise en charge,Normale
+RT0254,2026-05-27,M09,impossible de joindre qui que ce soit au telephone pour connaître l'etat de mon dossier. merci.,Défaut d'information,Normale
+RT0255,2026-05-17,CAR,Bonjour. Le montant de ma pension ne correspond pas à mes 32 années de cotisation. Je vous prie d'intervenir.,Montant de pension contesté,Normale
+RT0256,2026-02-26,M09,"bonjour, je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle. je suis sans ressources. merci.",Défaut d'information,Haute
+RT0257,2026-09-19,M01,Bonjour. Aucune réponse à mes 4 courriers. Je demande simplement un relevé de mes droits. J'attends une réponse rapide.,Défaut d'information,Normale
+RT0258,2026-06-17,M02,"Bonjour. Dossier de hospitalisation déposé le mois de juin, toujours pas de virement. Combien de temps faut-il encore attendre ?",Délai de remboursement,Haute
+RT0259,2025-10-04,CAR,Le paiement de ma pension est suspendu depuis 14 mois alors que j'ai envoyé mon certificat de vie. Je vous prie d'intervenir.,Pension suspendue,Haute
+RT0260,2026-01-06,CAR,"URGENT. Ma pension n'a pas ete versee ce mois-ci, sans aucun preavis. Je me reserve le droit de saisir qui de droit.",Pension suspendue,Normale
+RT0261,2026-05-17,M01,"Bonjour. Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Par ailleurs, on m'a notifié un rejet de mon dossier de chirurgie sans aucune explication valable. Je suis sans ressources.",Défaut d'information,Haute
+RT0262,2025-12-31,M04,"A qui de droit, Dossier de pharmacie déposé le mois de septembre, toujours pas de virement. Combien de temps faut-il encore attendre ?",Délai de remboursement,Normale
+RT0263,2025-12-01,CAR,Des périodes de travail n'ont pas été prises en compte dans ma pension : il manque plusieurs années validées.,Montant de pension contesté,Normale
+RT0264,2026-06-21,M01,"Madame, Monsieur, La mutuelle refuse de prendre en charge mon consultation alors que j'ai fourni toutes les pièces. Merci de faire le nécessaire.",Refus de prise en charge,Normale
+RT0265,2026-06-16,M06,"Madame, Monsieur, Aucune nouvelle de mon dossier maladie depuis 10 mois, malgré 2 relances au guichet. Merci de faire le nécessaire.",Délai de remboursement,Haute
+RT0266,2025-10-29,M10,Je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle. Cordialement.,Défaut d'information,Normale
+RT0267,2026-05-12,M03,Bonjour. Cela fait 5 semaines que j'attends le remboursement de mes frais de chirurgie. Personne ne me repond. Je vous prie d'intervenir.,Délai de remboursement,Normale
+RT0268,2025-11-26,M04,Refus d'accord préalable pour pharmacie : je ne comprends pas cette décision. Je vous prie d'intervenir.,Refus de prise en charge,Normale
+RT0269,2025-10-07,M02,"A qui de droit, Remboursement de 2700 DH seulement sur une facture de 6000 DH : je demande le detail du calcul. Par ailleurs, refus d'accord prealable pour soins dentaires : je ne comprends pas cette decision. Cordialement.",Montant remboursé contesté,Normale
+RT0270,2025-10-18,M02,"Aucune nouvelle de mon dossier maladie depuis 5 mois, malgre 4 relances au guichet. J'attends une reponse rapide.",Délai de remboursement,Normale
+RT0271,2026-08-29,CAR,URGENT. Je conteste le salaire de référence retenu pour le calcul de ma pension de retraite. J'attends une réponse rapide.,Montant de pension contesté,Normale
+RT0272,2025-11-09,M10,urgent. aucune réponse à mes 4 courriers. je demande simplement un relevé de mes droits. merci de faire le nécessaire.,Défaut d'information,Normale
+RT0273,2025-10-20,M10,"A qui de droit, Impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier !! Je suis sans ressources !!",Défaut d'information,Haute
+RT0274,2026-06-22,M03,"A qui de droit, Remboursement de 1800 DH seulement sur une facture de 6000 DH : je demande le detail du calcul. Merci.",Montant remboursé contesté,Normale
+RT0275,2025-12-24,M02,remboursement de 160 dh seulement sur une facture de 800 dh : je demande le detail du calcul. je me reserve le droit de saisir qui de droit.,Montant remboursé contesté,Normale
+RT0276,2026-01-10,CAR,urgent. ma pension a été calculée sur 30 années alors que j'ai cotisé plus longtemps. je demande un recalcul. merci de faire le nécessaire.,Montant de pension contesté,Normale
+RT0277,2025-12-12,M05,Bonjour. Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. J'attends une réponse rapide.,Défaut d'information,Normale
+RT0278,2026-08-15,M01,remboursement de 1200 dh seulement sur une facture de 6000 dh : je demande le détail du calcul. je vous prie d'intervenir.,Montant remboursé contesté,Normale
+RT0279,2026-09-12,CAR,"Bonjour, Ma pension n'a pas ete versee ce mois-ci, sans aucun preavis. Je me reserve le droit de saisir qui de droit.",Pension suspendue,Haute
+RT0280,2026-03-23,M02,"Aucune réponse à mes 4 courriers. Je demande simplement un relevé de mes droits. Par ailleurs, ma demande de prise en charge pour une analyses de laboratoire a été refusée au motif que l'acte ne serait pas couvert. je conteste. J'attends une réponse rapide.",Défaut d'information,Normale
+RT0281,2025-10-19,M06,"Bonjour, Aucune nouvelle de mon dossier maladie depuis 6 mois, malgré 2 relances au guichet. Par ailleurs, aucune réponse à mes 2 courriers. je demande simplement un relevé de mes droits. Je me réserve le droit de saisir qui de droit.",Délai de remboursement,Normale
+RT0282,2026-03-23,CAR,Bonjour. Ma demande de pension de réversion après le décès de mon époux est en instance depuis 3 mois. Je me réserve le droit de saisir qui de droit.,Retard de liquidation de pension,Normale
+RT0283,2025-12-12,M02,"Bonjour, Aucune nouvelle de mon dossier maladie depuis 3 mois, malgré 5 relances au guichet. Merci de faire le nécessaire.",Délai de remboursement,Normale
+RT0284,2026-06-10,M09,"Bonjour, Remboursement de 1125 DH seulement sur une facture de 2500 DH : je demande le détail du calcul. Je me réserve le droit de saisir qui de droit.",Montant remboursé contesté,Normale
+RT0285,2026-01-02,CAR,ma demande de pension de réversion après le décès de mon époux est en instance depuis 8 mois. j'attends une réponse rapide.,Retard de liquidation de pension,Haute
+RT0286,2026-08-03,M07,"A qui de droit, Remboursement de 4500 DH seulement sur une facture de 15000 DH : je demande le détail du calcul. Je me réserve le droit de saisir qui de droit.",Montant remboursé contesté,Normale
+RT0287,2026-01-05,M02,"Bonjour, Aucune reponse a mes 4 courriers. Je demande simplement un releve de mes droits. J'attends une reponse rapide.",Défaut d'information,Normale
+RT0288,2026-01-20,M08,dossier rejete pour piece manquante alors que l'ordonnance etait jointe. je demande le reexamen de ma demande. j'attends une reponse rapide.,Refus de prise en charge,Normale
+RT0289,2026-06-17,CAR,"A qui de droit, Ma pension n'a pas été versée ce mois-ci, sans aucun préavis !! Par ailleurs, dossier de retraite déposé depuis 10 semaines, on me dit toujours qu'il est en cours de traitement !! Je suis une personne âgée et malade !! Merci de faire le nécessaire !!",Pension suspendue,Haute
+RT0290,2025-11-22,CAR,"bonjour. dossier de retraite déposé depuis 14 mois, on me dit toujours qu'il est en cours de traitement. cordialement.",Retard de liquidation de pension,Haute
+RT0291,2026-05-27,M05,"Bonjour, Dossier de optique déposé le mois de janvier, toujours pas de virement. Combien de temps faut-il encore attendre ?",Délai de remboursement,Haute
+RT0292,2025-11-20,M06,"bonjour, aucune reponse a mes 2 courriers. je demande simplement un releve de mes droits. je vous prie d'intervenir.",Défaut d'information,Normale
+RT0293,2026-05-09,M01,bonjour !! mon remboursement traîne depuis 10 semaines !! j'ai avance les frais de hospitalisation et j'en ai besoin !! cordialement !!,Délai de remboursement,Normale
+RT0294,2026-01-14,CAR,"A qui de droit, Ma demande de pension de réversion après le décès de mon époux est en instance depuis 6 mois. Je vous prie d'intervenir.",Retard de liquidation de pension,Normale
+RT0295,2025-10-26,M03,URGENT. Aucune réponse à mes 5 courriers. Je demande simplement un relevé de mes droits.,Défaut d'information,Normale
+RT0296,2025-11-12,M09,"J'ai déposé mon dossier de soins dentaires il y a 5 mois et je n'ai toujours rien reçu. Par ailleurs, erreur sur le montant versé : il manque une partie du remboursement de ma facture de soins dentaires. J'attends une réponse rapide.",Délai de remboursement,Normale
+RT0297,2026-01-07,M05,Ma demande de prise en charge pour une optique a été refusée au motif que l'acte ne serait pas couvert. Je conteste. Je me réserve le droit de saisir qui de droit.,Refus de prise en charge,Normale
+RT0298,2026-06-12,CAR,URGENT. Personne n'a su m'expliquer quelles pièces fournir. On m'a fait revenir 3 fois. Merci.,Défaut d'information,Normale
+RT0299,2026-08-24,M02,"madame, monsieur, mon remboursement traîne depuis 6 mois !! j'ai avancé les frais de pharmacie et j'en ai besoin !!",Délai de remboursement,Normale
+RT0300,2026-06-22,M04,Erreur sur le montant versé : il manque une partie du remboursement de ma facture de analyses de laboratoire. Je vous prie d'intervenir.,Montant remboursé contesté,Normale
+RT0301,2026-03-07,M02,"Madame, Monsieur, On m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour consultation. Je suis une personne âgée et malade. Je vous prie d'intervenir.",Montant remboursé contesté,Haute
+RT0302,2026-07-29,M10,"Dossier de consultation déposé le mois de janvier, toujours pas de virement. Combien de temps faut-il encore attendre ? Par ailleurs, remboursement de 6750 dh seulement sur une facture de 15000 dh : je demande le détail du calcul.",Délai de remboursement,Normale
+RT0303,2026-09-20,CAR,"Madame, Monsieur, Le montant de ma pension ne correspond pas a mes 29 annees de cotisation. Je suis une personne âgee et malade. Je vous prie d'intervenir.",Montant de pension contesté,Haute
+RT0304,2026-04-12,M06,"Madame, Monsieur, On m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour pharmacie. Merci de faire le nécessaire.",Montant remboursé contesté,Normale
+RT0305,2025-12-10,CAR,bonjour. le montant de ma pension ne correspond pas à mes 32 années de cotisation. je me réserve le droit de saisir qui de droit.,Montant de pension contesté,Normale
+RT0306,2026-02-10,M08,Dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. Je demande le réexamen de ma demande. Merci.,Refus de prise en charge,Normale
+RT0307,2026-05-07,CAR,"Madame, Monsieur, Ma demande de pension de réversion après le décès de mon époux est en instance depuis 10 semaines. Par ailleurs, des périodes de travail n'ont pas été prises en compte dans ma pension : il manque plusieurs années validées. Cordialement.",Retard de liquidation de pension,Normale
+RT0308,2026-07-14,M05,Aucune réponse à mes 4 courriers. Je demande simplement un relevé de mes droits.,Défaut d'information,Normale
+RT0309,2026-07-14,M03,bonjour. on m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour hospitalisation.,Montant remboursé contesté,Normale
+RT0310,2026-08-14,CAR,Bonjour. Je conteste le salaire de référence retenu pour le calcul de ma pension de retraite. Je vous prie d'intervenir.,Montant de pension contesté,Normale
+RT0311,2025-10-09,M10,"URGENT. On m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour pharmacie. Par ailleurs, mon remboursement traîne depuis 6 semaines. j'ai avancé les frais de pharmacie et j'en ai besoin.",Montant remboursé contesté,Normale
+RT0312,2026-03-29,M03,cela fait 3 mois que j'attends le remboursement de mes frais de radiologie. personne ne me répond. merci.,Délai de remboursement,Normale
+RT0313,2026-02-04,M01,personne n'a su m'expliquer quelles pièces fournir. on m'a fait revenir 5 fois. je vous prie d'intervenir.,Défaut d'information,Normale
+RT0314,2026-08-18,CAR,Bonjour. La pension qu'on me verse est inferieure a l'estimation que la caisse m'avait remise. Je me reserve le droit de saisir qui de droit.,Montant de pension contesté,Normale
+RT0315,2026-05-15,M02,"A qui de droit, Ma demande de prise en charge pour une chirurgie a ete refusee au motif que l'acte ne serait pas couvert. Je conteste. Cordialement.",Refus de prise en charge,Normale
+RT0316,2026-03-29,M10,Bonjour. Personne n'a su m'expliquer quelles pieces fournir. On m'a fait revenir 2 fois. Merci.,Défaut d'information,Normale
+RT0317,2026-07-21,M10,"A qui de droit, Refus d'accord préalable pour chirurgie : je ne comprends pas cette décision. J'ai dû emprunter pour payer.",Refus de prise en charge,Haute
+RT0318,2025-10-19,M08,Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Je suis sans ressources. J'attends une réponse rapide.,Défaut d'information,Haute
+RT0319,2026-04-03,M09,le montant remboursé pour ma chirurgie est très inférieur à ce que prévoit le barème.,Montant remboursé contesté,Normale
+RT0320,2026-08-12,M02,Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Je me réserve le droit de saisir qui de droit.,Défaut d'information,Normale
+RT0321,2026-01-29,M01,"Madame, Monsieur, Mon remboursement traîne depuis 5 semaines !! J'ai avancé les frais de optique et j'en ai besoin !! Par ailleurs, le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations !! Cordialement !!",Délai de remboursement,Normale
+RT0322,2026-04-04,M07,on m'a notifié un rejet de mon dossier de analyses de laboratoire sans aucune explication valable. merci.,Refus de prise en charge,Normale
+RT0323,2026-03-16,M06,Le montant remboursé pour ma consultation est très inférieur à ce que prévoit le barème. Je suis sans ressources. Merci de faire le nécessaire.,Montant remboursé contesté,Haute
+RT0324,2026-05-21,M06,bonjour !! mon remboursement traîne depuis 4 mois !! j'ai avance les frais de hospitalisation et j'en ai besoin !! je me reserve le droit de saisir qui de droit !!,Délai de remboursement,Normale
+RT0325,2026-06-12,M09,Ma demande de prise en charge pour une analyses de laboratoire a été refusée au motif que l'acte ne serait pas couvert. Je conteste. Merci de faire le nécessaire.,Refus de prise en charge,Normale
+RT0326,2026-05-03,CAR,"Madame, Monsieur, Toujours sans pension 5 semaines apres mon depart a la retraite. Je n'ai plus de revenu.",Retard de liquidation de pension,Normale
+RT0327,2026-05-08,M08,"Bonjour, Aucune réponse à mes 2 courriers. Je demande simplement un relevé de mes droits. Merci.",Défaut d'information,Normale
+RT0328,2025-12-29,CAR,Ma demande de pension de réversion après le décès de mon époux est en instance depuis 6 mois. Merci.,Retard de liquidation de pension,Normale
+RT0329,2026-06-30,M05,"Bonjour. Dossier de analyses de laboratoire déposé le mois de juin, toujours pas de virement. Combien de temps faut-il encore attendre ? Je me réserve le droit de saisir qui de droit.",Délai de remboursement,Normale
+RT0330,2026-04-27,CAR,"Bonjour. Ma pension n'a pas ete versee ce mois-ci, sans aucun preavis. Par ailleurs, des periodes de travail n'ont pas ete prises en compte dans ma pension : il manque plusieurs annees validees. Je me reserve le droit de saisir qui de droit.",Pension suspendue,Haute
+RT0331,2026-01-14,M02,"Bonjour, Refus d'accord préalable pour pharmacie : je ne comprends pas cette décision !! Je me réserve le droit de saisir qui de droit !!",Refus de prise en charge,Normale
+RT0332,2026-03-31,M10,URGENT. Personne n'a su m'expliquer quelles pièces fournir. On m'a fait revenir 3 fois.,Défaut d'information,Normale
+RT0333,2026-05-01,M10,urgent. personne n'a su m'expliquer quelles pièces fournir. on m'a fait revenir 2 fois. je vous prie d'intervenir.,Défaut d'information,Normale
+RT0334,2025-10-19,M06,remboursement de 90 dh seulement sur une facture de 450 dh : je demande le détail du calcul. j'ai dû emprunter pour payer. je me réserve le droit de saisir qui de droit.,Montant remboursé contesté,Haute
+RT0335,2025-12-25,M06,"a qui de droit, personne n'a su m'expliquer quelles pieces fournir. on m'a fait revenir 3 fois. cordialement.",Défaut d'information,Normale
+RT0336,2026-07-09,CAR,"Madame, Monsieur, Pension bloquée depuis septembre : la banque dit n'avoir rien reçu de la caisse. Par ailleurs, la pension qu'on me verse est inférieure à l'estimation que la caisse m'avait remise. Je suis hospitalisé et je ne peux plus payer mes soins.",Pension suspendue,Haute
+RT0337,2026-08-14,M02,urgent. impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier. je me réserve le droit de saisir qui de droit.,Défaut d'information,Normale
+RT0338,2026-06-20,CAR,"A qui de droit, Toujours sans pension 6 mois après mon départ à la retraite. Je n'ai plus de revenu.",Retard de liquidation de pension,Normale
+RT0339,2026-08-25,CAR,URGENT. Je suis a la retraite depuis novembre et je n'ai encore touche aucune pension. Mon dossier est complet. Cordialement.,Retard de liquidation de pension,Normale
+RT0340,2026-09-21,M05,On m'a appliqué un taux de rembst plus bas que celui de mon contrat pour optique. Je suis une personne âgée et malade. Cordialement.,Montant remboursé contesté,Haute
+RT0341,2026-01-30,CAR,"Bonjour. Je suis à la retraite depuis septembre et je n'ai encore touché aucune pension. Mon dossier est complet. Par ailleurs, ma mère, âgée, ne reçoit plus sa pension depuis 6 mois. elle ne peut pas se déplacer pour le contrôle de vie. Je vous prie d'intervenir.",Retard de liquidation de pension,Normale
+RT0342,2026-04-03,M10,"Bonjour, J'ai depose mon dossier n°74672 de chirurgie il y a 4 mois et je n'ai toujours rien recu.",Délai de remboursement,Normale
+RT0343,2026-05-15,CAR,"Madame, Monsieur, Je conteste le salaire de référence retenu pour le calcul de ma pension de retraite.",Montant de pension contesté,Normale
+RT0344,2025-12-18,M01,"Dossier de hospitalisation déposé le mois de janvier, toujours pas de virement. Combien de temps faut-il encore attendre ? Par ailleurs, la mutuelle refuse de prendre en charge mon hospitalisation alors que j'ai fourni toutes les pièces. Je me réserve le droit de saisir qui de droit.",Délai de remboursement,Normale
+RT0345,2025-12-01,CAR,Bonjour. Toujours sans pension 6 mois après mon départ à la retraite. Je n'ai plus de revenu. Je vous prie d'intervenir.,Retard de liquidation de pension,Normale
+RT0346,2026-07-12,M09,Bonjour. Erreur sur le montant versé : il manque une partie du remboursement de ma facture de radiologie. Merci de faire le nécessaire.,Montant remboursé contesté,Normale
+RT0347,2026-01-23,M01,"Bonjour, Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Par ailleurs, la mutuelle refuse de prendre en charge mon hospitalisation alors que j'ai fourni toutes les pièces. Merci.",Défaut d'information,Normale
+RT0348,2026-05-22,M07,bonjour. dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. je demande le réexamen de ma demande. cordialement.,Refus de prise en charge,Normale
+RT0349,2026-05-13,M02,"Bonjour, Dossier de analyses de laboratoire depose le mois de septembre, toujours pas de virement. Combien de temps faut-il encore attendre ?",Délai de remboursement,Haute
+RT0350,2026-04-18,M07,urgent. j'ai payé 450 dh pour optique et on ne m'a remboursé que 90 dh. le taux appliqué n'est pas le bon.,Montant remboursé contesté,Normale
+RT0351,2025-12-12,M10,"madame, monsieur, on m'a appliqué un taux de rembst plus bas que celui de mon contrat pour chirurgie. merci de faire le nécessaire.",Montant remboursé contesté,Normale
+RT0352,2025-11-12,CAR,"URGENT. Dossier de retraite déposé depuis 14 mois, on me dit toujours qu'il est en cours de traitement. Par ailleurs, on a arrêté de me verser ma retraite. on me réclame un certificat de vie que j'ai déjà déposé. Je vous prie d'intervenir.",Retard de liquidation de pension,Haute
+RT0353,2025-12-13,M10,Cela fait 5 semaines que j'attends le remboursement de mes frais de soins dentaires. Personne ne me répond. Cordialement.,Délai de remboursement,Normale
+RT0354,2026-03-31,M05,"A qui de droit, J'ai déposé mon dossier n°89268 de analyses de laboratoire il y a 10 mois et je n'ai toujours rien reçu. Par ailleurs, erreur sur le montant versé : il manque une partie du rembst de ma facture de analyses de laboratoire.",Délai de remboursement,Haute
+RT0355,2026-09-12,M08,On m'a appliqué un taux de rembst plus bas que celui de mon contrat pour analyses de laboratoire. Merci de faire le nécessaire.,Montant remboursé contesté,Normale
+RT0356,2025-11-26,M08,"madame, monsieur, personne n'a su m'expliquer quelles pièces fournir !! on m'a fait revenir 5 fois !! merci !!",Défaut d'information,Normale
+RT0357,2026-02-24,M02,"Bonjour, Impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier. Cordialement.",Défaut d'information,Normale
+RT0358,2025-10-05,CAR,URGENT. Ma demande de pension de réversion après le décès de mon époux est en instance depuis 4 mois. Je me réserve le droit de saisir qui de droit.,Retard de liquidation de pension,Normale
+RT0359,2026-06-29,M01,"A qui de droit, Remboursement de 500 DH seulement sur une facture de 2500 DH : je demande le détail du calcul.",Montant remboursé contesté,Normale
+RT0360,2026-07-07,M08,"Bonjour, Mon remboursement traîne depuis 4 semaines !! J'ai avancé les frais de chirurgie et j'en ai besoin !! J'ai dû emprunter pour payer !! Je vous prie d'intervenir !!",Délai de remboursement,Haute
+RT0361,2026-05-31,M05,"A qui de droit, J'ai déposé mon dossier de analyses de laboratoire il y a 10 mois et je n'ai toujours rien reçu.",Délai de remboursement,Haute
+RT0362,2026-08-09,M02,"Bonjour, Erreur sur le montant verse : il manque une partie du remboursement de ma facture de chirurgie.",Montant remboursé contesté,Normale
+RT0363,2026-07-20,M09,"bonjour, la mutuelle refuse de prendre en charge mon soins dentaires alors que j'ai fourni toutes les pièces.",Refus de prise en charge,Normale
+RT0364,2026-04-04,CAR,"a qui de droit, j'ai déposé ma demande de pension de retraite il y a 3 mois et elle n'est toujours pas liquidée. par ailleurs, le montant de ma pension ne correspond pas à mes 23 années de cotisation. merci de faire le nécessaire.",Retard de liquidation de pension,Normale
+RT0365,2026-07-01,M09,Le montant remboursé pour ma hospitalisation est très inférieur à ce que prévoit le barème. Merci.,Montant remboursé contesté,Normale
+RT0366,2026-03-25,CAR,"Bonjour. Dossier de retraite depose depuis 10 mois, on me dit toujours qu'il est en cours de traitement. Je suis sans ressources.",Retard de liquidation de pension,Haute
+RT0367,2025-11-02,CAR,"Madame, Monsieur, Le montant de ma pension ne correspond pas a mes 33 annees de cotisation !! Par ailleurs, le paiement de ma pension est suspendu depuis 14 semaines alors que j'ai envoye mon certificat de vie !! Cordialement !!",Montant de pension contesté,Normale
+RT0368,2026-05-04,CAR,Ma pension a été calculée sur 21 années alors que j'ai cotisé plus longtemps. Je demande un recalcul. Je me réserve le droit de saisir qui de droit.,Montant de pension contesté,Normale
+RT0369,2026-03-07,M01,Le montant remboursé pour ma pharmacie est très inférieur à ce que prévoit le barème. J'ai dû emprunter pour payer.,Montant remboursé contesté,Haute
+RT0370,2026-01-21,M01,"Madame, Monsieur, Personne n'a su m'expliquer quelles pièces fournir. On m'a fait revenir 2 fois. Par ailleurs, cela fait 4 mois que j'attends le remboursement de mes frais de pharmacie. personne ne me répond. Je suis une personne âgée et malade. Je me réserve le droit de saisir qui de droit.",Défaut d'information,Haute
+RT0371,2026-03-28,M10,"a qui de droit, dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. je demande le réexamen de ma demande.",Refus de prise en charge,Normale
+RT0372,2026-09-04,M03,URGENT. J'ai déposé mon dossier de analyses de laboratoire il y a 4 semaines et je n'ai toujours rien reçu. Merci.,Délai de remboursement,Normale
+RT0373,2025-10-04,M05,Bonjour. Je n'ai jamais recu ma carte d'adherent ni le reglement de la mutuelle. Je vous prie d'intervenir.,Défaut d'information,Normale
+RT0374,2026-02-11,M10,Bonjour !! Ma demande de prise en charge pour une consultation a été refusée au motif que l'acte ne serait pas couvert !! Je conteste !! Cordialement !!,Refus de prise en charge,Normale
+RT0375,2025-11-26,CAR,Ma pension a ete calculee sur 35 annees alors que j'ai cotise plus longtemps. Je demande un recalcul.,Montant de pension contesté,Normale
+RT0376,2026-01-01,M04,"J'ai déposé mon dossier de radiologie il y a 5 mois et je n'ai toujours rien reçu. Par ailleurs, on m'a notifié un rejet de mon dossier de radiologie sans aucune explication valable.",Délai de remboursement,Normale
+RT0377,2026-08-19,M02,On m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour pharmacie. Je suis sans ressources. Merci.,Montant remboursé contesté,Haute
+RT0378,2026-02-07,M03,"J'ai payé 800 DH pour pharmacie et on ne m'a remboursé que 360 DH. Le taux appliqué n'est pas le bon. Par ailleurs, aucune réponse à mes 3 courriers. je demande simplement un relevé de mes droits. Merci de faire le nécessaire.",Montant remboursé contesté,Normale
+RT0379,2026-01-21,M06,"personne n'a su m'expliquer quelles pièces fournir. on m'a fait revenir 2 fois. par ailleurs, j'ai déposé mon dossier de consultation il y a 6 mois et je n'ai toujours rien reçu.",Défaut d'information,Normale
+RT0380,2025-10-14,M06,Bonjour. Mon remboursement traîne depuis 5 semaines. J'ai avance les frais de hospitalisation et j'en ai besoin. Cordialement.,Délai de remboursement,Normale
+RT0381,2026-06-13,M09,Je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle. Cordialement.,Défaut d'information,Normale
+RT0382,2025-12-06,M05,Bonjour. Le montant remboursé pour ma hospitalisation est très inférieur à ce que prévoit le barème. Je me réserve le droit de saisir qui de droit.,Montant remboursé contesté,Normale
+RT0383,2025-12-05,CAR,"A qui de droit, Toujours sans pension 3 mois après mon départ à la retraite. Je n'ai plus de revenu. J'attends une réponse rapide.",Retard de liquidation de pension,Normale
+RT0384,2026-04-21,M07,"Bonjour. Dossier de soins dentaires déposé le mois de mai, toujours pas de virement. Combien de temps faut-il encore attendre ? Je me réserve le droit de saisir qui de droit.",Délai de remboursement,Normale
+RT0385,2026-08-17,CAR,"Des périodes de travail n'ont pas été prises en compte dans ma pension : il manque plusieurs années validées. Par ailleurs, ma pension n'a pas été versée ce mois-ci, sans aucun préavis.",Montant de pension contesté,Normale
+RT0386,2026-06-19,M05,"madame, monsieur, je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle.",Défaut d'information,Normale
+RT0387,2026-07-16,CAR,"Bonjour, Le paiement de ma pension est suspendu depuis 10 mois alors que j'ai envoyé mon certificat de vie. Merci de faire le nécessaire.",Pension suspendue,Haute
+RT0388,2026-01-07,M07,"madame, monsieur, je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle. je suis sans ressources. je me réserve le droit de saisir qui de droit.",Défaut d'information,Haute
+RT0389,2026-09-16,M09,mon remboursement traîne depuis 3 mois. j'ai avancé les frais de soins dentaires et j'en ai besoin. merci.,Délai de remboursement,Normale
+RT0390,2026-01-30,CAR,j'ai déposé ma demande de pension de retraite il y a 14 semaines et elle n'est toujours pas liquidée. je suis une personne âgée et malade.,Retard de liquidation de pension,Haute
+RT0391,2025-11-15,CAR,"Madame, Monsieur, On a arrêté de me verser ma retraite. On me réclame un certificat de vie que j'ai déjà déposé. Je vous prie d'intervenir.",Pension suspendue,Haute
+RT0392,2026-03-09,M01,"Bonjour, J'ai déposé mon dossier de optique il y a 6 mois et je n'ai toujours rien reçu.",Délai de remboursement,Normale
+RT0393,2026-04-07,M08,"A qui de droit, Cela fait 10 mois que j'attends le remboursement de mes frais de chirurgie. Personne ne me repond. Cordialement.",Délai de remboursement,Haute
+RT0394,2026-08-04,CAR,"Bonjour, On a arrêté de me verser ma retraite. On me réclame un certificat de vie que j'ai déjà déposé. Je me réserve le droit de saisir qui de droit.",Pension suspendue,Haute
+RT0395,2026-06-10,M07,"Bonjour, Dossier de consultation déposé le mois de novembre, toujours pas de virement. Combien de temps faut-il encore attendre ? Je suis hospitalisé et je ne peux plus payer mes soins. J'attends une réponse rapide.",Délai de remboursement,Haute
+RT0396,2026-01-16,CAR,"bonjour, dossier de retraite déposé depuis 3 mois, on me dit toujours qu'il est en cours de traitement. je me réserve le droit de saisir qui de droit.",Retard de liquidation de pension,Normale
+RT0397,2026-03-11,M10,On m'a notifié un rejet de mon dossier de analyses de laboratoire sans aucune explication valable.,Refus de prise en charge,Normale
+RT0398,2025-12-18,M04,"Madame, Monsieur, Cela fait 10 mois que j'attends le remboursement de mes frais de soins dentaires. Personne ne me répond. Je vous prie d'intervenir.",Délai de remboursement,Haute
+RT0399,2026-06-23,M04,"madame, monsieur, j'ai payé 1200 dh pour chirurgie et on ne m'a remboursé que 240 dh. le taux appliqué n'est pas le bon. je me réserve le droit de saisir qui de droit.",Montant remboursé contesté,Normale
+RT0400,2025-10-15,M04,"Bonjour. Dossier de pharmacie déposé le mois de novembre, toujours pas de virement. Combien de temps faut-il encore attendre ? Je suis sans ressources. Cordialement.",Délai de remboursement,Haute
+RT0401,2025-10-15,CAR,"bonjour, la pension qu'on me verse est inférieure à l'estimation que la caisse m'avait remise. merci.",Montant de pension contesté,Normale
+RT0402,2025-12-16,CAR,Bonjour. Je conteste le salaire de référence retenu pour le calcul de ma pension de retraite.,Montant de pension contesté,Normale
+RT0403,2025-10-12,M03,Bonjour !! Cela fait 14 semaines que j'attends le rembst de mes frais de optique !! Personne ne me repond !! J'attends une reponse rapide !!,Délai de remboursement,Normale
+RT0404,2026-02-04,M07,aucune réponse à mes 3 courriers. je demande simplement un relevé de mes droits. cordialement.,Défaut d'information,Normale
+RT0405,2026-06-17,CAR,"Bonjour, Aucune réponse à mes 3 courriers. Je demande simplement un relevé de mes droits. Merci de faire le nécessaire.",Défaut d'information,Normale
+RT0406,2026-03-25,M07,"Bonjour. Aucune nouvelle de mon dossier maladie depuis 5 mois, malgre 3 relances au guichet. Je vous prie d'intervenir.",Délai de remboursement,Normale
+RT0407,2026-07-19,M08,"Bonjour. Dossier de chirurgie déposé le mois de novembre, toujours pas de virement. Combien de temps faut-il encore attendre ? Je suis sans ressources. Je me réserve le droit de saisir qui de droit.",Délai de remboursement,Haute
+RT0408,2026-02-25,M09,"madame, monsieur, dossier de hospitalisation déposé le mois de janvier, toujours pas de virement. combien de temps faut-il encore attendre ? je suis sans ressources.",Délai de remboursement,Haute
+RT0409,2026-02-26,M09,Refus d'accord préalable pour soins dentaires : je ne comprends pas cette décision. J'attends une réponse rapide.,Refus de prise en charge,Normale
+RT0410,2026-01-19,M01,"Dossier de analyses de laboratoire depose le mois de mai, toujours pas de virement !! Combien de temps faut-il encore attendre ? Je me reserve le droit de saisir qui de droit !!",Délai de remboursement,Normale
+RT0411,2026-01-19,CAR,Le paiement de ma pension est suspendu depuis 8 semaines alors que j'ai envoyé mon certificat de vie. Je suis hospitalisé et je ne peux plus payer mes soins. Cordialement.,Pension suspendue,Haute
+RT0412,2025-10-18,CAR,urgent. toujours sans pension 10 mois après mon départ à la retraite. je n'ai plus de revenu.,Retard de liquidation de pension,Haute
+RT0413,2026-03-30,M01,"Bonjour, Le montant remboursé pour ma consultation est très inférieur à ce que prévoit le barème. Je suis sans ressources. Merci de faire le nécessaire.",Montant remboursé contesté,Haute
+RT0414,2026-06-05,CAR,Ma demande de pension de réversion après le décès de mon époux est en instance depuis 3 mois. Je me réserve le droit de saisir qui de droit.,Retard de liquidation de pension,Normale
+RT0415,2025-10-18,M09,Refus d'accord prealable pour analyses de laboratoire : je ne comprends pas cette decision. Je me reserve le droit de saisir qui de droit.,Refus de prise en charge,Normale
+RT0416,2026-03-13,M05,"a qui de droit, rembst de 135 dh seulement sur une facture de 450 dh : je demande le détail du calcul. cordialement.",Montant remboursé contesté,Normale
+RT0417,2026-07-06,M04,Bonjour. Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Je suis sans ressources. Je vous prie d'intervenir.,Défaut d'information,Haute
+RT0418,2026-06-05,M03,"Dossier de chirurgie déposé le mois de juin, toujours pas de virement !! Combien de temps faut-il encore attendre ? Je vous prie d'intervenir !!",Délai de remboursement,Normale
+RT0419,2026-01-19,M09,Erreur sur le montant verse : il manque une partie du remboursement de ma facture de consultation. Je suis une personne âgee et malade. Je me reserve le droit de saisir qui de droit.,Montant remboursé contesté,Haute
+RT0420,2026-02-25,M08,"Aucune nouvelle de mon dossier maladie depuis 4 mois, malgré 4 relances au guichet. Je vous prie d'intervenir.",Délai de remboursement,Normale
+RT0421,2026-07-17,CAR,"Bonjour. J'ai déposé ma demande de pension de retraite il y a 4 mois et elle n'est toujours pas liquidée. Par ailleurs, le montant de ma pension ne correspond pas à mes 29 années de cotisation. J'ai dû emprunter pour payer. Je me réserve le droit de saisir qui de droit.",Retard de liquidation de pension,Haute
+RT0422,2026-04-02,M07,"Bonjour, On m'a notifié un rejet de mon dossier n°42116 de pharmacie sans aucune explication valable. J'attends une réponse rapide.",Refus de prise en charge,Normale
+RT0423,2026-01-27,M05,"Bonjour, Personne n'a su m'expliquer quelles pièces fournir. On m'a fait revenir 4 fois. Par ailleurs, cela fait 6 semaines que j'attends le remboursement de mes frais de consultation. personne ne me répond.",Défaut d'information,Normale
+RT0424,2025-10-16,M10,"madame, monsieur, le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. j'attends une réponse rapide.",Défaut d'information,Normale
+RT0425,2026-01-03,CAR,Le paiement de ma pension est suspendu depuis 10 mois alors que j'ai envoye mon certificat de vie.,Pension suspendue,Haute
+RT0426,2025-10-17,M04,Bonjour. Mon rembst traîne depuis 14 mois. J'ai avancé les frais de pharmacie et j'en ai besoin. Merci.,Délai de remboursement,Haute
+RT0427,2026-05-01,M10,"A qui de droit, Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Je suis une personne âgée et malade. Merci.",Défaut d'information,Haute
+RT0428,2026-04-22,M09,"A qui de droit, On m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour consultation. Merci.",Montant remboursé contesté,Normale
+RT0429,2026-04-15,M06,"URGENT. Dossier de optique déposé le mois de janvier, toujours pas de virement. Combien de temps faut-il encore attendre ? Je vous prie d'intervenir.",Délai de remboursement,Normale
+RT0430,2026-03-01,CAR,On a arrêté de me verser ma retraite. On me réclame un certificat de vie que j'ai déjà déposé. Je me réserve le droit de saisir qui de droit.,Pension suspendue,Haute
+RT0431,2026-01-30,M01,"Madame, Monsieur, Aucune nouvelle de mon dossier maladie depuis 6 mois, malgré 5 relances au guichet. Par ailleurs, le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Je vous prie d'intervenir.",Délai de remboursement,Normale
+RT0432,2026-09-03,CAR,"Madame, Monsieur, Le paiement de ma pension est suspendu depuis 3 mois alors que j'ai envoye mon certificat de vie. Je vous prie d'intervenir.",Pension suspendue,Normale
+RT0433,2026-06-23,M09,Bonjour. Ma demande de prise en charge pour une chirurgie a ete refusee au motif que l'acte ne serait pas couvert. Je conteste. Je vous prie d'intervenir.,Refus de prise en charge,Normale
+RT0434,2026-09-02,M07,"a qui de droit, rembst de 750 dh seulement sur une facture de 2500 dh : je demande le détail du calcul. merci.",Montant remboursé contesté,Normale
+RT0435,2025-10-19,M03,Bonjour. Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Merci.,Défaut d'information,Normale
+RT0436,2025-12-02,CAR,URGENT. Personne n'a su m'expliquer quelles pièces fournir. On m'a fait revenir 3 fois. J'attends une réponse rapide.,Défaut d'information,Normale
+RT0437,2026-05-06,M03,"a qui de droit, je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle. par ailleurs, on m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour soins dentaires. je suis une personne âgée et malade.",Défaut d'information,Haute
+RT0438,2026-07-03,CAR,La pension qu'on me verse est inférieure à l'estimation que la caisse m'avait remise !! Cordialement !!,Montant de pension contesté,Normale
+RT0439,2026-06-15,M01,"Madame, Monsieur, La mutuelle refuse de prendre en charge mon pharmacie alors que j'ai fourni toutes les pièces. Cordialement.",Refus de prise en charge,Normale
+RT0440,2026-06-10,M03,"Madame, Monsieur, Aucune reponse a mes 3 courriers. Je demande simplement un releve de mes droits. Je vous prie d'intervenir.",Défaut d'information,Normale
+RT0441,2026-06-22,CAR,"ma mere, âgee, ne recoit plus sa pension depuis 10 mois. elle ne peut pas se deplacer pour le contrôle de vie.",Pension suspendue,Haute
+RT0442,2026-04-02,CAR,Bonjour !! Ma pension a été calculée sur 23 années alors que j'ai cotisé plus longtemps !! Je demande un recalcul !! Je me réserve le droit de saisir qui de droit !!,Montant de pension contesté,Normale
+RT0443,2026-03-21,M06,"Aucune nouvelle de mon dossier maladie depuis 5 mois, malgré 2 relances au guichet. Merci.",Délai de remboursement,Normale
+RT0444,2026-08-31,CAR,Bonjour. Je conteste le salaire de reference retenu pour le calcul de ma pension de retraite. Cordialement.,Montant de pension contesté,Normale
+RT0445,2026-03-12,M10,"la mutuelle refuse de prendre en charge mon soins dentaires alors que j'ai fourni toutes les pieces. par ailleurs, dossier de soins dentaires depose le mois de juin, toujours pas de virement. combien de temps faut-il encore attendre ? je me reserve le droit de saisir qui de droit.",Refus de prise en charge,Normale
+RT0446,2026-02-23,CAR,"urgent. ma mère, âgée, ne reçoit plus sa pension depuis 3 mois. elle ne peut pas se déplacer pour le contrôle de vie. merci.",Pension suspendue,Normale
+RT0447,2025-11-09,M05,"A qui de droit, Dossier de radiologie depose le mois de mars, toujours pas de virement. Combien de temps faut-il encore attendre ?",Délai de remboursement,Normale
+RT0448,2025-12-24,CAR,"Madame, Monsieur, Je suis à la retraite depuis mars et je n'ai encore touché aucune pension. Mon dossier est complet. Je me réserve le droit de saisir qui de droit.",Retard de liquidation de pension,Normale
+RT0449,2026-02-08,M07,"Bonjour, Je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle. Par ailleurs, mon remboursement traîne depuis 8 mois. j'ai avancé les frais de optique et j'en ai besoin. Cordialement.",Défaut d'information,Normale
+RT0450,2026-07-01,M05,Bonjour. Mon remboursement traîne depuis 6 mois. J'ai avancé les frais de pharmacie et j'en ai besoin. Merci.,Délai de remboursement,Normale
+RT0451,2026-09-11,M06,"Madame, Monsieur, J'ai payé 2500 DH pour soins dentaires et on ne m'a remboursé que 750 DH. Le taux appliqué n'est pas le bon. Merci de faire le nécessaire.",Montant remboursé contesté,Normale
+RT0452,2026-08-19,M10,Bonjour. La mutuelle refuse de prendre en charge mon pharmacie alors que j'ai fourni toutes les pieces.,Refus de prise en charge,Normale
+RT0453,2026-04-01,M09,"Madame, Monsieur, Aucune nouvelle de mon dossier maladie depuis 5 mois, malgre 5 relances au guichet. Je vous prie d'intervenir.",Délai de remboursement,Normale
+RT0454,2026-08-04,CAR,"On a arrêté de me verser ma retraite !! On me réclame un certificat de vie que j'ai déjà déposé !! Par ailleurs, ma demande de pension de réversion après le décès de mon époux est en instance depuis 8 mois !! Je suis une personne âgée et malade !! Merci !!",Pension suspendue,Haute
+RT0455,2026-04-04,CAR,"URGENT. Le paiement de ma pension est suspendu depuis 14 mois alors que j'ai envoye mon certificat de vie. Par ailleurs, des periodes de travail n'ont pas ete prises en compte dans ma pension : il manque plusieurs annees validees.",Pension suspendue,Haute
+RT0456,2026-07-03,M05,"Bonjour. Dossier de consultation déposé le mois de mars, toujours pas de virement. Combien de temps faut-il encore attendre ? Je me réserve le droit de saisir qui de droit.",Délai de remboursement,Normale
+RT0457,2025-10-27,M02,Bonjour !! On m'a notifié un rejet de mon dossier de optique sans aucune explication valable !! Merci !!,Refus de prise en charge,Normale
+RT0458,2026-08-02,M09,URGENT. Erreur sur le montant versé : il manque une partie du remboursement de ma facture de optique. J'attends une réponse rapide.,Montant remboursé contesté,Normale
+RT0459,2026-02-08,M07,j'ai déposé mon dossier de chirurgie il y a 14 mois et je n'ai toujours rien reçu. j'ai dû emprunter pour payer. merci de faire le nécessaire.,Délai de remboursement,Haute
+RT0460,2026-09-21,M03,"Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Par ailleurs, j'ai paye 1200 dh pour consultation et on ne m'a rembourse que 240 dh. le taux applique n'est pas le bon. Cordialement.",Défaut d'information,Normale
+RT0461,2026-04-16,M08,"Bonjour, J'ai paye 450 DH pour radiologie et on ne m'a rembourse que 202 DH. Le taux applique n'est pas le bon.",Montant remboursé contesté,Normale
+RT0462,2026-01-12,M10,bonjour. on m'a notifié un rejet de mon dossier de optique sans aucune explication valable. merci.,Refus de prise en charge,Normale
+RT0463,2026-03-20,M06,"A qui de droit, On m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour chirurgie.",Montant remboursé contesté,Normale
+RT0464,2026-07-06,CAR,Le montant de ma pension ne correspond pas à mes 34 années de cotisation. Je suis une personne âgée et malade. Je vous prie d'intervenir.,Montant de pension contesté,Haute
+RT0465,2026-02-28,CAR,"Je suis à la retraite depuis mars et je n'ai encore touché aucune pension. Mon dossier est complet. Par ailleurs, on a arrêté de me verser ma retraite. on me réclame un certificat de vie que j'ai déjà déposé. Merci.",Retard de liquidation de pension,Normale
+RT0466,2026-01-18,CAR,"Je conteste le salaire de reference retenu pour le calcul de ma pension de retraite. Par ailleurs, pension bloquee depuis mars : la banque dit n'avoir rien recu de la caisse. Je me reserve le droit de saisir qui de droit.",Montant de pension contesté,Normale
+RT0467,2026-03-25,M09,"madame, monsieur, on m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour pharmacie.",Montant remboursé contesté,Normale
+RT0468,2026-02-10,M10,"cela fait 10 semaines que j'attends le remboursement de mes frais de analyses de laboratoire !! personne ne me répond !! par ailleurs, je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle !!",Délai de remboursement,Normale
+RT0469,2026-08-04,M02,"Bonjour, Le montant rembourse pour ma chirurgie est tres inferieur a ce que prevoit le bareme !! Je me reserve le droit de saisir qui de droit !!",Montant remboursé contesté,Normale
+RT0470,2026-02-10,M07,"Bonjour, Dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. Je demande le réexamen de ma demande. Par ailleurs, mon rembst traîne depuis 14 mois. j'ai avancé les frais de analyses de laboratoire et j'en ai besoin. Merci de faire le nécessaire.",Refus de prise en charge,Normale
+RT0471,2026-07-22,CAR,"Bonjour. Pension bloquée depuis janvier : la banque dit n'avoir rien reçu de la caisse. Par ailleurs, je suis à la retraite depuis janvier et je n'ai encore touché aucune pension. mon dossier n°16166 est complet. Je vous prie d'intervenir.",Pension suspendue,Normale
+RT0472,2026-02-06,CAR,je conteste le salaire de référence retenu pour le calcul de ma pension de retraite. cordialement.,Montant de pension contesté,Normale
+RT0473,2025-10-13,CAR,URGENT. Pension bloquée depuis novembre : la banque dit n'avoir rien reçu de la caisse. J'ai dû emprunter pour payer. Merci de faire le nécessaire.,Pension suspendue,Haute
+RT0474,2025-10-12,M09,urgent. j'ai déposé mon dossier n°40763 de soins dentaires il y a 5 mois et je n'ai toujours rien reçu. j'ai dû emprunter pour payer.,Délai de remboursement,Haute
+RT0475,2026-05-08,CAR,"Dossier de retraite déposé depuis 6 mois, on me dit toujours qu'il est en cours de traitement. J'ai dû emprunter pour payer. Merci.",Retard de liquidation de pension,Haute
+RT0476,2026-05-23,M09,Bonjour !! Le montant remboursé pour ma consultation est très inférieur à ce que prévoit le barème !!,Montant remboursé contesté,Normale
+RT0477,2026-03-22,M09,URGENT !! J'ai déposé mon dossier de radiologie il y a 14 mois et je n'ai toujours rien reçu !! J'ai dû emprunter pour payer !! Merci !!,Délai de remboursement,Haute
+RT0478,2026-07-28,M04,"Madame, Monsieur, Refus d'accord prealable pour soins dentaires : je ne comprends pas cette decision. J'attends une reponse rapide.",Refus de prise en charge,Normale
+RT0479,2026-09-05,M04,"A qui de droit, On m'a notifié un rejet de mon dossier de optique sans aucune explication valable !! Merci de faire le nécessaire !!",Refus de prise en charge,Normale
+RT0480,2026-09-11,M04,URGENT. Erreur sur le montant versé : il manque une partie du remboursement de ma facture de pharmacie.,Montant remboursé contesté,Normale
+RT0481,2025-10-03,M10,URGENT !! Mon remboursement traîne depuis 3 semaines !! J'ai avancé les frais de pharmacie et j'en ai besoin !! Merci de faire le nécessaire !!,Délai de remboursement,Normale
+RT0482,2026-03-13,M04,"Bonjour, Cela fait 14 mois que j'attends le remboursement de mes frais de analyses de laboratoire. Personne ne me repond. Merci.",Délai de remboursement,Haute
+RT0483,2026-05-11,M08,"bonjour, personne n'a su m'expliquer quelles pieces fournir. on m'a fait revenir 4 fois. je suis hospitalise et je ne peux plus payer mes soins. j'attends une reponse rapide.",Défaut d'information,Haute
+RT0484,2026-06-04,M07,"urgent. dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. je demande le réexamen de ma demande. par ailleurs, j'ai déposé mon dossier de consultation il y a 8 mois et je n'ai toujours rien reçu.",Refus de prise en charge,Normale
+RT0485,2026-02-25,M01,"bonjour, remboursement de 500 dh seulement sur une facture de 2500 dh : je demande le détail du calcul. merci de faire le nécessaire.",Montant remboursé contesté,Normale
+RT0486,2026-04-16,CAR,"Bonjour. La pension qu'on me verse est inférieure à l'estimation que la caisse m'avait remise. Par ailleurs, ma demande de pension de réversion après le décès de mon époux est en instance depuis 8 mois. Je vous prie d'intervenir.",Montant de pension contesté,Normale
+RT0487,2025-12-25,M05,"Madame, Monsieur, Erreur sur le montant versé : il manque une partie du rembst de ma facture de optique.",Montant remboursé contesté,Normale
+RT0488,2026-08-06,M05,"Bonjour, Aucune nouvelle de mon dossier maladie depuis 4 semaines, malgré 5 relances au guichet. Merci de faire le nécessaire.",Délai de remboursement,Normale
+RT0489,2026-02-12,M02,"Bonjour, Cela fait 5 mois que j'attends le remboursement de mes frais de hospitalisation !! Personne ne me répond !! J'attends une réponse rapide !!",Délai de remboursement,Normale
+RT0490,2026-07-16,M04,"Bonjour, Cela fait 4 mois que j'attends le remboursement de mes frais de soins dentaires. Personne ne me répond. Merci.",Délai de remboursement,Normale
+RT0491,2025-12-28,CAR,"a qui de droit, dossier de retraite déposé depuis 10 mois, on me dit toujours qu'il est en cours de traitement !! par ailleurs, ma pension a été calculée sur 29 années alors que j'ai cotisé plus longtemps !! je demande un recalcul !! merci !!",Retard de liquidation de pension,Haute
+RT0492,2026-06-20,CAR,"Bonjour, Des périodes de travail n'ont pas été prises en compte dans ma pension : il manque plusieurs années validées. Cordialement.",Montant de pension contesté,Normale
+RT0493,2025-11-22,CAR,"A qui de droit, Impossible de joindre qui que ce soit au telephone pour connaître l'etat de mon dossier.",Défaut d'information,Normale
+RT0494,2026-09-24,M09,"Bonjour, Mon remboursement traîne depuis 14 semaines. J'ai avancé les frais de analyses de laboratoire et j'en ai besoin. Merci de faire le nécessaire.",Délai de remboursement,Normale
+RT0495,2026-09-04,M09,"Aucune nouvelle de mon dossier maladie depuis 10 semaines, malgré 5 relances au guichet. Je vous prie d'intervenir.",Délai de remboursement,Normale
+RT0496,2026-08-09,M04,"bonjour, refus d'accord prealable pour chirurgie : je ne comprends pas cette decision.",Refus de prise en charge,Normale
+RT0497,2026-01-29,M06,"A qui de droit, On m'a notifié un rejet de mon dossier de consultation sans aucune explication valable. Merci.",Refus de prise en charge,Normale
+RT0498,2026-03-02,CAR,"a qui de droit, la pension qu'on me verse est inférieure à l'estimation que la caisse m'avait remise.",Montant de pension contesté,Normale
+RT0499,2026-03-28,M02,Bonjour. Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. J'attends une réponse rapide.,Défaut d'information,Normale
+RT0500,2026-09-09,M09,"A qui de droit, Je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle. Je me réserve le droit de saisir qui de droit.",Défaut d'information,Normale
+RT0501,2026-04-15,M03,"A qui de droit, J'ai déposé mon dossier de radiologie il y a 3 semaines et je n'ai toujours rien reçu. Cordialement.",Délai de remboursement,Normale
+RT0502,2026-03-03,M03,"Madame, Monsieur, La mutuelle refuse de prendre en charge mon optique alors que j'ai fourni toutes les pièces. Je me réserve le droit de saisir qui de droit.",Refus de prise en charge,Normale
+RT0503,2025-12-11,M03,"madame, monsieur, on m'a notifié un rejet de mon dossier de chirurgie sans aucune explication valable. je vous prie d'intervenir.",Refus de prise en charge,Normale
+RT0504,2025-10-02,M07,J'ai déposé mon dossier de analyses de laboratoire il y a 3 mois et je n'ai toujours rien reçu. Je me réserve le droit de saisir qui de droit.,Délai de remboursement,Normale
+RT0505,2026-08-02,M04,"Bonjour, Remboursement de 240 DH seulement sur une facture de 1200 DH : je demande le detail du calcul.",Montant remboursé contesté,Normale
+RT0506,2026-07-22,M04,"Madame, Monsieur, Personne n'a su m'expliquer quelles pièces fournir. On m'a fait revenir 3 fois. Je vous prie d'intervenir.",Défaut d'information,Normale
+RT0507,2026-01-16,M04,"A qui de droit, Le montant remboursé pour ma hospitalisation est très inférieur à ce que prévoit le barème. J'ai dû emprunter pour payer. Je me réserve le droit de saisir qui de droit.",Montant remboursé contesté,Haute
+RT0508,2026-01-07,M04,cela fait 5 mois que j'attends le remboursement de mes frais de soins dentaires. personne ne me répond. je suis sans ressources. merci.,Délai de remboursement,Haute
+RT0509,2026-05-25,M08,"Bonjour, Remboursement de 3000 DH seulement sur une facture de 15000 DH : je demande le détail du calcul !! Je me réserve le droit de saisir qui de droit !!",Montant remboursé contesté,Normale
+RT0510,2026-03-08,CAR,"a qui de droit, dossier de retraite déposé depuis 10 mois, on me dit toujours qu'il est en cours de traitement. je vous prie d'intervenir.",Retard de liquidation de pension,Haute
+RT0511,2025-11-20,M05,"Madame, Monsieur, Ma demande de prise en charge pour une radiologie a ete refusee au motif que l'acte ne serait pas couvert. Je conteste.",Refus de prise en charge,Normale
+RT0512,2026-05-19,CAR,"a qui de droit, toujours sans pension 10 mois apres mon depart a la retraite. je n'ai plus de revenu. par ailleurs, ma pension a ete calculee sur 30 annees alors que j'ai cotise plus longtemps. je demande un recalcul. je me reserve le droit de saisir qui de droit.",Retard de liquidation de pension,Haute
+RT0513,2026-08-25,M02,"Bonjour. Dossier de optique déposé le mois de mai, toujours pas de virement. Combien de temps faut-il encore attendre ? Cordialement.",Délai de remboursement,Normale
+RT0514,2026-07-01,M05,"madame, monsieur, aucune nouvelle de mon dossier maladie depuis 8 mois, malgre 4 relances au guichet. merci.",Délai de remboursement,Haute
+RT0515,2026-05-31,M04,URGENT. Ma demande de prise en charge pour une optique a été refusée au motif que l'acte ne serait pas couvert. Je conteste. Je vous prie d'intervenir.,Refus de prise en charge,Normale
+RT0516,2026-04-08,M03,URGENT. J'ai déposé mon dossier de soins dentaires il y a 6 semaines et je n'ai toujours rien reçu. Cordialement.,Délai de remboursement,Normale
+RT0517,2026-02-23,CAR,Bonjour. On a arrêté de me verser ma retraite. On me réclame un certificat de vie que j'ai déjà déposé. Je me réserve le droit de saisir qui de droit.,Pension suspendue,Haute
+RT0518,2025-12-28,M08,"A qui de droit, On m'a notifié un rejet de mon dossier de chirurgie sans aucune explication valable. Merci de faire le nécessaire.",Refus de prise en charge,Normale
+RT0519,2025-12-18,M06,"Aucune nouvelle de mon dossier maladie depuis 4 semaines, malgré 4 relances au guichet. Merci de faire le nécessaire.",Délai de remboursement,Normale
+RT0520,2026-05-22,CAR,"urgent. ma mère, âgée, ne reçoit plus sa pension depuis 3 semaines. elle ne peut pas se déplacer pour le contrôle de vie. je vous prie d'intervenir.",Pension suspendue,Normale
+RT0521,2026-01-18,M09,URGENT. On m'a notifié un rejet de mon dossier de consultation sans aucune explication valable. Merci.,Refus de prise en charge,Normale
+RT0522,2026-08-12,M10,"Bonjour, La mutuelle refuse de prendre en charge mon chirurgie alors que j'ai fourni toutes les pièces. Je me réserve le droit de saisir qui de droit.",Refus de prise en charge,Normale
+RT0523,2026-07-08,CAR,"a qui de droit, le montant de ma pension ne correspond pas à mes 33 années de cotisation. par ailleurs, toujours sans pension 5 semaines après mon départ à la retraite. je n'ai plus de revenu.",Montant de pension contesté,Normale
+RT0524,2026-09-03,M06,"bonjour, le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. merci de faire le necessaire.",Défaut d'information,Normale
+RT0525,2026-02-01,M04,"La mutuelle refuse de prendre en charge mon radiologie alors que j'ai fourni toutes les pieces. Par ailleurs, personne n'a su m'expliquer quelles pieces fournir. on m'a fait revenir 5 fois. Je me reserve le droit de saisir qui de droit.",Refus de prise en charge,Normale
+RT0526,2026-04-22,M05,"a qui de droit, mon remboursement traîne depuis 4 mois. j'ai avancé les frais de analyses de laboratoire et j'en ai besoin. par ailleurs, ma demande de prise en charge pour une analyses de laboratoire a été refusée au motif que l'acte ne serait pas couvert. je conteste. je suis hospitalisé et je ne peux plus payer mes soins.",Délai de remboursement,Haute
+RT0527,2026-08-01,M07,"Madame, Monsieur, J'ai déposé mon dossier de hospitalisation il y a 10 semaines et je n'ai toujours rien reçu. Je vous prie d'intervenir.",Délai de remboursement,Normale
+RT0528,2025-12-30,M04,Bonjour !! Ma demande de prise en charge pour une soins dentaires a été refusée au motif que l'acte ne serait pas couvert !! Je conteste !! Je suis hospitalisé et je ne peux plus payer mes soins !!,Refus de prise en charge,Haute
+RT0529,2026-07-11,M07,Impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier n°85081.,Défaut d'information,Normale
+RT0530,2026-09-14,M08,Bonjour. J'ai paye 15000 DH pour pharmacie et on ne m'a rembourse que 3000 DH. Le taux applique n'est pas le bon. J'attends une reponse rapide.,Montant remboursé contesté,Normale
+RT0531,2025-11-03,M05,Cela fait 6 mois que j'attends le remboursement de mes frais de hospitalisation. Personne ne me repond. Je vous prie d'intervenir.,Délai de remboursement,Normale
+RT0532,2025-11-28,CAR,Des périodes de travail n'ont pas été prises en compte dans ma pension : il manque plusieurs années validées. Cordialement.,Montant de pension contesté,Normale
+RT0533,2026-01-03,CAR,"A qui de droit, Ma demande de pension de réversion après le décès de mon époux est en instance depuis 8 mois. Merci.",Retard de liquidation de pension,Haute
+RT0534,2026-06-06,M05,On m'a notifié un rejet de mon dossier n°60117 de analyses de laboratoire sans aucune explication valable. J'ai dû emprunter pour payer. Je me réserve le droit de saisir qui de droit.,Refus de prise en charge,Haute
+RT0535,2025-11-08,CAR,"Bonjour, Ma mère, âgée, ne reçoit plus sa pension depuis 14 mois. Elle ne peut pas se déplacer pour le contrôle de vie. Par ailleurs, la pension qu'on me verse est inférieure à l'estimation que la caisse m'avait remise.",Pension suspendue,Haute
+RT0536,2026-05-25,CAR,Toujours sans pension 3 semaines après mon départ à la retraite. Je n'ai plus de revenu. Je vous prie d'intervenir.,Retard de liquidation de pension,Normale
+RT0537,2025-10-25,M09,"bonjour, le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations !! je suis hospitalisé et je ne peux plus payer mes soins !! je me réserve le droit de saisir qui de droit !!",Défaut d'information,Haute
+RT0538,2026-06-15,M02,on m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour analyses de laboratoire. je vous prie d'intervenir.,Montant remboursé contesté,Normale
+RT0539,2025-10-27,M05,"Madame, Monsieur, J'ai déposé mon dossier de soins dentaires il y a 5 mois et je n'ai toujours rien reçu.",Délai de remboursement,Normale
+RT0540,2025-11-02,CAR,Je conteste le salaire de reference retenu pour le calcul de ma pension de retraite. Merci.,Montant de pension contesté,Normale
+RT0541,2026-08-01,CAR,"a qui de droit, ma demande de pension de reversion apres le deces de mon epoux est en instance depuis 6 semaines. je suis hospitalise et je ne peux plus payer mes soins. merci de faire le necessaire.",Retard de liquidation de pension,Haute
+RT0542,2025-10-20,CAR,"Madame, Monsieur, Je suis à la retraite depuis janvier et je n'ai encore touché aucune pension. Mon dossier est complet.",Retard de liquidation de pension,Normale
+RT0543,2025-12-14,M08,"bonjour. j'ai payé 6000 dh pour pharmacie et on ne m'a remboursé que 1800 dh. le taux appliqué n'est pas le bon. par ailleurs, le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. j'attends une réponse rapide.",Montant remboursé contesté,Normale
+RT0544,2025-12-16,CAR,"bonjour, ma demande de pension de réversion après le décès de mon époux est en instance depuis 6 mois. je suis sans ressources.",Retard de liquidation de pension,Haute
+RT0545,2026-04-06,M10,"Bonjour. Aucune nouvelle de mon dossier n°61032 maladie depuis 8 mois, malgre 2 relances au guichet.",Délai de remboursement,Haute
+RT0546,2025-11-24,CAR,"Madame, Monsieur, Le montant de ma pension ne correspond pas à mes 21 années de cotisation !! Je vous prie d'intervenir !!",Montant de pension contesté,Normale
+RT0547,2026-06-03,CAR,"Bonjour. Ma demande de pension de réversion après le décès de mon époux est en instance depuis 4 mois. Par ailleurs, des périodes de travail n'ont pas été prises en compte dans ma pension : il manque plusieurs années validées.",Retard de liquidation de pension,Normale
+RT0548,2026-02-15,M05,"Madame, Monsieur, Erreur sur le montant versé : il manque une partie du remboursement de ma facture de chirurgie. Je suis une personne âgée et malade. Merci de faire le nécessaire.",Montant remboursé contesté,Haute
+RT0549,2026-06-04,M04,"Madame, Monsieur, Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. J'ai dû emprunter pour payer. Je vous prie d'intervenir.",Défaut d'information,Haute
+RT0550,2025-11-04,CAR,bonjour. je conteste le salaire de référence retenu pour le calcul de ma pension de retraite.,Montant de pension contesté,Normale
+RT0551,2025-10-08,M01,"bonjour, aucune réponse à mes 4 courriers. je demande simplement un relevé de mes droits. merci de faire le nécessaire.",Défaut d'information,Normale
+RT0552,2026-04-22,CAR,"Bonjour, Toujours sans pension 14 mois après mon départ à la retraite. Je n'ai plus de revenu. Merci.",Retard de liquidation de pension,Haute
+RT0553,2026-06-11,M09,bonjour. ma demande de prise en charge pour une optique a été refusée au motif que l'acte ne serait pas couvert. je conteste. cordialement.,Refus de prise en charge,Normale
+RT0554,2026-05-24,CAR,"a qui de droit, je suis à la retraite depuis janvier et je n'ai encore touché aucune pension. mon dossier est complet. merci de faire le nécessaire.",Retard de liquidation de pension,Normale
+RT0555,2026-01-08,M01,URGENT. Aucune réponse à mes 2 courriers. Je demande simplement un relevé de mes droits. Je me réserve le droit de saisir qui de droit.,Défaut d'information,Normale
+RT0556,2026-06-20,CAR,"A qui de droit, La pension qu'on me verse est inférieure à l'estimation que la caisse m'avait remise. Par ailleurs, ma demande de pension de réversion après le décès de mon époux est en instance depuis 8 semaines. Je vous prie d'intervenir.",Montant de pension contesté,Normale
+RT0557,2025-12-05,M06,"Bonjour, Dossier de hospitalisation déposé le mois de novembre, toujours pas de virement. Combien de temps faut-il encore attendre ? J'attends une réponse rapide.",Délai de remboursement,Haute
+RT0558,2026-07-25,M04,urgent. mon remboursement traîne depuis 3 mois. j'ai avancé les frais de soins dentaires et j'en ai besoin. je suis une personne âgée et malade.,Délai de remboursement,Haute
+RT0559,2025-12-08,M03,"Aucune nouvelle de mon dossier n°51272 maladie depuis 4 semaines, malgré 3 relances au guichet.",Délai de remboursement,Normale
+RT0560,2026-04-08,CAR,"bonjour, des periodes de travail n'ont pas ete prises en compte dans ma pension : il manque plusieurs annees validees. j'ai dû emprunter pour payer. je vous prie d'intervenir.",Montant de pension contesté,Haute
+RT0561,2026-06-27,M02,aucune réponse à mes 5 courriers. je demande simplement un relevé de mes droits.,Défaut d'information,Normale
+RT0562,2026-03-12,CAR,Bonjour. Je suis à la retraite depuis septembre et je n'ai encore touché aucune pension. Mon dossier est complet. Je me réserve le droit de saisir qui de droit.,Retard de liquidation de pension,Normale
+RT0563,2025-11-03,CAR,"madame, monsieur, le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. je vous prie d'intervenir.",Défaut d'information,Normale
+RT0564,2026-06-27,M07,"bonjour, aucune reponse a mes 4 courriers. je demande simplement un releve de mes droits. j'attends une reponse rapide.",Défaut d'information,Normale
+RT0565,2025-10-15,CAR,Le montant de ma pension ne correspond pas à mes 34 années de cotisation. Je vous prie d'intervenir.,Montant de pension contesté,Normale
+RT0566,2026-06-30,M08,"Madame, Monsieur, J'ai payé 15000 DH pour radiologie et on ne m'a remboursé que 3000 DH. Le taux appliqué n'est pas le bon. Cordialement.",Montant remboursé contesté,Normale
+RT0567,2025-11-20,CAR,Toujours sans pension 5 mois après mon départ à la retraite. Je n'ai plus de revenu. Je suis une personne âgée et malade.,Retard de liquidation de pension,Haute
+RT0568,2026-02-05,M04,"A qui de droit, Je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle.",Défaut d'information,Normale
+RT0569,2026-05-15,M08,"Aucune nouvelle de mon dossier maladie depuis 10 mois, malgré 5 relances au guichet. Merci.",Délai de remboursement,Haute
+RT0570,2026-01-28,CAR,URGENT. La pension qu'on me verse est inférieure à l'estimation que la caisse m'avait remise. Je vous prie d'intervenir.,Montant de pension contesté,Normale
+RT0571,2026-09-11,CAR,ma pension a été calculée sur 29 années alors que j'ai cotisé plus longtemps. je demande un recalcul. je suis sans ressources. cordialement.,Montant de pension contesté,Haute
+RT0572,2025-12-13,M04,"A qui de droit, J'ai payé 1200 DH pour radiologie et on ne m'a remboursé que 240 DH. Le taux appliqué n'est pas le bon.",Montant remboursé contesté,Normale
+RT0573,2026-05-09,CAR,"bonjour. ma pension n'a pas été versée ce mois-ci, sans aucun préavis. je me réserve le droit de saisir qui de droit.",Pension suspendue,Haute
+RT0574,2026-09-10,M05,"Bonjour, La mutuelle refuse de prendre en charge mon soins dentaires alors que j'ai fourni toutes les pièces.",Refus de prise en charge,Normale
+RT0575,2026-01-10,M06,J'ai depose mon dossier n°46433 de soins dentaires il y a 4 semaines et je n'ai toujours rien recu !! Merci de faire le necessaire !!,Délai de remboursement,Normale
+RT0576,2025-10-17,CAR,"a qui de droit, je suis à la retraite depuis mai et je n'ai encore touché aucune pension. mon dossier est complet.",Retard de liquidation de pension,Haute
+RT0577,2026-07-16,M05,"A qui de droit, Mon remboursement traîne depuis 6 mois. J'ai avancé les frais de soins dentaires et j'en ai besoin.",Délai de remboursement,Normale
+RT0578,2026-06-25,M05,"Madame, Monsieur, Dossier rejete pour piece manquante alors que l'ordonnance etait jointe. Je demande le reexamen de ma demande. Je vous prie d'intervenir.",Refus de prise en charge,Normale
+RT0579,2025-10-25,M05,Remboursement de 1200 DH seulement sur une facture de 6000 DH : je demande le detail du calcul.,Montant remboursé contesté,Normale
+RT0580,2026-04-26,M06,Mon rembst traîne depuis 5 mois. J'ai avancé les frais de consultation et j'en ai besoin. Je suis hospitalisé et je ne peux plus payer mes soins. Merci.,Délai de remboursement,Haute
+RT0581,2026-03-24,CAR,Bonjour. J'ai depose ma demande de pension de retraite il y a 5 semaines et elle n'est toujours pas liquidee. Merci.,Retard de liquidation de pension,Normale
+RT0582,2026-05-07,M10,"Bonjour, Refus d'accord préalable pour hospitalisation : je ne comprends pas cette décision. Par ailleurs, erreur sur le montant versé : il manque une partie du remboursement de ma facture de hospitalisation.",Refus de prise en charge,Normale
+RT0583,2026-04-09,M03,"bonjour, remboursement de 160 dh seulement sur une facture de 800 dh : je demande le détail du calcul. je vous prie d'intervenir.",Montant remboursé contesté,Normale
+RT0584,2026-07-14,M06,"Madame, Monsieur, Dossier de soins dentaires déposé le mois de mai, toujours pas de virement. Combien de temps faut-il encore attendre ?",Délai de remboursement,Normale
+RT0585,2026-05-27,M07,je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle. j'attends une réponse rapide.,Défaut d'information,Normale
+RT0586,2026-09-08,M05,"Dossier de optique déposé le mois de mars, toujours pas de virement. Combien de temps faut-il encore attendre ? Par ailleurs, le montant remboursé pour ma optique est très inférieur à ce que prévoit le barème. Je suis sans ressources. Merci de faire le nécessaire.",Délai de remboursement,Haute
+RT0587,2026-05-18,M06,"urgent. dossier de pharmacie déposé le mois de juin, toujours pas de virement. combien de temps faut-il encore attendre ?",Délai de remboursement,Haute
+RT0588,2026-03-22,M01,Aucune réponse à mes 5 courriers. Je demande simplement un relevé de mes droits. Je me réserve le droit de saisir qui de droit.,Défaut d'information,Normale
+RT0589,2025-11-17,M07,Refus d'accord préalable pour pharmacie : je ne comprends pas cette décision. Je vous prie d'intervenir.,Refus de prise en charge,Normale
+RT0590,2025-11-08,CAR,"Pension bloquée depuis mars : la banque dit n'avoir rien reçu de la caisse. Par ailleurs, ma demande de pension de réversion après le décès de mon époux est en instance depuis 3 mois. J'attends une réponse rapide.",Pension suspendue,Normale
+RT0591,2026-03-23,M03,"urgent. aucune nouvelle de mon dossier maladie depuis 14 mois, malgré 4 relances au guichet. j'ai dû emprunter pour payer. je vous prie d'intervenir.",Délai de remboursement,Haute
+RT0592,2026-05-05,CAR,"bonjour, je suis a la retraite depuis janvier et je n'ai encore touche aucune pension. mon dossier est complet. j'attends une reponse rapide.",Retard de liquidation de pension,Normale
+RT0593,2026-08-30,M02,"A qui de droit, Remboursement de 500 DH seulement sur une facture de 2500 DH : je demande le détail du calcul. Merci.",Montant remboursé contesté,Normale
+RT0594,2026-05-03,CAR,"Madame, Monsieur, Le paiement de ma pension est suspendu depuis 10 mois alors que j'ai envoyé mon certificat de vie. Je suis une personne âgée et malade.",Pension suspendue,Haute
+RT0595,2025-11-08,M07,URGENT. J'ai depose mon dossier de radiologie il y a 10 mois et je n'ai toujours rien recu.,Délai de remboursement,Haute
+RT0596,2026-09-02,M04,"bonjour, aucune nouvelle de mon dossier maladie depuis 5 mois, malgré 3 relances au guichet. j'attends une réponse rapide.",Délai de remboursement,Normale
+RT0597,2026-07-16,M09,Refus d'accord préalable pour pharmacie : je ne comprends pas cette décision !!,Refus de prise en charge,Normale
+RT0598,2026-03-29,M08,"bonjour, mon remboursement traîne depuis 6 mois. j'ai avance les frais de hospitalisation et j'en ai besoin. merci de faire le necessaire.",Délai de remboursement,Normale
+RT0599,2026-04-03,M07,URGENT !! J'ai payé 1200 DH pour soins dentaires et on ne m'a remboursé que 540 DH !! Le taux appliqué n'est pas le bon !! Je vous prie d'intervenir !!,Montant remboursé contesté,Normale
+RT0600,2026-03-26,M02,Aucune réponse à mes 2 courriers. Je demande simplement un relevé de mes droits.,Défaut d'information,Normale
+RT0601,2025-11-01,CAR,"A qui de droit, Toujours sans pension 10 semaines après mon départ à la retraite. Je n'ai plus de revenu.",Retard de liquidation de pension,Normale
+RT0602,2025-12-18,M09,On m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour chirurgie. Je vous prie d'intervenir.,Montant remboursé contesté,Normale
+RT0603,2026-06-27,CAR,"bonjour, la pension qu'on me verse est inférieure à l'estimation que la caisse m'avait remise.",Montant de pension contesté,Normale
+RT0604,2026-04-15,M05,bonjour. ma demande de prise en charge pour une optique a été refusée au motif que l'acte ne serait pas couvert. je conteste.,Refus de prise en charge,Normale
+RT0605,2026-05-11,CAR,URGENT. Je conteste le salaire de référence retenu pour le calcul de ma pension de retraite. Merci de faire le nécessaire.,Montant de pension contesté,Normale
+RT0606,2026-07-15,M10,Cela fait 4 mois que j'attends le remboursement de mes frais de hospitalisation. Personne ne me repond. Je me reserve le droit de saisir qui de droit.,Délai de remboursement,Normale
+RT0607,2025-12-28,M06,"Bonjour, Remboursement de 240 DH seulement sur une facture de 800 DH : je demande le détail du calcul. Cordialement.",Montant remboursé contesté,Normale
+RT0608,2026-01-28,CAR,Bonjour. Toujours sans pension 14 mois après mon départ à la retraite. Je n'ai plus de revenu. Je suis sans ressources. J'attends une réponse rapide.,Retard de liquidation de pension,Haute
+RT0609,2025-11-14,CAR,"Ma pension n'a pas été versée ce mois-ci, sans aucun préavis. Je vous prie d'intervenir.",Pension suspendue,Normale
+RT0610,2026-07-26,M05,"a qui de droit, rembst de 360 dh seulement sur une facture de 1200 dh : je demande le détail du calcul. cordialement.",Montant remboursé contesté,Normale
+RT0611,2025-10-20,M07,dossier n°81349 rejeté pour pièce manquante alors que l'ordonnance était jointe. je demande le réexamen de ma demande.,Refus de prise en charge,Normale
+RT0612,2026-08-23,CAR,"Madame, Monsieur, La pension qu'on me verse est inférieure à l'estimation que la caisse m'avait remise.",Montant de pension contesté,Normale
+RT0613,2026-03-08,M06,"Bonjour, Aucune nouvelle de mon dossier n°55338 maladie depuis 3 semaines, malgré 4 relances au guichet.",Délai de remboursement,Normale
+RT0614,2026-09-09,CAR,"Ma demande de pension de réversion après le décès de mon époux est en instance depuis 5 semaines. Par ailleurs, des périodes de travail n'ont pas été prises en compte dans ma pension : il manque plusieurs années validées. J'attends une réponse rapide.",Retard de liquidation de pension,Normale
+RT0615,2026-01-16,M05,"bonjour, aucune nouvelle de mon dossier maladie depuis 5 mois, malgré 2 relances au guichet. je suis sans ressources.",Délai de remboursement,Haute
+RT0616,2025-11-21,M05,URGENT. Cela fait 10 mois que j'attends le remboursement de mes frais de soins dentaires. Personne ne me répond. Merci de faire le nécessaire.,Délai de remboursement,Haute
+RT0617,2026-03-15,CAR,"Madame, Monsieur, La pension qu'on me verse est inferieure a l'estimation que la caisse m'avait remise. J'ai dû emprunter pour payer. J'attends une reponse rapide.",Montant de pension contesté,Haute
+RT0618,2026-07-15,M06,"Aucune réponse à mes 4 courriers. Je demande simplement un relevé de mes droits. Par ailleurs, refus d'accord préalable pour chirurgie : je ne comprends pas cette décision. Je suis hospitalisé et je ne peux plus payer mes soins. J'attends une réponse rapide.",Défaut d'information,Haute
+RT0619,2026-07-31,M03,URGENT. Aucune réponse à mes 2 courriers. Je demande simplement un relevé de mes droits. J'attends une réponse rapide.,Défaut d'information,Normale
+RT0620,2025-12-04,M10,URGENT. Ma demande de prise en charge pour une chirurgie a ete refusee au motif que l'acte ne serait pas couvert. Je conteste. Cordialement.,Refus de prise en charge,Normale
+RT0621,2026-06-28,M02,"Madame, Monsieur, Je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle. J'ai dû emprunter pour payer. Cordialement.",Défaut d'information,Haute
+RT0622,2026-01-14,CAR,Bonjour !! Je suis à la retraite depuis mai et je n'ai encore touché aucune pension !! Mon dossier est complet !! Cordialement !!,Retard de liquidation de pension,Normale
+RT0623,2025-12-09,M07,"A qui de droit, On m'a notifie un rejet de mon dossier de radiologie sans aucune explication valable. Je vous prie d'intervenir.",Refus de prise en charge,Normale
+RT0624,2025-11-09,CAR,"A qui de droit, J'ai depose ma demande de pension de retraite il y a 6 mois et elle n'est toujours pas liquidee !! Cordialement !!",Retard de liquidation de pension,Normale
+RT0625,2026-09-07,M10,"A qui de droit, Personne n'a su m'expliquer quelles pièces fournir !! On m'a fait revenir 4 fois !! J'ai dû emprunter pour payer !! Cordialement !!",Défaut d'information,Haute
+RT0626,2026-05-20,M03,URGENT. Mon remboursement traîne depuis 10 mois. J'ai avancé les frais de chirurgie et j'en ai besoin. J'attends une réponse rapide.,Délai de remboursement,Haute
+RT0627,2026-05-03,M10,"A qui de droit, Dossier de hospitalisation déposé le mois de septembre, toujours pas de virement. Combien de temps faut-il encore attendre ? Par ailleurs, on m'a notifié un rejet de mon dossier n°67362 de hospitalisation sans aucune explication valable. Je me réserve le droit de saisir qui de droit.",Délai de remboursement,Normale
+RT0628,2026-07-05,M10,"Bonjour, Dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. Je demande le réexamen de ma demande. Merci.",Refus de prise en charge,Normale
+RT0629,2026-05-14,CAR,pension bloquée depuis novembre : la banque dit n'avoir rien reçu de la caisse.,Pension suspendue,Haute
+RT0630,2026-05-07,M08,J'ai paye 2500 DH pour analyses de laboratoire et on ne m'a rembourse que 500 DH. Le taux applique n'est pas le bon. Je suis hospitalise et je ne peux plus payer mes soins.,Montant remboursé contesté,Haute
+RT0631,2026-03-14,CAR,Bonjour. Ma demande de pension de réversion après le décès de mon époux est en instance depuis 5 mois. Je me réserve le droit de saisir qui de droit.,Retard de liquidation de pension,Normale
+RT0632,2026-05-17,M01,"Madame, Monsieur, Ma demande de prise en charge pour une consultation a ete refusee au motif que l'acte ne serait pas couvert. Je conteste.",Refus de prise en charge,Normale
+RT0633,2025-11-22,M08,J'ai paye 15000 DH pour chirurgie et on ne m'a rembourse que 4500 DH. Le taux applique n'est pas le bon. Merci de faire le necessaire.,Montant remboursé contesté,Normale
+RT0634,2025-12-16,M02,"bonjour, dossier de radiologie déposé le mois de juin, toujours pas de virement. combien de temps faut-il encore attendre ?",Délai de remboursement,Normale
+RT0635,2026-03-02,CAR,"Ma mere, âgee, ne recoit plus sa pension depuis 8 mois. Elle ne peut pas se deplacer pour le contrôle de vie. Par ailleurs, dossier de retraite depose depuis 8 mois, on me dit toujours qu'il est en cours de traitement. J'attends une reponse rapide.",Pension suspendue,Haute
+RT0636,2025-11-22,M07,La mutuelle refuse de prendre en charge mon hospitalisation alors que j'ai fourni toutes les pièces. Je suis sans ressources. Je me réserve le droit de saisir qui de droit.,Refus de prise en charge,Haute
+RT0637,2025-10-24,M10,"A qui de droit, Le montant remboursé pour ma pharmacie est très inférieur à ce que prévoit le barème. Cordialement.",Montant remboursé contesté,Normale
+RT0638,2026-09-20,M03,Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations.,Défaut d'information,Normale
+RT0639,2026-08-05,M08,Le montant remboursé pour ma chirurgie est très inférieur à ce que prévoit le barème. Je suis hospitalisé et je ne peux plus payer mes soins. Je me réserve le droit de saisir qui de droit.,Montant remboursé contesté,Haute
+RT0640,2026-09-15,M04,URGENT. Erreur sur le montant versé : il manque une partie du rembst de ma facture de optique. Je me réserve le droit de saisir qui de droit.,Montant remboursé contesté,Normale
+RT0641,2025-11-30,CAR,"ma pension n'a pas été versée ce mois-ci, sans aucun préavis.",Pension suspendue,Normale
+RT0642,2026-08-10,M05,"Bonjour, Remboursement de 90 DH seulement sur une facture de 450 DH : je demande le détail du calcul. Cordialement.",Montant remboursé contesté,Normale
+RT0643,2025-11-24,M09,"Bonjour, Remboursement de 360 DH seulement sur une facture de 800 DH : je demande le détail du calcul. Cordialement.",Montant remboursé contesté,Normale
+RT0644,2026-01-10,M06,urgent. mon remboursement traîne depuis 14 mois. j'ai avance les frais de optique et j'en ai besoin. je vous prie d'intervenir.,Délai de remboursement,Haute
+RT0645,2025-11-26,M07,"Madame, Monsieur, Mon remboursement traîne depuis 14 mois. J'ai avance les frais de optique et j'en ai besoin. Je me reserve le droit de saisir qui de droit.",Délai de remboursement,Haute
+RT0646,2026-03-31,M06,Cela fait 6 mois que j'attends le remboursement de mes frais de soins dentaires. Personne ne me repond.,Délai de remboursement,Normale
+RT0647,2026-09-05,M10,"Bonjour, Dossier de analyses de laboratoire déposé le mois de septembre, toujours pas de virement. Combien de temps faut-il encore attendre ?",Délai de remboursement,Normale
+RT0648,2025-11-07,CAR,"A qui de droit, Pension bloquée depuis janvier : la banque dit n'avoir rien reçu de la caisse.",Pension suspendue,Normale
+RT0649,2026-03-11,M10,Dossier rejeté pour pièce manquante alors que l'ordonnance était jointe !! Je demande le réexamen de ma demande !! Je suis une personne âgée et malade !! Merci !!,Refus de prise en charge,Haute
+RT0650,2026-03-04,M05,Bonjour. Le montant remboursé pour ma pharmacie est très inférieur à ce que prévoit le barème. Je me réserve le droit de saisir qui de droit.,Montant remboursé contesté,Normale
+RT0651,2025-12-12,CAR,URGENT. Je suis à la retraite depuis septembre et je n'ai encore touché aucune pension. Mon dossier est complet. Cordialement.,Retard de liquidation de pension,Normale
+RT0652,2026-03-06,M07,bonjour. refus d'accord prealable pour hospitalisation : je ne comprends pas cette decision. merci.,Refus de prise en charge,Normale
+RT0653,2026-04-12,M01,Cela fait 5 mois que j'attends le remboursement de mes frais de consultation. Personne ne me répond. Je suis sans ressources. Je me réserve le droit de saisir qui de droit.,Délai de remboursement,Haute
+RT0654,2026-08-02,CAR,"A qui de droit, Toujours sans pension 5 mois apres mon depart a la retraite. Je n'ai plus de revenu. Par ailleurs, je conteste le salaire de reference retenu pour le calcul de ma pension de retraite. Merci.",Retard de liquidation de pension,Normale
+RT0655,2025-10-28,M10,Mon remboursement traîne depuis 10 mois. J'ai avance les frais de hospitalisation et j'en ai besoin. Je vous prie d'intervenir.,Délai de remboursement,Haute
+RT0656,2025-10-17,M03,"a qui de droit, j'ai depose mon dossier de optique il y a 6 mois et je n'ai toujours rien recu.",Délai de remboursement,Normale
+RT0657,2026-04-08,M06,Je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle. Je vous prie d'intervenir.,Défaut d'information,Normale
+RT0658,2025-11-21,M09,URGENT. Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Je vous prie d'intervenir.,Défaut d'information,Normale
+RT0659,2026-03-10,M08,Dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. Je demande le réexamen de ma demande.,Refus de prise en charge,Normale
+RT0660,2026-05-24,M03,"Bonjour, J'ai depose mon dossier de consultation il y a 4 mois et je n'ai toujours rien recu.",Délai de remboursement,Normale
+RT0661,2026-08-08,M04,"Madame, Monsieur, Aucune nouvelle de mon dossier maladie depuis 6 mois, malgre 4 relances au guichet. Je suis sans ressources. Merci de faire le necessaire.",Délai de remboursement,Haute
+RT0662,2026-01-20,M02,"A qui de droit, Erreur sur le montant versé : il manque une partie du remboursement de ma facture de analyses de laboratoire. J'attends une réponse rapide.",Montant remboursé contesté,Normale
+RT0663,2026-08-13,M03,"URGENT. Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Par ailleurs, ma demande de prise en charge pour une optique a été refusée au motif que l'acte ne serait pas couvert. je conteste. Je suis une personne âgée et malade.",Défaut d'information,Haute
+RT0664,2026-02-10,M05,On m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour hospitalisation. Merci.,Montant remboursé contesté,Normale
+RT0665,2026-01-07,M02,"Dossier de radiologie déposé le mois de janvier, toujours pas de virement. Combien de temps faut-il encore attendre ? Je vous prie d'intervenir.",Délai de remboursement,Normale
+RT0666,2026-05-24,CAR,Je suis à la retraite depuis mai et je n'ai encore touché aucune pension. Mon dossier est complet. Merci.,Retard de liquidation de pension,Normale
+RT0667,2026-07-19,CAR,"Dossier de retraite déposé depuis 4 mois, on me dit toujours qu'il est en cours de traitement. Cordialement.",Retard de liquidation de pension,Normale
+RT0668,2026-07-18,M10,"Bonjour. Dossier de analyses de laboratoire déposé le mois de novembre, toujours pas de virement. Combien de temps faut-il encore attendre ? Par ailleurs, impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier n°75072. Cordialement.",Délai de remboursement,Normale
+RT0669,2026-03-10,M07,"bonjour, refus d'accord préalable pour radiologie : je ne comprends pas cette décision !!",Refus de prise en charge,Normale
+RT0670,2026-05-14,M03,On m'a notifié un rejet de mon dossier de hospitalisation sans aucune explication valable. J'attends une réponse rapide.,Refus de prise en charge,Normale
+RT0671,2026-04-15,M06,Bonjour. Refus d'accord préalable pour soins dentaires : je ne comprends pas cette décision. J'ai dû emprunter pour payer. Je vous prie d'intervenir.,Refus de prise en charge,Haute
+RT0672,2026-03-17,M06,Bonjour. Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Je vous prie d'intervenir.,Défaut d'information,Normale
+RT0673,2026-04-30,CAR,Des périodes de travail n'ont pas été prises en compte dans ma pension : il manque plusieurs années validées !!,Montant de pension contesté,Normale
+RT0674,2025-11-07,CAR,pension bloquée depuis mai : la banque dit n'avoir rien reçu de la caisse. je me réserve le droit de saisir qui de droit.,Pension suspendue,Normale
+RT0675,2025-11-09,M06,"Bonjour, Aucune nouvelle de mon dossier maladie depuis 3 semaines, malgre 2 relances au guichet. Cordialement.",Délai de remboursement,Normale
+RT0676,2026-03-21,CAR,"Dossier de retraite depose depuis 8 mois, on me dit toujours qu'il est en cours de traitement. Je vous prie d'intervenir.",Retard de liquidation de pension,Haute
+RT0677,2025-12-22,M01,URGENT. La mutuelle refuse de prendre en charge mon chirurgie alors que j'ai fourni toutes les pièces. Cordialement.,Refus de prise en charge,Normale
+RT0678,2026-03-06,CAR,"Bonjour, Toujours sans pension 5 mois après mon départ à la retraite. Je n'ai plus de revenu. Merci.",Retard de liquidation de pension,Normale
+RT0679,2026-01-31,CAR,"Madame, Monsieur, Je conteste le salaire de référence retenu pour le calcul de ma pension de retraite. Cordialement.",Montant de pension contesté,Normale
+RT0680,2025-12-27,CAR,"bonjour, on a arrêté de me verser ma retraite. on me réclame un certificat de vie que j'ai déjà déposé. merci.",Pension suspendue,Haute
+RT0681,2026-08-09,CAR,Je suis à la retraite depuis mars et je n'ai encore touché aucune pension. Mon dossier est complet. Je vous prie d'intervenir.,Retard de liquidation de pension,Normale
+RT0682,2026-04-03,M10,bonjour. mon remboursement traîne depuis 3 mois. j'ai avance les frais de hospitalisation et j'en ai besoin. merci de faire le necessaire.,Délai de remboursement,Normale
+RT0683,2026-07-13,CAR,"Madame, Monsieur, Des périodes de travail n'ont pas été prises en compte dans ma pension : il manque plusieurs années validées. Je vous prie d'intervenir.",Montant de pension contesté,Normale
+RT0684,2026-07-16,M02,"A qui de droit, J'ai depose mon dossier de pharmacie il y a 5 mois et je n'ai toujours rien recu. Cordialement.",Délai de remboursement,Normale
+RT0685,2026-08-05,CAR,je conteste le salaire de référence retenu pour le calcul de ma pension de retraite !! je suis hospitalisé et je ne peux plus payer mes soins !! merci !!,Montant de pension contesté,Haute
+RT0686,2025-12-01,M05,"Bonjour, Je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle. J'attends une réponse rapide.",Défaut d'information,Normale
+RT0687,2026-06-04,M03,"URGENT. Cela fait 6 mois que j'attends le remboursement de mes frais de radiologie. Personne ne me répond. Par ailleurs, le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Merci.",Délai de remboursement,Normale
+RT0688,2026-06-17,M07,urgent. mon remboursement traîne depuis 14 mois. j'ai avancé les frais de soins dentaires et j'en ai besoin. je me réserve le droit de saisir qui de droit.,Délai de remboursement,Haute
+RT0689,2025-11-15,M01,"Madame, Monsieur, Dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. Je demande le réexamen de ma demande. Je suis une personne âgée et malade. Je me réserve le droit de saisir qui de droit.",Refus de prise en charge,Haute
+RT0690,2026-08-25,M07,"madame, monsieur, on m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour consultation !! j'attends une réponse rapide !!",Montant remboursé contesté,Normale
+RT0691,2026-03-16,M09,Bonjour. Le montant remboursé pour ma consultation est très inférieur à ce que prévoit le barème. J'attends une réponse rapide.,Montant remboursé contesté,Normale
+RT0692,2026-01-03,M08,"URGENT !! Dossier de analyses de laboratoire déposé le mois de septembre, toujours pas de virement !! Combien de temps faut-il encore attendre ?",Délai de remboursement,Normale
+RT0693,2025-10-16,M07,"Bonjour, Mon remboursement traîne depuis 14 mois. J'ai avance les frais de soins dentaires et j'en ai besoin. Cordialement.",Délai de remboursement,Haute
+RT0694,2026-08-02,M07,J'ai payé 15000 DH pour optique et on ne m'a remboursé que 6750 DH. Le taux appliqué n'est pas le bon. Merci.,Montant remboursé contesté,Normale
+RT0695,2026-08-12,CAR,"Madame, Monsieur, Toujours sans pension 10 mois après mon départ à la retraite. Je n'ai plus de revenu. Par ailleurs, ma pension n'a pas été versée ce mois-ci, sans aucun préavis. Je suis une personne âgée et malade. Merci de faire le nécessaire.",Retard de liquidation de pension,Haute
+RT0696,2025-11-18,M08,"Bonjour !! Dossier de analyses de laboratoire déposé le mois de septembre, toujours pas de virement !! Combien de temps faut-il encore attendre ?",Délai de remboursement,Normale
+RT0697,2026-02-16,CAR,Des periodes de travail n'ont pas ete prises en compte dans ma pension : il manque plusieurs annees validees. Je vous prie d'intervenir.,Montant de pension contesté,Normale
+RT0698,2026-02-06,M10,bonjour. cela fait 10 mois que j'attends le remboursement de mes frais de soins dentaires. personne ne me répond. merci.,Délai de remboursement,Haute
+RT0699,2025-11-15,M08,Cela fait 6 mois que j'attends le remboursement de mes frais de hospitalisation !! Personne ne me répond !! J'attends une réponse rapide !!,Délai de remboursement,Normale
+RT0700,2026-04-27,M10,"A qui de droit, Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Merci.",Défaut d'information,Normale
+RT0701,2026-04-24,CAR,"je suis a la retraite depuis mai et je n'ai encore touche aucune pension. mon dossier est complet. par ailleurs, ma mere, âgee, ne recoit plus sa pension depuis 14 mois. elle ne peut pas se deplacer pour le contrôle de vie. je suis sans ressources.",Retard de liquidation de pension,Haute
+RT0702,2026-04-23,M05,URGENT. Le montant rembourse pour ma radiologie est tres inferieur a ce que prevoit le bareme. Merci de faire le necessaire.,Montant remboursé contesté,Normale
+RT0703,2026-02-05,CAR,URGENT !! Je suis à la retraite depuis novembre et je n'ai encore touché aucune pension !! Mon dossier n°64477 est complet !! J'attends une réponse rapide !!,Retard de liquidation de pension,Normale
+RT0704,2026-09-22,M03,"URGENT. Dossier de soins dentaires déposé le mois de juin, toujours pas de virement. Combien de temps faut-il encore attendre ? Par ailleurs, ma demande de prise en charge pour une soins dentaires a été refusée au motif que l'acte ne serait pas couvert. je conteste.",Délai de remboursement,Normale
+RT0705,2025-10-18,CAR,"A qui de droit, Ma demande de pension de réversion après le décès de mon époux est en instance depuis 8 mois.",Retard de liquidation de pension,Haute
+RT0706,2025-12-12,CAR,"A qui de droit, Impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier n°58185. Merci de faire le nécessaire.",Défaut d'information,Normale
+RT0707,2025-10-27,M10,"A qui de droit, Le montant rembourse pour ma consultation est tres inferieur a ce que prevoit le bareme !! Je me reserve le droit de saisir qui de droit !!",Montant remboursé contesté,Normale
+RT0708,2025-11-21,M07,Dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. Je demande le réexamen de ma demande.,Refus de prise en charge,Normale
+RT0709,2026-04-29,M04,Bonjour. Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations.,Défaut d'information,Normale
+RT0710,2026-08-31,M03,"A qui de droit, Aucune nouvelle de mon dossier maladie depuis 6 mois, malgré 5 relances au guichet.",Délai de remboursement,Normale
+RT0711,2026-03-31,M01,URGENT. Erreur sur le montant versé : il manque une partie du remboursement de ma facture de soins dentaires. Je me réserve le droit de saisir qui de droit.,Montant remboursé contesté,Normale
+RT0712,2025-11-24,M10,bonjour. mon remboursement traîne depuis 14 mois. j'ai avance les frais de consultation et j'en ai besoin. je suis sans ressources.,Délai de remboursement,Haute
+RT0713,2026-08-25,M08,"Madame, Monsieur, On m'a notifié un rejet de mon dossier de radiologie sans aucune explication valable. Par ailleurs, aucune nouvelle de mon dossier maladie depuis 4 mois, malgré 3 relances au guichet. Je me réserve le droit de saisir qui de droit.",Refus de prise en charge,Normale
+RT0714,2026-04-08,M05,"bonjour, dossier n°68228 rejeté pour pièce manquante alors que l'ordonnance était jointe. je demande le réexamen de ma demande.",Refus de prise en charge,Normale
+RT0715,2026-04-16,M09,bonjour !! j'ai déposé mon dossier de consultation il y a 14 mois et je n'ai toujours rien reçu !! j'attends une réponse rapide !!,Délai de remboursement,Haute
+RT0716,2025-10-22,M08,"dossier de analyses de laboratoire déposé le mois de mars, toujours pas de virement !! combien de temps faut-il encore attendre ? merci de faire le nécessaire !!",Délai de remboursement,Haute
+RT0717,2026-03-20,CAR,"Madame, Monsieur, Je conteste le salaire de référence retenu pour le calcul de ma pension de retraite. Par ailleurs, toujours sans pension 8 mois après mon départ à la retraite. je n'ai plus de revenu. Cordialement.",Montant de pension contesté,Normale
+RT0718,2026-07-31,CAR,"Dossier de retraite déposé depuis 3 mois, on me dit toujours qu'il est en cours de traitement.",Retard de liquidation de pension,Normale
+RT0719,2025-10-31,M10,"madame, monsieur, remboursement de 240 dh seulement sur une facture de 1200 dh : je demande le détail du calcul. je suis une personne âgée et malade. merci de faire le nécessaire.",Montant remboursé contesté,Haute
+RT0720,2026-06-20,M02,"bonjour. aucune nouvelle de mon dossier maladie depuis 3 mois, malgré 3 relances au guichet. par ailleurs, le montant remboursé pour ma pharmacie est très inférieur à ce que prévoit le barème. j'attends une réponse rapide.",Délai de remboursement,Normale
+RT0721,2026-08-13,M05,"A qui de droit, J'ai depose mon dossier n°58632 de analyses de laboratoire il y a 6 mois et je n'ai toujours rien recu !!",Délai de remboursement,Normale
+RT0722,2026-04-18,M02,bonjour !! cela fait 3 mois que j'attends le remboursement de mes frais de analyses de laboratoire !! personne ne me repond !! je suis une personne âgee et malade !! je me reserve le droit de saisir qui de droit !!,Délai de remboursement,Haute
+RT0723,2025-10-19,M07,Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Je me reserve le droit de saisir qui de droit.,Défaut d'information,Normale
+RT0724,2026-04-10,M08,URGENT. J'ai payé 2500 DH pour analyses de laboratoire et on ne m'a remboursé que 500 DH. Le taux appliqué n'est pas le bon.,Montant remboursé contesté,Normale
+RT0725,2025-12-23,M02,URGENT !! Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations !! Merci de faire le nécessaire !!,Défaut d'information,Normale
+RT0726,2025-10-28,CAR,"madame, monsieur, ma pension n'a pas été versée ce mois-ci, sans aucun préavis. je suis sans ressources. je me réserve le droit de saisir qui de droit.",Pension suspendue,Haute
+RT0727,2026-06-15,M03,Aucune reponse a mes 2 courriers. Je demande simplement un releve de mes droits.,Défaut d'information,Normale
+RT0728,2026-02-28,M08,"Bonjour, J'ai déposé mon dossier n°12503 de analyses de laboratoire il y a 4 mois et je n'ai toujours rien reçu. Merci.",Délai de remboursement,Normale
+RT0729,2026-01-28,CAR,"Madame, Monsieur, Ma demande de pension de réversion après le décès de mon époux est en instance depuis 5 mois. Je me réserve le droit de saisir qui de droit.",Retard de liquidation de pension,Normale
+RT0730,2026-09-22,CAR,"Bonjour, Dossier de retraite déposé depuis 8 semaines, on me dit toujours qu'il est en cours de traitement.",Retard de liquidation de pension,Normale
+RT0731,2026-01-25,M09,refus d'accord préalable pour chirurgie : je ne comprends pas cette décision.,Refus de prise en charge,Normale
+RT0732,2026-06-11,CAR,"Bonjour, Ma pension n'a pas été versée ce mois-ci, sans aucun préavis. Merci.",Pension suspendue,Normale
+RT0733,2026-03-17,M04,"Madame, Monsieur, Refus d'accord préalable pour radiologie : je ne comprends pas cette décision. Cordialement.",Refus de prise en charge,Normale
+RT0734,2026-04-05,M01,Impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier. Je me réserve le droit de saisir qui de droit.,Défaut d'information,Normale
+RT0735,2026-06-05,M09,Cela fait 4 mois que j'attends le remboursement de mes frais de soins dentaires. Personne ne me répond.,Délai de remboursement,Normale
+RT0736,2026-01-02,CAR,bonjour. le paiement de ma pension est suspendu depuis 10 mois alors que j'ai envoyé mon certificat de vie.,Pension suspendue,Haute
+RT0737,2026-07-13,CAR,"Bonjour, Pension bloquée depuis mars : la banque dit n'avoir rien reçu de la caisse. Je me réserve le droit de saisir qui de droit.",Pension suspendue,Haute
+RT0738,2026-05-26,CAR,"ma mère, âgée, ne reçoit plus sa pension depuis 10 semaines !! elle ne peut pas se déplacer pour le contrôle de vie !! je suis une personne âgée et malade !! merci de faire le nécessaire !!",Pension suspendue,Haute
+RT0739,2025-10-18,CAR,bonjour. aucune réponse à mes 4 courriers. je demande simplement un relevé de mes droits. je vous prie d'intervenir.,Défaut d'information,Normale
+RT0740,2026-06-25,M04,URGENT. J'ai payé 1200 DH pour pharmacie et on ne m'a remboursé que 540 DH. Le taux appliqué n'est pas le bon. Cordialement.,Montant remboursé contesté,Normale
+RT0741,2025-11-04,CAR,bonjour. la pension qu'on me verse est inférieure à l'estimation que la caisse m'avait remise.,Montant de pension contesté,Normale
+RT0742,2026-04-20,M10,"URGENT !! Dossier de analyses de laboratoire déposé le mois de novembre, toujours pas de virement !! Combien de temps faut-il encore attendre ? Par ailleurs, ma demande de prise en charge pour une analyses de laboratoire a été refusée au motif que l'acte ne serait pas couvert !! je conteste !!",Délai de remboursement,Normale
+RT0743,2026-07-29,M04,Mon remboursement traîne depuis 3 mois. J'ai avancé les frais de consultation et j'en ai besoin. J'ai dû emprunter pour payer. Merci.,Délai de remboursement,Haute
+RT0744,2026-06-15,CAR,"a qui de droit, le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. merci.",Défaut d'information,Normale
+RT0745,2026-05-16,CAR,"Madame, Monsieur, Ma pension a ete calculee sur 30 annees alors que j'ai cotise plus longtemps. Je demande un recalcul. Par ailleurs, j'ai depose ma demande de pension de retraite il y a 5 semaines et elle n'est toujours pas liquidee.",Montant de pension contesté,Normale
+RT0746,2026-03-19,M02,"Madame, Monsieur, Impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier. Merci.",Défaut d'information,Normale
+RT0747,2026-06-11,M07,URGENT. Le montant remboursé pour ma analyses de laboratoire est très inférieur à ce que prévoit le barème.,Montant remboursé contesté,Normale
+RT0748,2026-04-09,M02,"bonjour, j'ai payé 1200 dh pour optique et on ne m'a remboursé que 540 dh. le taux appliqué n'est pas le bon. par ailleurs, aucune réponse à mes 3 courriers. je demande simplement un relevé de mes droits.",Montant remboursé contesté,Normale
+RT0749,2026-02-13,CAR,"Bonjour, Ma mere, âgee, ne recoit plus sa pension depuis 10 mois. Elle ne peut pas se deplacer pour le contrôle de vie. J'ai dû emprunter pour payer. Cordialement.",Pension suspendue,Haute
+RT0750,2026-03-18,M05,"Madame, Monsieur, J'ai depose mon dossier de optique il y a 14 mois et je n'ai toujours rien recu. Je vous prie d'intervenir.",Délai de remboursement,Haute
+RT0751,2026-02-12,M04,"A qui de droit, Dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. Je demande le réexamen de ma demande. Merci.",Refus de prise en charge,Normale
+RT0752,2026-07-01,CAR,"dossier de retraite déposé depuis 8 mois, on me dit toujours qu'il est en cours de traitement !! je vous prie d'intervenir !!",Retard de liquidation de pension,Haute
+RT0753,2025-11-15,M03,"Bonjour, Ma demande de prise en charge pour une pharmacie a été refusée au motif que l'acte ne serait pas couvert. Je conteste. Par ailleurs, impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier. Cordialement.",Refus de prise en charge,Normale
+RT0754,2026-07-19,CAR,"Dossier de retraite depose depuis 10 mois, on me dit toujours qu'il est en cours de traitement. J'attends une reponse rapide.",Retard de liquidation de pension,Haute
+RT0755,2026-03-19,M06,Bonjour. Le montant rembourse pour ma radiologie est tres inferieur a ce que prevoit le bareme. Je suis une personne âgee et malade.,Montant remboursé contesté,Haute
+RT0756,2026-09-03,M09,Aucune réponse à mes 2 courriers !! Je demande simplement un relevé de mes droits !! Merci !!,Défaut d'information,Normale
+RT0757,2026-09-08,M02,"URGENT. Aucune nouvelle de mon dossier maladie depuis 6 mois, malgré 2 relances au guichet. Par ailleurs, dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. je demande le réexamen de ma demande.",Délai de remboursement,Normale
+RT0758,2025-12-29,M10,"a qui de droit, cela fait 6 mois que j'attends le remboursement de mes frais de analyses de laboratoire !! personne ne me répond !! je suis hospitalisé et je ne peux plus payer mes soins !! je vous prie d'intervenir !!",Délai de remboursement,Haute
+RT0759,2026-05-27,M05,"urgent. erreur sur le montant versé : il manque une partie du remboursement de ma facture de analyses de laboratoire. par ailleurs, ma demande de prise en charge pour une analyses de laboratoire a été refusée au motif que l'acte ne serait pas couvert. je conteste. merci.",Montant remboursé contesté,Normale
+RT0760,2026-05-27,M06,"Dossier de consultation déposé le mois de novembre, toujours pas de virement. Combien de temps faut-il encore attendre ? J'attends une réponse rapide.",Délai de remboursement,Normale
+RT0761,2026-09-18,M09,"Bonjour, J'ai payé 15000 DH pour optique et on ne m'a remboursé que 4500 DH. Le taux appliqué n'est pas le bon.",Montant remboursé contesté,Normale
+RT0762,2026-05-03,CAR,Bonjour. Toujours sans pension 14 semaines après mon départ à la retraite. Je n'ai plus de revenu. Je me réserve le droit de saisir qui de droit.,Retard de liquidation de pension,Normale
+RT0763,2026-06-21,CAR,Le paiement de ma pension est suspendu depuis 3 semaines alors que j'ai envoye mon certificat de vie.,Pension suspendue,Normale
+RT0764,2026-02-17,M05,"Bonjour, Cela fait 10 mois que j'attends le remboursement de mes frais de radiologie. Personne ne me repond. Par ailleurs, j'ai paye 800 dh pour radiologie et on ne m'a rembourse que 240 dh. le taux applique n'est pas le bon. Cordialement.",Délai de remboursement,Haute
+RT0765,2026-02-16,M06,"bonjour, ma demande de prise en charge pour une soins dentaires a été refusée au motif que l'acte ne serait pas couvert. je conteste.",Refus de prise en charge,Normale
+RT0766,2025-11-06,M09,"Bonjour. Aucune nouvelle de mon dossier maladie depuis 8 mois, malgré 4 relances au guichet. Cordialement.",Délai de remboursement,Haute
+RT0767,2026-03-05,M06,Bonjour. Impossible de joindre qui que ce soit au telephone pour connaître l'etat de mon dossier.,Défaut d'information,Normale
+RT0768,2025-12-16,M10,"Bonjour, Personne n'a su m'expliquer quelles pieces fournir. On m'a fait revenir 4 fois. Merci de faire le necessaire.",Défaut d'information,Normale
+RT0769,2026-04-29,CAR,"Bonjour, Des périodes de travail n'ont pas été prises en compte dans ma pension : il manque plusieurs années validées. Je vous prie d'intervenir.",Montant de pension contesté,Normale
+RT0770,2026-07-27,CAR,"Bonjour. Ma mère, âgée, ne reçoit plus sa pension depuis 10 mois. Elle ne peut pas se déplacer pour le contrôle de vie. Je me réserve le droit de saisir qui de droit.",Pension suspendue,Haute
+RT0771,2026-02-02,M10,"on m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour chirurgie. par ailleurs, le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. cordialement.",Montant remboursé contesté,Normale
+RT0772,2025-12-15,M10,"Bonjour, Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Merci.",Défaut d'information,Normale
+RT0773,2025-11-23,M05,Bonjour. Le montant remboursé pour ma consultation est très inférieur à ce que prévoit le barème. Cordialement.,Montant remboursé contesté,Normale
+RT0774,2025-10-07,M09,"Madame, Monsieur, Je n'ai jamais recu ma carte d'adherent ni le reglement de la mutuelle. J'ai dû emprunter pour payer. J'attends une reponse rapide.",Défaut d'information,Haute
+RT0775,2026-02-17,M09,j'ai déposé mon dossier de hospitalisation il y a 14 semaines et je n'ai toujours rien reçu.,Délai de remboursement,Normale
+RT0776,2026-06-06,CAR,ma demande de pension de reversion apres le deces de mon epoux est en instance depuis 10 mois. merci.,Retard de liquidation de pension,Haute
+RT0777,2026-09-20,M05,Aucune reponse a mes 4 courriers. Je demande simplement un releve de mes droits. Je suis une personne âgee et malade.,Défaut d'information,Haute
+RT0778,2026-02-04,CAR,"Bonjour, Je suis à la retraite depuis mars et je n'ai encore touché aucune pension. Mon dossier est complet. Par ailleurs, ma mère, âgée, ne reçoit plus sa pension depuis 4 mois. elle ne peut pas se déplacer pour le contrôle de vie. J'ai dû emprunter pour payer.",Retard de liquidation de pension,Haute
+RT0779,2025-12-20,M01,"Bonjour. Aucune nouvelle de mon dossier maladie depuis 8 mois, malgré 2 relances au guichet. J'attends une réponse rapide.",Délai de remboursement,Haute
+RT0780,2026-06-03,M03,urgent. impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier. merci de faire le nécessaire.,Défaut d'information,Normale
+RT0781,2026-02-24,M02,Le montant remboursé pour ma optique est très inférieur à ce que prévoit le barème. Merci de faire le nécessaire.,Montant remboursé contesté,Normale
+RT0782,2026-09-07,M03,"urgent. on m'a notifié un rejet de mon dossier de analyses de laboratoire sans aucune explication valable. par ailleurs, on m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour analyses de laboratoire.",Refus de prise en charge,Normale
+RT0783,2026-04-21,M04,"A qui de droit, Mon remboursement traîne depuis 5 semaines. J'ai avancé les frais de consultation et j'en ai besoin. Par ailleurs, impossible de joindre qui que ce soit au téléphone pour connaître l'état de mon dossier. Merci de faire le nécessaire.",Délai de remboursement,Normale
+RT0784,2025-10-15,CAR,urgent. des périodes de travail n'ont pas été prises en compte dans ma pension : il manque plusieurs années validées. merci.,Montant de pension contesté,Normale
+RT0785,2026-06-26,M02,"bonjour, cela fait 6 mois que j'attends le remboursement de mes frais de analyses de laboratoire. personne ne me répond. je vous prie d'intervenir.",Délai de remboursement,Normale
+RT0786,2026-09-22,M06,"bonjour, on m'a appliqué un taux de rembst plus bas que celui de mon contrat pour consultation. merci de faire le nécessaire.",Montant remboursé contesté,Normale
+RT0787,2025-10-12,M04,"Madame, Monsieur, J'ai déposé mon dossier n°94126 de soins dentaires il y a 5 mois et je n'ai toujours rien reçu. Merci.",Délai de remboursement,Normale
+RT0788,2026-09-09,CAR,"Bonjour, Dossier de retraite déposé depuis 4 semaines, on me dit toujours qu'il est en cours de traitement. Je me réserve le droit de saisir qui de droit.",Retard de liquidation de pension,Normale
+RT0789,2025-12-06,M06,"a qui de droit, j'ai payé 450 dh pour pharmacie et on ne m'a remboursé que 90 dh. le taux appliqué n'est pas le bon.",Montant remboursé contesté,Normale
+RT0790,2026-07-04,CAR,"Le paiement de ma pension est suspendu depuis 10 semaines alors que j'ai envoyé mon certificat de vie. Par ailleurs, la pension qu'on me verse est inférieure à l'estimation que la caisse m'avait remise. Je suis hospitalisé et je ne peux plus payer mes soins. J'attends une réponse rapide.",Pension suspendue,Haute
+RT0791,2025-10-22,M04,"madame, monsieur, le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. merci de faire le necessaire.",Défaut d'information,Normale
+RT0792,2026-09-04,CAR,"Madame, Monsieur, Le paiement de ma pension est suspendu depuis 10 mois alors que j'ai envoye mon certificat de vie. Par ailleurs, je conteste le salaire de reference retenu pour le calcul de ma pension de retraite. Je me reserve le droit de saisir qui de droit.",Pension suspendue,Haute
+RT0793,2026-02-08,M06,Refus d'accord préalable pour hospitalisation : je ne comprends pas cette décision. Merci.,Refus de prise en charge,Normale
+RT0794,2025-11-05,CAR,"A qui de droit, Toujours sans pension 5 mois après mon départ à la retraite. Je n'ai plus de revenu. J'attends une réponse rapide.",Retard de liquidation de pension,Normale
+RT0795,2025-10-28,M02,"urgent. dossier de pharmacie depose le mois de septembre, toujours pas de virement. combien de temps faut-il encore attendre ?",Délai de remboursement,Normale
+RT0796,2026-02-11,CAR,"Bonjour, Toujours sans pension 3 semaines après mon départ à la retraite. Je n'ai plus de revenu.",Retard de liquidation de pension,Normale
+RT0797,2025-11-12,M02,"Madame, Monsieur, La mutuelle refuse de prendre en charge mon chirurgie alors que j'ai fourni toutes les pieces !! Merci de faire le necessaire !!",Refus de prise en charge,Normale
+RT0798,2026-02-28,M07,"madame, monsieur, le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. j'attends une réponse rapide.",Défaut d'information,Normale
+RT0799,2026-01-06,CAR,Bonjour. J'ai déposé ma demande de pension de retraite il y a 14 semaines et elle n'est toujours pas liquidée. Je me réserve le droit de saisir qui de droit.,Retard de liquidation de pension,Normale
+RT0800,2026-01-13,M04,"Madame, Monsieur, Mon remboursement traîne depuis 14 mois. J'ai avancé les frais de radiologie et j'en ai besoin. Merci de faire le nécessaire.",Délai de remboursement,Haute
+RT0801,2026-03-15,M03,mon remboursement traîne depuis 6 semaines. j'ai avancé les frais de analyses de laboratoire et j'en ai besoin. cordialement.,Délai de remboursement,Normale
+RT0802,2026-02-07,M10,"Madame, Monsieur, Cela fait 14 mois que j'attends le remboursement de mes frais de optique. Personne ne me répond. Merci.",Délai de remboursement,Haute
+RT0803,2026-04-11,M09,"A qui de droit, Dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. Je demande le réexamen de ma demande. Je vous prie d'intervenir.",Refus de prise en charge,Normale
+RT0804,2026-02-21,M08,Le montant rembourse pour ma soins dentaires est tres inferieur a ce que prevoit le bareme.,Montant remboursé contesté,Normale
+RT0805,2025-10-03,CAR,"Bonjour. J'ai déposé ma demande de pension de retraite il y a 6 semaines et elle n'est toujours pas liquidée. Par ailleurs, on a arrêté de me verser ma retraite. on me réclame un certificat de vie que j'ai déjà déposé. Je vous prie d'intervenir.",Retard de liquidation de pension,Normale
+RT0806,2025-10-11,CAR,j'ai déposé ma demande de pension de retraite il y a 6 mois et elle n'est toujours pas liquidée. merci de faire le nécessaire.,Retard de liquidation de pension,Normale
+RT0807,2026-03-13,M01,Bonjour. Mon remboursement traîne depuis 3 semaines. J'ai avancé les frais de radiologie et j'en ai besoin. Je me réserve le droit de saisir qui de droit.,Délai de remboursement,Normale
+RT0808,2025-10-05,CAR,"a qui de droit, pension bloquée depuis juin : la banque dit n'avoir rien reçu de la caisse. je suis une personne âgée et malade. cordialement.",Pension suspendue,Haute
+RT0809,2026-03-05,M01,"Madame, Monsieur, Cela fait 8 semaines que j'attends le remboursement de mes frais de hospitalisation. Personne ne me répond. Je me réserve le droit de saisir qui de droit.",Délai de remboursement,Normale
+RT0810,2026-07-08,M10,"madame, monsieur, on m'a notifie un rejet de mon dossier de hospitalisation sans aucune explication valable. par ailleurs, cela fait 4 semaines que j'attends le remboursement de mes frais de hospitalisation. personne ne me repond.",Refus de prise en charge,Normale
+RT0811,2026-05-31,M03,URGENT. J'ai déposé mon dossier de analyses de laboratoire il y a 8 mois et je n'ai toujours rien reçu. J'attends une réponse rapide.,Délai de remboursement,Haute
+RT0812,2026-09-21,M08,"bonjour, je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle.",Défaut d'information,Normale
+RT0813,2026-08-24,M06,"Bonjour, Aucune réponse à mes 2 courriers. Je demande simplement un relevé de mes droits.",Défaut d'information,Normale
+RT0814,2025-10-18,M01,"Bonjour, J'ai depose mon dossier de analyses de laboratoire il y a 5 mois et je n'ai toujours rien recu. Merci de faire le necessaire.",Délai de remboursement,Normale
+RT0815,2026-03-12,M04,"Madame, Monsieur, On m'a notifie un rejet de mon dossier de optique sans aucune explication valable. J'attends une reponse rapide.",Refus de prise en charge,Normale
+RT0816,2026-01-24,CAR,"A qui de droit, Toujours sans pension 8 mois après mon départ à la retraite. Je n'ai plus de revenu. J'attends une réponse rapide.",Retard de liquidation de pension,Haute
+RT0817,2025-10-23,M02,"A qui de droit, Aucune nouvelle de mon dossier n°99089 maladie depuis 8 mois, malgré 4 relances au guichet. Cordialement.",Délai de remboursement,Haute
+RT0818,2026-05-13,CAR,"A qui de droit, Le montant de ma pension ne correspond pas à mes 25 années de cotisation !! Merci de faire le nécessaire !!",Montant de pension contesté,Normale
+RT0819,2026-01-04,CAR,"a qui de droit, ma pension n'a pas été versée ce mois-ci, sans aucun préavis. merci.",Pension suspendue,Normale
+RT0820,2026-07-26,CAR,"a qui de droit, je suis à la retraite depuis septembre et je n'ai encore touché aucune pension. mon dossier est complet.",Retard de liquidation de pension,Normale
+RT0821,2025-10-09,M03,"Madame, Monsieur, Dossier rejeté pour pièce manquante alors que l'ordonnance était jointe. Je demande le réexamen de ma demande.",Refus de prise en charge,Normale
+RT0822,2026-05-26,CAR,urgent !! je conteste le salaire de référence retenu pour le calcul de ma pension de retraite !! merci !!,Montant de pension contesté,Normale
+RT0823,2026-06-06,M09,"a qui de droit, le montant remboursé pour ma pharmacie est très inférieur à ce que prévoit le barème. par ailleurs, mon remboursement traîne depuis 6 semaines. j'ai avancé les frais de pharmacie et j'en ai besoin. je me réserve le droit de saisir qui de droit.",Montant remboursé contesté,Normale
+RT0824,2026-01-08,M02,"Madame, Monsieur, Aucune nouvelle de mon dossier maladie depuis 8 mois, malgré 4 relances au guichet !! Par ailleurs, le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations !! Merci de faire le nécessaire !!",Délai de remboursement,Haute
+RT0825,2026-07-15,M08,"Madame, Monsieur, J'ai déposé mon dossier n°51305 de radiologie il y a 6 mois et je n'ai toujours rien reçu. Cordialement.",Délai de remboursement,Normale
+RT0826,2026-02-07,M04,Bonjour !! On m'a notifié un rejet de mon dossier de consultation sans aucune explication valable !! Je suis une personne âgée et malade !! J'attends une réponse rapide !!,Refus de prise en charge,Haute
+RT0827,2026-07-31,CAR,"Bonjour. Ma mère, âgée, ne reçoit plus sa pension depuis 8 semaines. Elle ne peut pas se déplacer pour le contrôle de vie.",Pension suspendue,Normale
+RT0828,2026-06-26,M06,"Bonjour. Aucune réponse à mes 4 courriers. Je demande simplement un relevé de mes droits. Par ailleurs, le montant remboursé pour ma analyses de laboratoire est très inférieur à ce que prévoit le barème. J'attends une réponse rapide.",Défaut d'information,Normale
+RT0829,2025-12-04,M01,"le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations !! par ailleurs, on m'a notifié un rejet de mon dossier n°83638 de analyses de laboratoire sans aucune explication valable !!",Défaut d'information,Normale
+RT0830,2025-11-07,M03,URGENT. Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. J'attends une reponse rapide.,Défaut d'information,Normale
+RT0831,2026-02-03,CAR,Je conteste le salaire de reference retenu pour le calcul de ma pension de retraite. Je me reserve le droit de saisir qui de droit.,Montant de pension contesté,Normale
+RT0832,2025-12-03,M07,Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. J'attends une reponse rapide.,Défaut d'information,Normale
+RT0833,2026-03-18,M08,"bonjour, on m'a notifié un rejet de mon dossier n°58375 de analyses de laboratoire sans aucune explication valable. je suis une personne âgée et malade. merci de faire le nécessaire.",Refus de prise en charge,Haute
+RT0834,2026-04-25,M05,"bonjour. aucune nouvelle de mon dossier maladie depuis 8 semaines, malgré 5 relances au guichet. merci.",Délai de remboursement,Normale
+RT0835,2025-11-09,M08,"Bonjour, On m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour analyses de laboratoire.",Montant remboursé contesté,Normale
+RT0836,2026-07-03,CAR,"A qui de droit, Je conteste le salaire de référence retenu pour le calcul de ma pension de retraite. Je suis une personne âgée et malade. Je vous prie d'intervenir.",Montant de pension contesté,Haute
+RT0837,2026-01-07,M06,"A qui de droit, Aucune réponse à mes 5 courriers !! Je demande simplement un relevé de mes droits !!",Défaut d'information,Normale
+RT0838,2026-05-12,CAR,Je conteste le salaire de reference retenu pour le calcul de ma pension de retraite.,Montant de pension contesté,Normale
+RT0839,2026-09-06,CAR,bonjour. j'ai déposé ma demande de pension de retraite il y a 14 mois et elle n'est toujours pas liquidée. je vous prie d'intervenir.,Retard de liquidation de pension,Haute
+RT0840,2025-12-24,CAR,J'ai déposé ma demande de pension de retraite il y a 10 mois et elle n'est toujours pas liquidée.,Retard de liquidation de pension,Haute
+RT0841,2026-02-27,M03,"A qui de droit, J'ai déposé mon dossier de analyses de laboratoire il y a 4 mois et je n'ai toujours rien reçu. J'ai dû emprunter pour payer. Je me réserve le droit de saisir qui de droit.",Délai de remboursement,Haute
+RT0842,2026-06-17,CAR,"le montant de ma pension ne correspond pas à mes 21 années de cotisation. par ailleurs, ma demande de pension de réversion après le décès de mon époux est en instance depuis 5 mois. je suis une personne âgée et malade. je vous prie d'intervenir.",Montant de pension contesté,Haute
+RT0843,2026-01-05,CAR,"ma mère, âgée, ne reçoit plus sa pension depuis 3 mois. elle ne peut pas se déplacer pour le contrôle de vie. cordialement.",Pension suspendue,Normale
+RT0844,2026-02-01,M04,ma demande de prise en charge pour une chirurgie a été refusée au motif que l'acte ne serait pas couvert. je conteste. je vous prie d'intervenir.,Refus de prise en charge,Normale
+RT0845,2025-12-02,M09,"Bonjour, On m'a notifié un rejet de mon dossier de hospitalisation sans aucune explication valable. Je vous prie d'intervenir.",Refus de prise en charge,Normale
+RT0846,2026-03-14,M05,Le montant remboursé pour ma analyses de laboratoire est très inférieur à ce que prévoit le barème. Merci.,Montant remboursé contesté,Normale
+RT0847,2026-02-08,M08,"bonjour, aucune nouvelle de mon dossier maladie depuis 10 mois, malgré 5 relances au guichet. merci de faire le nécessaire.",Délai de remboursement,Haute
+RT0848,2025-12-08,CAR,"A qui de droit, Aucune reponse a mes 2 courriers. Je demande simplement un releve de mes droits.",Défaut d'information,Normale
+RT0849,2026-06-28,CAR,Bonjour. Toujours sans pension 14 mois après mon départ à la retraite. Je n'ai plus de revenu. Je vous prie d'intervenir.,Retard de liquidation de pension,Haute
+RT0850,2026-07-16,CAR,"Bonjour. Dossier de retraite déposé depuis 6 mois, on me dit toujours qu'il est en cours de traitement. Je vous prie d'intervenir.",Retard de liquidation de pension,Normale
+RT0851,2025-12-18,M04,Je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle. Je me réserve le droit de saisir qui de droit.,Défaut d'information,Normale
+RT0852,2026-09-17,M08,"Bonjour, Aucune nouvelle de mon dossier maladie depuis 3 mois, malgré 4 relances au guichet.",Délai de remboursement,Normale
+RT0853,2026-07-09,CAR,URGENT. Je conteste le salaire de reference retenu pour le calcul de ma pension de retraite. Cordialement.,Montant de pension contesté,Normale
+RT0854,2026-08-09,M01,"Madame, Monsieur, On m'a notifié un rejet de mon dossier de optique sans aucune explication valable. Cordialement.",Refus de prise en charge,Normale
+RT0855,2025-12-12,M03,"URGENT. Dossier de analyses de laboratoire déposé le mois de novembre, toujours pas de virement. Combien de temps faut-il encore attendre ? Cordialement.",Délai de remboursement,Haute
+RT0856,2025-12-12,M09,URGENT. On m'a notifie un rejet de mon dossier de optique sans aucune explication valable. Merci.,Refus de prise en charge,Normale
+RT0857,2026-07-22,M09,On m'a applique un taux de remboursement plus bas que celui de mon contrat pour analyses de laboratoire. Je vous prie d'intervenir.,Montant remboursé contesté,Normale
+RT0858,2025-11-25,M03,"J'ai payé 1200 DH pour analyses de laboratoire et on ne m'a remboursé que 540 DH. Le taux appliqué n'est pas le bon. Par ailleurs, mon remboursement traîne depuis 10 semaines. j'ai avancé les frais de analyses de laboratoire et j'en ai besoin. Merci de faire le nécessaire.",Montant remboursé contesté,Normale
+RT0859,2026-05-22,M08,"Madame, Monsieur, Erreur sur le montant verse : il manque une partie du remboursement de ma facture de chirurgie. Par ailleurs, on m'a notifie un rejet de mon dossier de chirurgie sans aucune explication valable. Je vous prie d'intervenir.",Montant remboursé contesté,Normale
+RT0860,2026-05-18,CAR,"Madame, Monsieur, Dossier de retraite depose depuis 8 mois, on me dit toujours qu'il est en cours de traitement. Par ailleurs, la pension qu'on me verse est inferieure a l'estimation que la caisse m'avait remise. Je vous prie d'intervenir.",Retard de liquidation de pension,Haute
+RT0861,2026-06-22,CAR,Je conteste le salaire de reference retenu pour le calcul de ma pension de retraite. Je vous prie d'intervenir.,Montant de pension contesté,Normale
+RT0862,2026-01-07,M01,"Bonjour, Mon remboursement traîne depuis 5 mois !! J'ai avancé les frais de optique et j'en ai besoin !! Merci !!",Délai de remboursement,Normale
+RT0863,2026-07-04,M05,"URGENT. Aucune nouvelle de mon dossier maladie depuis 6 mois, malgré 4 relances au guichet. Par ailleurs, remboursement de 240 dh seulement sur une facture de 800 dh : je demande le détail du calcul.",Délai de remboursement,Normale
+RT0864,2026-05-23,M08,"bonjour !! on m'a notifie un rejet de mon dossier de chirurgie sans aucune explication valable !! par ailleurs, le montant rembourse pour ma chirurgie est tres inferieur a ce que prevoit le bareme !! merci de faire le necessaire !!",Refus de prise en charge,Normale
+RT0865,2026-06-26,M10,URGENT. On m'a appliqué un taux de rembst plus bas que celui de mon contrat pour chirurgie. Je vous prie d'intervenir.,Montant remboursé contesté,Normale
+RT0866,2026-09-19,M04,URGENT. Erreur sur le montant versé : il manque une partie du remboursement de ma facture de analyses de laboratoire. Cordialement.,Montant remboursé contesté,Normale
+RT0867,2026-03-13,M01,"Bonjour, La mutuelle refuse de prendre en charge mon pharmacie alors que j'ai fourni toutes les pieces. J'ai dû emprunter pour payer. Cordialement.",Refus de prise en charge,Haute
+RT0868,2026-06-04,CAR,ma demande de pension de réversion après le décès de mon époux est en instance depuis 10 mois. merci de faire le nécessaire.,Retard de liquidation de pension,Haute
+RT0869,2026-07-24,M10,Impossible de joindre qui que ce soit au telephone pour connaître l'etat de mon dossier !! Je suis une personne âgee et malade !! Je vous prie d'intervenir !!,Défaut d'information,Haute
+RT0870,2025-12-20,M04,Aucune réponse à mes 2 courriers. Je demande simplement un relevé de mes droits. Merci de faire le nécessaire.,Défaut d'information,Normale
+RT0871,2025-10-09,M06,"Madame, Monsieur, Cela fait 3 mois que j'attends le remboursement de mes frais de analyses de laboratoire !! Personne ne me repond !! J'attends une reponse rapide !!",Délai de remboursement,Normale
+RT0872,2026-05-19,M05,on m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour pharmacie. cordialement.,Montant remboursé contesté,Normale
+RT0873,2025-12-15,CAR,Le paiement de ma pension est suspendu depuis 4 mois alors que j'ai envoye mon certificat de vie. Merci.,Pension suspendue,Normale
+RT0874,2025-10-12,CAR,"Bonjour, Ma pension a été calculée sur 21 années alors que j'ai cotisé plus longtemps. Je demande un recalcul. Cordialement.",Montant de pension contesté,Normale
+RT0875,2026-04-24,M09,"Bonjour, Aucune nouvelle de mon dossier maladie depuis 14 mois, malgré 5 relances au guichet. Par ailleurs, le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Merci de faire le nécessaire.",Délai de remboursement,Haute
+RT0876,2026-04-18,M07,"Madame, Monsieur, Le montant remboursé pour ma optique est très inférieur à ce que prévoit le barème. Je vous prie d'intervenir.",Montant remboursé contesté,Normale
+RT0877,2025-12-13,M08,"a qui de droit, cela fait 4 mois que j'attends le remboursement de mes frais de analyses de laboratoire. personne ne me répond.",Délai de remboursement,Normale
+RT0878,2025-12-06,M08,On m'a appliqué un taux de remboursement plus bas que celui de mon contrat pour consultation. Cordialement.,Montant remboursé contesté,Normale
+RT0879,2026-02-02,M02,"a qui de droit, erreur sur le montant versé : il manque une partie du remboursement de ma facture de radiologie. par ailleurs, cela fait 14 semaines que j'attends le remboursement de mes frais de radiologie. personne ne me répond. j'attends une réponse rapide.",Montant remboursé contesté,Normale
+RT0880,2026-07-16,CAR,URGENT. Ma demande de pension de réversion après le décès de mon époux est en instance depuis 5 mois.,Retard de liquidation de pension,Normale
+RT0881,2026-02-24,CAR,"Dossier de retraite déposé depuis 14 semaines, on me dit toujours qu'il est en cours de traitement. Merci de faire le nécessaire.",Retard de liquidation de pension,Normale
+RT0882,2026-03-11,M10,"A qui de droit, Erreur sur le montant verse : il manque une partie du remboursement de ma facture de chirurgie.",Montant remboursé contesté,Normale
+RT0883,2026-01-22,CAR,URGENT. Le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. Merci de faire le necessaire.,Défaut d'information,Normale
+RT0884,2025-12-27,M05,URGENT !! Je n'ai jamais reçu ma carte d'adhérent ni le règlement de la mutuelle !! J'attends une réponse rapide !!,Défaut d'information,Normale
+RT0885,2026-03-31,CAR,J'ai depose ma demande de pension de retraite il y a 6 mois et elle n'est toujours pas liquidee. J'ai dû emprunter pour payer. Je vous prie d'intervenir.,Retard de liquidation de pension,Haute
+RT0886,2025-11-26,M04,Aucune réponse à mes 2 courriers. Je demande simplement un relevé de mes droits.,Défaut d'information,Normale
+RT0887,2026-05-08,CAR,"A qui de droit, Le montant de ma pension ne correspond pas a mes 27 annees de cotisation. J'attends une reponse rapide.",Montant de pension contesté,Normale
+RT0888,2026-07-10,CAR,URGENT !! Je conteste le salaire de référence retenu pour le calcul de ma pension de retraite !! Je vous prie d'intervenir !!,Montant de pension contesté,Normale
+RT0889,2026-05-13,M08,"Bonjour, Ma demande de prise en charge pour une soins dentaires a été refusée au motif que l'acte ne serait pas couvert. Je conteste. J'attends une réponse rapide.",Refus de prise en charge,Normale
+RT0890,2026-06-01,CAR,toujours sans pension 4 semaines après mon départ à la retraite. je n'ai plus de revenu. j'attends une réponse rapide.,Retard de liquidation de pension,Normale
+RT0891,2026-08-07,CAR,Je conteste le salaire de référence retenu pour le calcul de ma pension de retraite. Je vous prie d'intervenir.,Montant de pension contesté,Normale
+RT0892,2026-05-17,M04,"A qui de droit, J'ai payé 1200 DH pour soins dentaires et on ne m'a remboursé que 360 DH. Le taux appliqué n'est pas le bon. Je me réserve le droit de saisir qui de droit.",Montant remboursé contesté,Normale
+RT0893,2025-12-14,M07,"Le montant remboursé pour ma radiologie est très inférieur à ce que prévoit le barème. Par ailleurs, aucune nouvelle de mon dossier maladie depuis 5 semaines, malgré 2 relances au guichet. Merci de faire le nécessaire.",Montant remboursé contesté,Normale
+RT0894,2026-03-19,M07,urgent. le site ne fonctionne pas et l'agence ne donne aucune information sur mes cotisations. merci.,Défaut d'information,Normale
+RT0895,2026-09-05,CAR,URGENT. J'ai déposé ma demande de pension de retraite il y a 8 mois et elle n'est toujours pas liquidée. Je vous prie d'intervenir.,Retard de liquidation de pension,Haute
+RT0896,2026-04-16,M09,La mutuelle refuse de prendre en charge mon hospitalisation alors que j'ai fourni toutes les pieces. Merci.,Refus de prise en charge,Normale
+RT0897,2026-06-15,M10,"Madame, Monsieur, Aucune nouvelle de mon dossier maladie depuis 14 mois, malgré 4 relances au guichet. J'attends une réponse rapide.",Délai de remboursement,Haute
+RT0898,2025-11-03,CAR,Bonjour !! J'ai déposé ma demande de pension de retraite il y a 5 mois et elle n'est toujours pas liquidée !! J'attends une réponse rapide !!,Retard de liquidation de pension,Normale
+RT0899,2026-04-08,CAR,La pension qu'on me verse est inferieure a l'estimation que la caisse m'avait remise.,Montant de pension contesté,Normale
+RT0900,2026-07-15,CAR,"Madame, Monsieur, Je suis à la retraite depuis novembre et je n'ai encore touché aucune pension !! Mon dossier est complet !! J'attends une réponse rapide !!",Retard de liquidation de pension,Normale

@@ -1,0 +1,13 @@
+pandas>=2.2
+numpy
+scikit-learn>=1.4
+requests
+xlsxwriter
+openpyxl
+pdfplumber
+streamlit>=1.40
+plotly
+pytest
+jupyterlab
+matplotlib
+reportlab

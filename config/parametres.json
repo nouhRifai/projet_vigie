@@ -1,0 +1,13 @@
+{
+  "_lisezmoi": "Seuils des contrôles, modifiables sans toucher au code. Valeurs PÉDAGOGIQUES. Une clé absente garde la valeur par défaut du contrôle.",
+  "RET-02": {"seuil_similarite": 0.85},
+  "RET-03": {"age_min": 95, "anciennete_max_mois": 24},
+  "RET-05": {"tolerance_pct": 2.0},
+  "RET-06": {"taux_min_pct": 98.0, "retard_max_j": 30},
+  "RET-07": {"ecart_max_pct": 10.0},
+  "RET-08": {"delai_cible_j": 90},
+  "MUT-01": {"seuil_pct": 100.0},
+  "MUT-02": {"seuil_pct": 15.0},
+  "MUT-03": {"delai_max_j": 45},
+  "MUT-06": {"nb_signaux_min": 3}
+}

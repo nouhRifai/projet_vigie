@@ -1,0 +1,6 @@
+# Facultatif : uniquement pour les missions 11 et 12 (réseaux de neurones), si vous les faites sur votre poste.
+# Dans Colab, ces bibliothèques sont déjà installées : vous n'avez rien à faire.
+#     pip install -r requirements-dl.txt
+torch
+transformers
+sentencepiece

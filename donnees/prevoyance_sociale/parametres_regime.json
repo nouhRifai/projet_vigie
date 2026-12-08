@@ -1,0 +1,17 @@
+{
+  "regime": "Caisse Atlas de Retraite (régime fictif)",
+  "date_arrete": "2026-09-30",
+  "taux_cotisation": 0.2,
+  "taux_annuite": 0.02,
+  "annees_max": 35,
+  "plafond_salaire_dh": 240000,
+  "pension_minimale_mensuelle_dh": 1000,
+  "age_retraite": 60,
+  "taux_reversion": 0.5,
+  "reserves_mdh": 8000.0,
+  "rendement_reserves": 0.04,
+  "taux_actualisation": 0.04,
+  "croissance_salaires": 0.03,
+  "revalorisation_pensions": 0.01,
+  "croissance_effectif_cotisants": 0.005
+}
